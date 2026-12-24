@@ -1,0 +1,2782 @@
+{
+ "app": {
+  "name": "Історія Майорки",
+  "short_name": "Майорка",
+  "hook": "Їдеш на Майорку? Дізнайся про неї",
+  "version": "1.0.0"
+ },
+ "default_lang": "uk",
+ "languages": [
+  {
+   "code": "uk",
+   "name": "Ukrainian",
+   "native": "Українська",
+   "status": "active",
+   "dir": "ltr"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "native": "Español",
+   "status": "planned",
+   "dir": "ltr"
+  },
+  {
+   "code": "ca",
+   "name": "Catalan",
+   "native": "Català",
+   "status": "planned",
+   "dir": "ltr"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "native": "English",
+   "status": "active",
+   "dir": "ltr"
+  },
+  {
+   "code": "de",
+   "name": "German",
+   "native": "Deutsch",
+   "status": "planned",
+   "dir": "ltr"
+  }
+ ],
+ "books": {
+  "adult": {
+   "title": "Майорка: історія острова між цивілізаціями",
+   "subtitle": "Від талайотських веж до сучасної Майорки: дванадцять глав про острів на перехресті цивілізацій",
+   "label": "Доросла книга",
+   "audience": "Книга для дорослих читачів",
+   "chapters": 12,
+   "words": 39047,
+   "images": 60,
+   "sources": 154,
+   "data": {
+    "uk": "data/uk/adult.json"
+   }
+  },
+  "kids": {
+   "title": "Майорка: історія острова для юних дослідників",
+   "subtitle": "Детективи, загадки й пригоди з історії острова — для читачів 8–12 років",
+   "label": "Дитяча книга",
+   "audience": "Книга для юних дослідників (8–12 років)",
+   "chapters": 12,
+   "words": 18924,
+   "images": 54,
+   "sources": 144,
+   "data": {
+    "uk": "data/uk/kids.json"
+   }
+  },
+  "express": {
+   "title": "Майорка за годину: 9 поворотів, що створили острів",
+   "subtitle": "Коротка жива історія острова: дев’ять головних поворотів за один вечір (~55 хв читання)",
+   "label": "Майорка за годину",
+   "audience": "Коротке видання для дорослих читачів",
+   "chapters": 9,
+   "words": 11835,
+   "images": 24,
+   "sources": 0,
+   "data": {
+    "uk": "data/uk/express.json",
+    "en": "data/en/express.json"
+   },
+   "chapter_list": [
+    {
+     "id": "ch01",
+     "num": 1,
+     "title": "Глава 1. Кам’яні вежі й перші люди",
+     "subtitle": "Коза, яка дивилася тільки вперед, і народ, що не залишив жодного слова",
+     "timespan": "до 123 р. до н. е.",
+     "slug": "talayots-first-people",
+     "words": 1300,
+     "images": 3,
+     "thumb": "assets/illustrations/adult/ch01.jpg",
+     "thumb_alt": "Історична гравюра: талайотські кам’яні вежі та мури сухої кладки Капокорб-Вею серед стародавніх оливкових дерев на Майорці.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Острів, де нікого не треба було боятися",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Помилка на три тисячі років",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Човни з каменю",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Навіщо тягати брили",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Один день біля вежі",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Коли сусіди стали загрозою",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Мертві, загорнуті в камінь",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Народ без голосу",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch02",
+     "num": 2,
+     "title": "Глава 2. Римський порядок і народження Пальми",
+     "subtitle": "Пращники, шкури на бортах і два міста, які пережили імперію",
+     "timespan": "123 р. до н. е. — V ст. н. е.",
+     "slug": "roman-palma-pollentia",
+     "words": 1290,
+     "images": 3,
+     "thumb": "assets/illustrations/adult/ch03.jpg",
+     "thumb_alt": "Історична гравюра: форум і театр римської Полленції на Майорці з колонами, бруківкою та римським судном у затоці Алкудія.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Артилерія в торбі пастуха",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Заробітчани з гарячою рукою",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Шкури проти каміння",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Що побачили переможці",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Два міста: письмо проти лопати",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Місто з крамницями, богами й театром",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Вино, яке варте листа в Рим",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Коли порядок закінчився",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch03",
+     "num": 3,
+     "title": "Глава 3. Мадіна Маюрка: вода, тераси й сади",
+     "subtitle": "Триста років, що навчили гору напувати поля",
+     "timespan": "902/903 — 1229",
+     "slug": "madina-mayurqa-water",
+     "words": 1312,
+     "images": 3,
+     "thumb": "assets/illustrations/adult/ch05.jpg",
+     "thumb_alt": "Історична гравюра: кам’яні тераси й акведуки ісламської Майорки в горах Серра-де-Трамунтана та купол Арабських лазень на передньому плані.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Паломник, якого занесла буря",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Як знайти річку, якої немає",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Черга на воду",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Сходи на горі",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Місто за п’ятьма кілометрами мурів",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Світло крізь дірки в куполі",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Карта, написана арабською",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Ринок біля великої мечеті",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Остання осінь перед вітрилами",
+       "kind": "text"
+      },
+      {
+       "id": "s10",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch04",
+     "num": 4,
+     "title": "Глава 4. 1229 рік: Хайме I і нова Майорка",
+     "subtitle": "Буря, обітниця, пролом у мурі та народження іншої країни",
+     "timespan": "1228 — 1276",
+     "slug": "1229-jaime-new-mallorca",
+     "words": 1368,
+     "images": 3,
+     "thumb": "assets/illustrations/adult/ch06.jpg",
+     "thumb_alt": "Історична гравюра: панорама затоки Пальми доби Королівства Майорка із замком Бейвер на пагорбі, собором Ла-Сеу та середньовічними кораблями.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Вечеря з наслідками",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Острів, яким його побачили б із щогли",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Шторм біля самого берега",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Сто днів під мурами",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Хто залишився в горах",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Дві книги про один день",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Острів на розкреслених аркушах",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Що змінилося за одне життя",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Обітниця з пісковика",
+       "kind": "text"
+      },
+      {
+       "id": "s10",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch05",
+     "num": 5,
+     "title": "Глава 5. Золотий вік моряків і картографів",
+     "subtitle": "Королівство, яке навчилося малювати море й не зуміло вберегти себе",
+     "timespan": "1276 — XV століття",
+     "slug": "golden-age-cartographers",
+     "words": 1334,
+     "images": 3,
+     "thumb": "assets/illustrations/adult/ch12.jpg",
+     "thumb_alt": "Історична гравюра: традиційний майоркінський дворик у Пальмі з готичною аркадою, кованим балконом, пальмою та краєвидом на собор Ла-Сеу й море.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Корона з двома берегами",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Порт, де говорять кількома мовами",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Кам’яна обіцянка порядку",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Круглий замок",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Чоловік, який хотів переконати світ",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Море на шкірі",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Що тримав у руках капітан",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Місто, яке росло вгору",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Чому світло потьмяніло",
+       "kind": "text"
+      },
+      {
+       "id": "s10",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch06",
+     "num": 6,
+     "title": "Глава 6. Острів проти піратів",
+     "subtitle": "Вогонь на вежі, засув у дверях і містечка, що відступили від моря",
+     "timespan": "XVI — XVII століття",
+     "slug": "island-against-pirates",
+     "words": 1310,
+     "images": 2,
+     "thumb": "assets/illustrations/adult/ch07.jpg",
+     "thumb_alt": "Історична гравюра: кам’яна сигнальна вежа на високому мисі Серра-де-Трамунтана з димом попередження над Середземним морем.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Море без миру",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Життя з вухом до дзвона",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Пойєнса, травнева ніч",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Сойєр, 11 травня 1561 року",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Телеграф із диму",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Чому місто дивиться всередину",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Повстання за зачиненими воротами",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Олія крізь прохід у брамі",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Двері, які можна зачинити",
+       "kind": "text"
+      },
+      {
+       "id": "s10",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch07",
+     "num": 7,
+     "title": "Глава 7. Апельсини, вино і дерев’яний потяг Сойєра",
+     "subtitle": "Шкідник, валіза емігранта й тринадцять тунелів крізь гору",
+     "timespan": "XIX — початок XX століття",
+     "slug": "oranges-wine-soller-train",
+     "words": 1269,
+     "images": 2,
+     "thumb": "assets/illustrations/adult/ch09.jpg",
+     "thumb_alt": "Історична гравюра: кам’яні бастіони гавані Пальми, вузькі вулички старого міста та пароплав, що відпливає із затоки під хмарним небом.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Долина, ближча до Франції, ніж до столиці",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Дім із листами на столі",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Острів, який змінював власників",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Вино на чужій біді",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Мигдаль після краху",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Поворотний квиток",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Залізна дорога без золотої жили",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Пальма відчиняє вікна",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Подорож, яка триває",
+       "kind": "text"
+      },
+      {
+       "id": "s10",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch08",
+     "num": 8,
+     "title": "Глава 8. Втікачі, митці й тиша Деї",
+     "subtitle": "Піаніно на митниці, ерцгерцог у сандалях і село, де писали про Рим",
+     "timespan": "1838 — 1983",
+     "slug": "artists-refugees-deia",
+     "words": 1341,
+     "images": 2,
+     "thumb": "assets/illustrations/adult/ch08.jpg",
+     "thumb_alt": "Історична гравюра: картезіанський монастир Вайдемосси в горах Серра-де-Трамунтана на Майорці у стилі романтичних подорожніх нотаток XIX століття.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Медовий місяць, якого не вийшло",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Як скандальна книжка стала путівником",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Ерцгерцог, якому мало було краєвиду",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Художники без глянцевих рекламних щитів",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "День на схилі",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Острів, побачений кількома очима",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Війна пробиває тишу",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Жоан Міро і право на порожню стіну",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    },
+    {
+     "id": "ch09",
+     "num": 9,
+     "title": "Глава 9. Бум 1960-х і дилема сьогоднішньої Майорки",
+     "subtitle": "Як острів навчився приймати мільйони і тепер шукає місце для себе",
+     "timespan": "1950 — 2025",
+     "slug": "tourism-boom-modern-dilemma",
+     "words": 1311,
+     "images": 3,
+     "thumb": "assets/illustrations/adult/ch10.jpg",
+     "thumb_alt": "Історична гравюра: дерев’яні майоркські човни на передньому плані затоки Пальми, модерністські готелі 1960-х на набережній і пропелерний літак у небі.",
+     "sections": [
+      {
+       "id": "s01",
+       "title": "Дюни для молодшого сина",
+       "kind": "text"
+      },
+      {
+       "id": "s02",
+       "title": "Злітна смуга в новий вік",
+       "kind": "text"
+      },
+      {
+       "id": "s03",
+       "title": "Бетон у кредит від майбутнього сезону",
+       "kind": "text"
+      },
+      {
+       "id": "s04",
+       "title": "Руки, які все це тримали",
+       "kind": "text"
+      },
+      {
+       "id": "s05",
+       "title": "Острів, за який вийшли в човнах",
+       "kind": "text"
+      },
+      {
+       "id": "s06",
+       "title": "Перший день відпустки",
+       "kind": "text"
+      },
+      {
+       "id": "s07",
+       "title": "Гора, трава й вода",
+       "kind": "text"
+      },
+      {
+       "id": "s08",
+       "title": "Коли успіх зачиняє двері",
+       "kind": "text"
+      },
+      {
+       "id": "s09",
+       "title": "Що побачити на острові сьогодні",
+       "kind": "visit"
+      }
+     ]
+    }
+   ],
+   "i18n": {
+    "en": {
+     "title": "Mallorca in an Hour: 9 Turning Points That Shaped the Island",
+     "subtitle": "A short, lively history of the island: nine turning points in a single evening",
+     "label": "Mallorca in an Hour",
+     "audience": "The short edition for adult readers",
+     "chapters": 9,
+     "words": 15967,
+     "images": 24,
+     "chapter_list": [
+      {
+       "id": "ch01",
+       "num": 1,
+       "title": "Chapter 1. Stone Towers and the First People",
+       "subtitle": "A goat that only looked straight ahead, and a people who left not a single word",
+       "timespan": "before 123 BC",
+       "slug": "talayots-first-people",
+       "words": 1674,
+       "images": 3,
+       "thumb": "assets/illustrations/adult/ch01.jpg",
+       "thumb_alt": "Historical engraving: talayot towers and dry-stone walls of Capocorb Vell among ancient olive trees on Mallorca.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "An Island with Nothing to Fear",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "A Three-Thousand-Year Mistake",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "Boats of Stone",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "Why Haul Boulders?",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "A Day Beside the Tower",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "When Neighbours Became a Threat",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "The Dead Wrapped in Stone",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "A People Without a Voice",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch02",
+       "num": 2,
+       "title": "Chapter 2. Roman Order and the Birth of Palma",
+       "subtitle": "Slingers, hides on the hulls and two towns that outlived an empire",
+       "timespan": "123 BC — 5th century AD",
+       "slug": "roman-palma-pollentia",
+       "words": 1668,
+       "images": 3,
+       "thumb": "assets/illustrations/adult/ch03.jpg",
+       "thumb_alt": "Historical engraving: the forum and theatre of Roman Pollentia with columns, paving and a Roman ship in the Bay of Alcúdia.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "Artillery in a Shepherd's Bag",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "Hired Hands with a Deadly Aim",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "Hides Against Stones",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "What the Victors Saw",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "Two Towns: the Texts Against the Spade",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "A Town with Shops, Gods and a Theatre",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "A Wine Worth a Mention in Rome",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "When the Order Came to an End",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch03",
+       "num": 3,
+       "title": "Chapter 3. Madina Mayurqa: Water, Terraces and Gardens",
+       "subtitle": "Three centuries that taught a mountain to water the fields",
+       "timespan": "902/903 — 1229",
+       "slug": "madina-mayurqa-water",
+       "words": 1767,
+       "images": 3,
+       "thumb": "assets/illustrations/adult/ch05.jpg",
+       "thumb_alt": "Historical engraving: stone terraces and aqueducts of Islamic Mallorca in the Tramuntana, with the dome of the Arab Baths in the foreground.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "The Pilgrim Blown Off Course",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "How to Find a River That Isn't There",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "Waiting Your Turn for Water",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "Stairways on the Mountain",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "A City Behind Five Kilometres of Wall",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "Light Through Holes in the Dome",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "A Map Written in Arabic",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "The Market by the Great Mosque",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "The Last Autumn Before the Sails",
+         "kind": "text"
+        },
+        {
+         "id": "s10",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch04",
+       "num": 4,
+       "title": "Chapter 4. 1229: James I and a New Mallorca",
+       "subtitle": "A storm, a vow, a breach in the wall and the birth of a different country",
+       "timespan": "1228 — 1276",
+       "slug": "1229-jaime-new-mallorca",
+       "words": 1882,
+       "images": 3,
+       "thumb": "assets/illustrations/adult/ch06.jpg",
+       "thumb_alt": "Historical engraving: the Bay of Palma in the age of the Kingdom of Mallorca, with Bellver Castle on its hill, La Seu Cathedral and medieval ships.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "A Dinner with Consequences",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "The Island from the Masthead",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "A Storm Within Reach of Land",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "A Hundred Days Beneath the Walls",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "Those Who Stayed in the Mountains",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "Two Books About One Day",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "An Island on Ruled Sheets",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "What Changed in One Lifetime",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "A Vow in Sandstone",
+         "kind": "text"
+        },
+        {
+         "id": "s10",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch05",
+       "num": 5,
+       "title": "Chapter 5. The Golden Age of Sailors and Map-Makers",
+       "subtitle": "A kingdom that learned to draw the sea and could not save itself",
+       "timespan": "1276 — 15th century",
+       "slug": "golden-age-cartographers",
+       "words": 1839,
+       "images": 3,
+       "thumb": "assets/illustrations/adult/ch12.jpg",
+       "thumb_alt": "Historical engraving: a traditional Palma courtyard with a Gothic arcade, wrought-iron balcony, palm tree and a view of La Seu and the sea.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "A Crown with Two Shores",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "A Port of Many Languages",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "A Promise of Order in Stone",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "The Round Castle",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "The Man Who Wanted to Convince the World",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "The Sea on a Skin",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "What the Captain Held in His Hands",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "A City That Grew Upward",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "Why the Light Dimmed",
+         "kind": "text"
+        },
+        {
+         "id": "s10",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch06",
+       "num": 6,
+       "title": "Chapter 6. An Island Against Pirates",
+       "subtitle": "Fire on the towers, a bar on the door and towns that drew back from the sea",
+       "timespan": "16th — 17th century",
+       "slug": "island-against-pirates",
+       "words": 1782,
+       "images": 2,
+       "thumb": "assets/illustrations/adult/ch07.jpg",
+       "thumb_alt": "Historical engraving: a stone signal tower on a high Tramuntana headland with warning smoke above the Mediterranean.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "A Sea Without Peace",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "Living with One Ear on the Bell",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "Pollença, a Night in May",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "Sóller, 11 May 1561",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "A Telegraph of Smoke",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "Why the Town Looks Inland",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "Revolt Behind Closed Gates",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "Oil Through the Gateway",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "A Door That Can Be Shut",
+         "kind": "text"
+        },
+        {
+         "id": "s10",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch07",
+       "num": 7,
+       "title": "Chapter 7. Oranges, Wine and the Wooden Train to Sóller",
+       "subtitle": "A pest, an emigrant's suitcase and thirteen tunnels through a mountain",
+       "timespan": "19th — early 20th century",
+       "slug": "oranges-wine-soller-train",
+       "words": 1753,
+       "images": 2,
+       "thumb": "assets/illustrations/adult/ch09.jpg",
+       "thumb_alt": "Historical engraving: the stone bastions of Palma harbour, narrow old-town streets and a steamer leaving the bay under cloudy skies.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "A Valley Closer to France than to the Capital",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "A House with Letters on the Table",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "An Island Changing Owners",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "Wine from Another's Misfortune",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "Almonds After the Crash",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "Return Ticket",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "A Railway Without a Gold Mine",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "Palma Opens Its Windows",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "The Journey Goes On",
+         "kind": "text"
+        },
+        {
+         "id": "s10",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch08",
+       "num": 8,
+       "title": "Chapter 8. Fugitives, Artists and the Quiet of Deià",
+       "subtitle": "A piano held at customs, an archduke in sandals and a village where someone wrote about Rome",
+       "timespan": "1838 — 1983",
+       "slug": "artists-refugees-deia",
+       "words": 1823,
+       "images": 2,
+       "thumb": "assets/illustrations/adult/ch08.jpg",
+       "thumb_alt": "Historical engraving: the Carthusian monastery of Valldemossa in the Tramuntana mountains, in the style of 19th-century romantic travel sketches.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "A Honeymoon That Never Was",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "How a Scandalous Book Became a Guidebook",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "An Archduke for Whom the View Was Not Enough",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "Painters Before the Glossy Hoardings",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "A Day on the Slope",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "An Island Seen Through Several Pairs of Eyes",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "War Breaks the Silence",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "Joan Miró and the Right to an Empty Wall",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      },
+      {
+       "id": "ch09",
+       "num": 9,
+       "title": "Chapter 9. The 1960s Boom and Mallorca's Dilemma Today",
+       "subtitle": "How an island learned to welcome millions and is now looking for room for itself",
+       "timespan": "1950 — 2025",
+       "slug": "tourism-boom-modern-dilemma",
+       "words": 1779,
+       "images": 3,
+       "thumb": "assets/illustrations/adult/ch10.jpg",
+       "thumb_alt": "Historical engraving: wooden Mallorcan boats in the foreground of the Bay of Palma, 1960s hotels on the waterfront and a propeller plane in the sky.",
+       "sections": [
+        {
+         "id": "s01",
+         "title": "Dunes for the Younger Son",
+         "kind": "text"
+        },
+        {
+         "id": "s02",
+         "title": "A Runway into a New Age",
+         "kind": "text"
+        },
+        {
+         "id": "s03",
+         "title": "Concrete Borrowed Against Next Season",
+         "kind": "text"
+        },
+        {
+         "id": "s04",
+         "title": "The Hands That Held It All Up",
+         "kind": "text"
+        },
+        {
+         "id": "s05",
+         "title": "The Island People Took to Their Boats For",
+         "kind": "text"
+        },
+        {
+         "id": "s06",
+         "title": "The First Day of a Holiday",
+         "kind": "text"
+        },
+        {
+         "id": "s07",
+         "title": "Mountain, Seagrass and Water",
+         "kind": "text"
+        },
+        {
+         "id": "s08",
+         "title": "When Success Shuts the Door",
+         "kind": "text"
+        },
+        {
+         "id": "s09",
+         "title": "What to See on the Island Today",
+         "kind": "visit"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "chapters": [
+  {
+   "id": "ch01",
+   "num": 1,
+   "adult": {
+    "title": "Глава 1. Від первісної людини до талайотської цивілізації",
+    "subtitle": "Острів без людей, загадкова карликова коза й будівельники кам'яних веж",
+    "timespan": "~15 млн років тому — ~123 до н. е.",
+    "slug": "prehistory-talayotic",
+    "words": 3026,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch01.jpg",
+    "thumb_alt": "Історична гравюра: талайотські кам’яні вежі та мури сухої кладки Капокорб-Вею серед стародавніх оливкових дерев на Майорці.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Острів, що чекав на людей",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Як народилася Майорка: гори, море й карликова коза",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Від перших переселенців до кам’яних веж",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Хронологія: від міоцену до приходу Риму",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Каші, коржі й «парадокс острів’ян»",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Безіменні будівничі та археологи, які повернули їм голос",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Що розповідають печери, кістки й камені",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Коза, що росла, як крокодил, і «вежі велетнів»",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Загадки талайотської Майорки",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 1. Острів, де жила коза-карлик, і вежі без клею",
+    "subtitle": "Детектив про зниклу тварину, кам'яний конструктор завбільшки з будинок і велетнів, яких ніколи не було",
+    "timespan": "~15 млн років тому — 123 до н. е.",
+    "slug": "prehistory-talayotic",
+    "words": 1700,
+    "images": 4,
+    "thumb": "assets/illustrations/kids/ch01.jpg",
+    "thumb_alt": "Акварельна ілюстрація доісторичного поселення з круглими кам’яними талайотами, двома мешканцями з кошиками та печерною козою міотрагус на тлі моря",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Знайомся: найдивніша мешканка острова",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Острівна загадка: куди зникла коза?",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Кам'яний конструктор без клею",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Що їли острів'яни: морський парадокс",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch02",
+   "num": 2,
+   "adult": {
+    "title": "Глава 2. Майорка та стародавнє Середземномор’я",
+    "subtitle": "Фінікійські факторії, затонулий корабель біля Кальвії, славетні пращники та міфи, яких не було",
+    "timespan": "~VII ст. до н. е. — 123 до н. е.",
+    "slug": "ancient-mediterranean",
+    "words": 2660,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch02.jpg",
+    "thumb_alt": "Історична гравюра: давні дерев’яні біреми в бухті Майорки, глиняні амфори на березі та силует балеарського пращника на скелі.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Корабель, що згорів у затоці Пальми",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Острови-сходинки на шляху до іберійського срібла",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Купці, пращники й давні назви острова",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Хронологія: від заснування Ебусу до флоту Метелла",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Привізне вино, залізо й найманці, що поверталися додому",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Ганнібал, Магон і античні автори, які розповіли про острів",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Вантаж «Ель-Секу», факторії та бронзові воїни",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Острів без змій і пращники в армії Цезаря",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Що античність лишила нерозгаданим",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 2. Хлопці з пращами, корабель-скарбничка й острови «без одягу»",
+    "subtitle": "Як майоркінські пращники пройшли з Ганнібалом через Альпи, що знайшли на дні моря біля Кальвії і чому греки вигадували казки про острів",
+    "timespan": "~700 до н. е. — 123 до н. е.",
+    "slug": "ancient-mediterranean",
+    "words": 1610,
+    "images": 5,
+    "thumb": "assets/illustrations/kids/ch02.jpg",
+    "thumb_alt": "Акварельна ілюстрація бухти Майорки з фінікійськими кораблями, амфорами на березі та двома балеарськими пращниками, що ціляться в дерев’яну мішень",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Сніданок на високій жердині",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Підводний детектив: хто був капітаном?",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Найманці, які перейшли Альпи",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Острів без королів і без грошей",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch03",
+   "num": 3,
+   "adult": {
+    "title": "Глава 3. Римська Майорка",
+    "subtitle": "Кораблі під шкурами Метелла, загадка народження Полленції та Пальми, майоркінське вино, латинізація й перші християни",
+    "timespan": "123 до н. е. — V ст. н. е.",
+    "slug": "roman-mallorca",
+    "words": 3073,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch03.jpg",
+    "thumb_alt": "Історична гравюра: форум і театр римської Полленції на Майорці з колонами, бруківкою та римським судном у затоці Алкудія.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Ранок у римській Полленції",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Остання непідконтрольна ланка на шляху до Іспанії",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Від кораблів під шкурами до перших базилік",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Хронологія: шість римських століть",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Міський дім і сільська вілла",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Метелл, Пліній, посли Бокхориса й Балерія",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Сто років розкопок Полленції та камені з написами",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Кролі, що довели острів до голоду",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Загадка міст, які «запізнилися» на пів століття",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 3. Кораблі під шкурами, місто з театром у скелі й кролі проти Августа",
+    "subtitle": "Як римляни приплили на Майорку, чому Полленція не там, де Пойєнса, і де ховається римська Пальма",
+    "timespan": "123 до н. е. — ~455 н. е.",
+    "slug": "roman-mallorca",
+    "words": 1532,
+    "images": 4,
+    "thumb": "assets/illustrations/kids/ch03.jpg",
+    "thumb_alt": "Акварельна ілюстрація римського міста Полленція з колонадами, театром на схилі, кипарисами й торговельною яткою з амфорами та оливками",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Кораблі під щитами зі шкур",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка двох імен і схованого міста",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Прогулянка Полленцією",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Як жили римські майоркінці",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch04",
+   "num": 4,
+   "adult": {
+    "title": "Глава 4. Візантія, вандали та раннє Середньовіччя",
+    "subtitle": "Кораблі Гейзеріха, візантійський десант Велізарія, мозаїчні базиліки, скандал на Кабрері, вікінги й загадка «тихих століть»",
+    "timespan": "V — початок X ст. н. е.",
+    "slug": "vandals-byzantium",
+    "words": 2408,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch04.jpg",
+    "thumb_alt": "Історична гравюра: ранньохристиянська прибережна базиліка Сон-Перето на Майорці та візантійське судно на спокійному Середземному морі.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Століття, які назвали «темними»",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Острів на межі між Карфагеном, Константинополем і Кордовою",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Від флоту Гейзеріха до набігу вікінгів",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Хронологія: чотири з половиною століття між імперіями",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Життя навколо базилік",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Лічені імена забутої доби",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Коли лопата археолога говорить за хроністів",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "«Вандали» без вандалізму й пурпур із Кабрери",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Загадки «тихих століть»",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 4. Чотириста тихих років: вандали, візантійці й мозаїка Балерії",
+    "subtitle": "Як історик складає пазл, у якому бракує половини шматочків, і що знайшли ченці, вікінги й археологи",
+    "timespan": "~425 — 902/903 н. е.",
+    "slug": "vandals-byzantium",
+    "words": 1492,
+    "images": 4,
+    "thumb": "assets/illustrations/kids/ch04.jpg",
+    "thumb_alt": "Акварельна ілюстрація кам’яної прибережної базиліки з арками й мозаїкою біля входу та візантійського вітрильника на бірюзовому морі",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Пазл без половини шматочків",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка мозаїки Балерії",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Нові господарі: вандали й візантійці",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Лист папи й острів ченців",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch05",
+   "num": 5,
+   "adult": {
+    "title": "Глава 5. Ісламська Майорка — Mayurqa (902/903–1229)",
+    "subtitle": "",
+    "timespan": "902/903 — 1229",
+    "slug": "islamic-mayurqa",
+    "words": 3239,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch05.jpg",
+    "thumb_alt": "Історична гравюра: кам’яні тераси й акведуки ісламської Майорки в горах Серра-де-Трамунтана та купол Арабських лазень на передньому плані.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Майорка, яку виліпив ісламський Захід",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Східні острови на перехресті морських шляхів",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Від Ісама аль-Хаулані до падіння Мадіни Маюрки",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Хронологія: три століття Mayūrqa",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Острів, що жив за законами води",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Намісники, еміри й книжники Маюрки",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Хроніки, монети й мова зрошувальних каналів",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Карта, що досі говорить арабською",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "902 чи 903 рік та інші відкриті питання",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 5. Шторм, підземні річки й острів на ім'я Маюрка",
+    "subtitle": "Як корабель паломника змінив долю острова, куди зникла вода в горах і що розповідають дорожні знаки",
+    "timespan": "902/903 — 1229 н. е.",
+    "slug": "islamic-mayurqa",
+    "words": 1561,
+    "images": 4,
+    "thumb": "assets/illustrations/kids/ch05.jpg",
+    "thumb_alt": "Акварельна ілюстрація терасних схилів Серра-де-Трамунтана з кам’яним водним каналом, цитрусовими деревами та містом із пісковику в долині",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Буря, що розвернула вітрила",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка двох дат",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Скеля, флот і штурм столиці",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Вода під землею, тераси й дванадцять різних колон",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch06",
+   "num": 6,
+   "adult": {
+    "title": "Глава 6. Завоювання Хайме I та Королівство Майорка (1229–1349)",
+    "subtitle": "",
+    "timespan": "1229 — 1349",
+    "slug": "kingdom-of-mallorca",
+    "words": 4064,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch06.jpg",
+    "thumb_alt": "Історична гравюра: панорама затоки Пальми доби Королівства Майорка із замком Бейвер на пагорбі, собором Ла-Сеу та середньовічними кораблями.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Шторм, що ледь не розвернув армаду",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Майорка між слабнучими Альмохадами та Арагонською короною",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Від штурму Мадіни Маюрки до битви під Юкмайором",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Хронологія: 1228–1349 роки",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Алькерії, суконні цехи й каль Пальми",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Королі, зодчий і Раймунд Луллій",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Пергаменти, будівельний журнал Бейвера та ілюміновані кодекси",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Жінки на будівництві Бейвера і місто, яке звуть Ciutat",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Три питання, на які архіви не дають відповіді",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 6. Король-юнак, круглий замок і мислитель із паперовими колесами",
+    "subtitle": "Як Хайме I узяв острів, чим Королівство Майорка вирізнялося серед інших і що лишилося від нього донині",
+    "timespan": "1229 — 1349 н. е.",
+    "slug": "kingdom-of-mallorca",
+    "words": 1728,
+    "images": 4,
+    "thumb": "assets/illustrations/kids/ch06.jpg",
+    "thumb_alt": "Акварельна ілюстрація затоки Пальми XIV століття із круглим замком Бейвер на пагорбі, середньовічними вітрильниками та готичним собором Ла-Сеу",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Король, якому лише двадцять",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка двох щоденників",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Шторм, висадка й останній день року",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Королівство, яке збудували за сто років",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch07",
+   "num": 7,
+   "adult": {
+    "title": "Глава 7. Арагонська корона, Іспанська імперія та пірати (1349–1715)",
+    "subtitle": "",
+    "timespan": "1349 — 1715",
+    "slug": "empire-and-pirates",
+    "words": 3854,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch07.jpg",
+    "thumb_alt": "Історична гравюра: кам’яна сигнальна вежа на високому мисі Серра-де-Трамунтана з димом попередження над Середземним морем.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Вогні на сторожових вежах",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Від Арагонської корони до Габсбурзької імперії",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Мапи, повстання, корсари й кінець автономії",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "«Рідке золото», голод і страх перед морем",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Єврейська трагедія та спільнота шуетів (1391–1691)",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Крескеси, Сагрера, Колом і Бінімеліс",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Готика купецької впевненості й бастіони порохової доби",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Шуети, корсарські легенди й природа Germanies: про що сперечаються історики",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Es Firó, La Patrona і пам’ять про самоврядування",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Від морського вузла до укріпленого прикордоння",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 7. Карта з Пальми, дим на вежах і день, коли Сойєр відбив корсарів",
+    "subtitle": "Як на Майорці намалювали одну з найвідоміших карт Середньовіччя, як острів навчився кликати на допомогу димом і чого навчила історія про вулицю сріблярів",
+    "timespan": "1349 — 1715 н. е.",
+    "slug": "empire-and-pirates",
+    "words": 1541,
+    "images": 5,
+    "thumb": "assets/illustrations/kids/ch07.jpg",
+    "thumb_alt": "Акварельна ілюстрація кам’яної сторожової вежі на прибережній скелі з димовим сигналом над морем і вітрильниками на обрії",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Найвідоміша карта народилася тут",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка золотого трону",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Дим на вежах і день у Сойєрі",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Купці, ремісники й урок поваги",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch08",
+   "num": 8,
+   "adult": {
+    "title": "Глава 8. XVIII–XIX століття: просвітництво, романтики та початок модернізації (1715–1905)",
+    "subtitle": "",
+    "timespan": "1715–1905",
+    "slug": "enlightenment-romantics",
+    "words": 3596,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch08.jpg",
+    "thumb_alt": "Історична гравюра: картезіанський монастир Вайдемосси в горах Серра-де-Трамунтана на Майорці у стилі романтичних подорожніх нотаток XIX століття.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "На порозі нової доби",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Бурбонський централізм, війни й секуляризація",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Від полонених Кабрери до народження туризму",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Вітрильники до Гавани й мигдалеві сади",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Культура, мова та Renaixença: повернення власного голосу",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Ховельянос, Естада, Алковер і майстри модернізму",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Куточки романтизму й раннього модернізму",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Філоксера, жертви Кабрери та упередженість Жорж Санд",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Що XIX століття лишило сучасній Майорці",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Від замкненої провінції до сучасної Європи",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 8. Піаніно на митниці, принц із соснами й перший готель із ліфтом",
+    "subtitle": "Як острів, з якого їхали на інший бік океану, став місцем, куди приїздить увесь світ",
+    "timespan": "1715 — 1905 н. е.",
+    "slug": "enlightenment-romantics",
+    "words": 1520,
+    "images": 5,
+    "thumb": "assets/illustrations/kids/ch08.jpg",
+    "thumb_alt": "Акварельна ілюстрація гірського селища Вайдемосса з монастирем, кипарисами, оливковими терасами та кінною каретою на гірському серпантині",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Острів, який відкрили для світу",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка містечка Петра й міста Сан-Дієго",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Піаніно на митниці",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Принц, комаха й потяг",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають археологи?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch09",
+   "num": 9,
+   "adult": {
+    "title": "Глава 9. XX століття: Республіка, Громадянська війна та роки ізоляції (1905–1955)",
+    "subtitle": "",
+    "timespan": "1905–1955",
+    "slug": "civil-war-early-francoism",
+    "words": 2895,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch09.jpg",
+    "thumb_alt": "Історична гравюра: кам’яні бастіони гавані Пальми, вузькі вулички старого міста та пароплав, що відпливає із затоки під хмарним небом.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Острів, розірваний між богемою і війною",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Від пізньої Реставрації до Другої республіки (1905–1936)",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Міжвоєнний елітний острів і культурний притулок (1912–1936)",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Громадянська війна на Майорці (1936–1939): заколот, десант і терор",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Повсякдення й економіка років ізоляції (1939–1955)",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Від мецената «Форментора» до укладача словника",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Вілли міжвоєнної богеми й меморіали Громадянської війни",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Скільки було жертв і як називати мову острова",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Історична розвилка: обірвана «повільна» модернізація",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Два життя Майорки між 1905 і 1955 роками",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 9. Дім «Далеко», картки на хліб і роки тиші",
+    "subtitle": "Як острів пережив Республіку, війну й роки ізоляції — і чому полиці в крамницях порожніли так довго",
+    "timespan": "1905 — 1955 н. е.",
+    "slug": "civil-war-early-francoism",
+    "words": 1429,
+    "images": 4,
+    "thumb": "assets/illustrations/kids/ch09.jpg",
+    "thumb_alt": "Акварельна ілюстрація старовинного червоно-кремового електропотяга Сойєра на арочному кам’яному віадуку серед гір і апельсинових садів",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Острів, до якого їхали за тишею",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка дому, який назвали «Далеко»",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Коли острів розділила війна",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Хліб за картками",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають історики?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch10",
+   "num": 10,
+   "adult": {
+    "title": "Глава 10. Туристичний бум і велика трансформація острова (1950–1980-ті)",
+    "subtitle": "",
+    "timespan": "1950 — 1980-ті",
+    "slug": "tourism-boom",
+    "words": 3700,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch10.jpg",
+    "thumb_alt": "Історична гравюра: дерев’яні майоркські човни на передньому плані затоки Пальми, модерністські готелі 1960-х на набережній і пропелерний літак у небі.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Пісок, що став дорожчим за золото",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "Європейський попит і поворот 1959 року",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Земля, готелі, літаки й нові руки",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Життя у ритмі «темпоради»",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Готельні династії та перші захисники острова",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Чи врятував туризм Майорку?",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Узбережжя, яке пам’ятає бум",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Хронологія: 1950–1987 роки",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Тридцять років, що змінили острів",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "На порозі демократичної Майорки",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 10. Пісок дорожчий за поле, літаки над мигдалем і острів, який не віддали",
+    "subtitle": "Як тихий острів фермерів за одне покоління став канікулярною столицею Європи — і як молодь урятувала Са-Драгонеру",
+    "timespan": "1950 — 1980-ті н. е.",
+    "slug": "tourism-boom",
+    "words": 1648,
+    "images": 5,
+    "thumb": "assets/illustrations/kids/ch10.jpg",
+    "thumb_alt": "Акварельна ілюстрація бухти Майорки 1960-х років із гвинтовим літаком у небі, пляжем із парасольками, дерев’яними човнами та білими готелями",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Пісок, який нікому не був потрібен",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка: звідки гроші на готелі?",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Секрети великого буму",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Острів, який виріс за одне покоління",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають історики?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch11",
+   "num": 11,
+   "adult": {
+    "title": "Глава 11. Сучасна Майорка: демократія, автономія та виклики XXI століття",
+    "subtitle": "Від Статуту 1983 року та Світової спадщини ЮНЕСКО до житлової кризи й пошуку меж туризму (1975–сьогодні)",
+    "timespan": "1975–сьогодні",
+    "slug": "contemporary-mallorca",
+    "words": 3729,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch11.jpg",
+    "thumb_alt": "Історична гравюра: вітряки рівнини Пла, скелі Серра-де-Трамунтана біля прозорої бухти та панорама Пальми із собором Ла-Сеу на горизонті.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Вступ",
+      "kind": "intro"
+     },
+     {
+      "id": "s02",
+      "title": "Світ і Середземномор'я: Іспанія в Європі та епоха лоукостів",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Головні події: від Статуту автономії до дебатів XXI століття",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Життя острова: житло, робота, демографія та нові острів'яни",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Люди й голоси епохи",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Мова, культура й ідентичність",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Кабрера, Трамунтана і слово «збереження»",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Ресурси, вода й клімат XXI століття",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Дискусії й відкриті питання",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Від хронології до портрета острова",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 11. Свій парламент, кам'яні тераси й рівновага між гостями та домом",
+    "subtitle": "Як острів знову став вирішувати сам — і як шукає відповідь на питання, яке цікавить усіх: як приймати гостей і зберегти дім",
+    "timespan": "1975 — 2025 н. е.",
+    "slug": "contemporary-mallorca",
+    "words": 1608,
+    "images": 5,
+    "thumb": "assets/illustrations/kids/ch11.jpg",
+    "thumb_alt": "Акварельна ілюстрація сучасної Майорки з прозорою бухтою, підводними луками посидонії, велосипедистами на польовій дорозі, старою оливою та вітряком",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Острів знову обирає сам",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка двох чисел",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Берегти скарби: гори, острів і музеї",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Велике питання нашого часу",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають дослідники?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Місток до наступної глави",
+      "kind": "bridge"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch12",
+   "num": 12,
+   "adult": {
+    "title": "Глава 12. Культура, кухня, географія та жива Майорка: від пляжів і хайкінгу до міфів",
+    "subtitle": "Наскрізний портрет живої Майорки: географія, мова, свята, кухня й міфи",
+    "timespan": "Майорка сьогодні",
+    "slug": "culture-geography-living-mallorca",
+    "words": 2803,
+    "images": 5,
+    "thumb": "assets/illustrations/adult/ch12.jpg",
+    "thumb_alt": "Історична гравюра: традиційний майоркінський дворик у Пальмі з готичною аркадою, кованим балконом, пальмою та краєвидом на собор Ла-Сеу й море.",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "Вступ",
+      "kind": "intro"
+     },
+     {
+      "id": "s02",
+      "title": "Географія: шість облич одного острова",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "Жива Майорка: мова, свята, камінь і смак острова",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "Рік острова: мигдаль, вогнища й збір винограду",
+      "kind": "text"
+     },
+     {
+      "id": "s05",
+      "title": "Острів без кліше: повсякденний ритм і велокультура",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "Культурні амбасадори Майорки",
+      "kind": "text"
+     },
+     {
+      "id": "s07",
+      "title": "Що побачити на острові",
+      "kind": "text"
+     },
+     {
+      "id": "s08",
+      "title": "Як не нашкодити острову",
+      "kind": "text"
+     },
+     {
+      "id": "s09",
+      "title": "Відкриті питання культурного майбутнього",
+      "kind": "text"
+     },
+     {
+      "id": "s10",
+      "title": "Епілог: Майорка, яку бачиш, коли знаєш її історію",
+      "kind": "text"
+     }
+    ]
+   },
+   "kids": {
+    "title": "Глава 12. Інструкція юного дослідника Майорки",
+    "subtitle": "Мова дорожніх знаків, секрет бірюзової води, стежки в горах і міфи, які час розвінчати",
+    "timespan": "Майорка сьогодні",
+    "slug": "culture-geography-living-mallorca",
+    "words": 1555,
+    "images": 5,
+    "thumb": "assets/illustrations/kids/ch12.jpg",
+    "thumb_alt": "Акварельна ілюстрація святкового вечора на площі майоркінського містечка з ходою велетнів-жегантів, музикантами, ліхтариками та енсаймадою на столі",
+    "sections": [
+     {
+      "id": "s01",
+      "title": "1. Шість характерів одного острова",
+      "kind": "text"
+     },
+     {
+      "id": "s02",
+      "title": "2. Загадка дорожніх знаків",
+      "kind": "text"
+     },
+     {
+      "id": "s03",
+      "title": "3. Бірюзове море й кам'яні стежки",
+      "kind": "text"
+     },
+     {
+      "id": "s04",
+      "title": "4. Стрічка часу",
+      "kind": "timeline"
+     },
+     {
+      "id": "s05",
+      "title": "5. Смачно, гарно й весело",
+      "kind": "text"
+     },
+     {
+      "id": "s06",
+      "title": "6. Правда чи легенда?",
+      "kind": "legend"
+     },
+     {
+      "id": "s07",
+      "title": "7. Як це знають дослідники?",
+      "kind": "how"
+     },
+     {
+      "id": "s08",
+      "title": "8. Поїдь і подивись сам",
+      "kind": "visit"
+     },
+     {
+      "id": "s09",
+      "title": "9. Словничок юного дослідника",
+      "kind": "glossary"
+     },
+     {
+      "id": "s10",
+      "title": "10. Епілог: від Myotragus до тебе",
+      "kind": "text"
+     }
+    ]
+   }
+  }
+ ],
+ "timeline": {
+  "file": "data/timeline.json",
+  "count": 105
+ },
+ "disputes": {
+  "file": "data/disputes.json",
+  "count": 15
+ },
+ "places": {
+  "file": "data/places.json",
+  "count": 30
+ },
+ "routes": {
+  "file": "data/routes.json",
+  "count": 6
+ },
+ "glossary": {
+  "file": "data/glossary.json",
+  "count": 127
+ },
+ "sources": {
+  "file": "data/sources.json",
+  "count": 154
+ },
+ "i18n": {
+  "uk": "data/i18n/uk.json",
+  "en": "data/i18n/en.json"
+ },
+ "image_count": 60
+}

@@ -1,0 +1,124 @@
+{
+ "lang": "en",
+ "book": "mio",
+ "title": "Little Goat Mio and Sunny Mallorca",
+ "subtitle": "A read-aloud picture book · ages 3–6",
+ "author": "A.I.uthor",
+ "cover": {
+  "image": "assets/mio/cover.jpg",
+  "alt": "Little goat Mio in a sea-blue neckerchief on a stone wall among olive trees, with the Serra de Tramuntana mountains behind"
+ },
+ "spreads": [
+  {
+   "num": 1,
+   "title": "Morning in the Mountains",
+   "image": "assets/mio/spread-01.jpg",
+   "text": "Wake up, sunny island! Little goat Mio has a great big stretch on a warm stone high in the Serra de Tramuntana. A whole day of wonderful adventures is waiting!",
+   "prompt": ""
+  },
+  {
+   "num": 2,
+   "title": "Stone Steps",
+   "image": "assets/mio/spread-02.jpg",
+   "text": "Hop, skip, jump! Mio trots along the stone terraces of Banyalbufar, going down, down, down like giant stairs. The old olive trees whisper with their leaves, “Good morning, Mio!”",
+   "prompt": "Count the stone steps you can see in the picture, then hop your fingers across the page like little hooves, together with Mio!"
+  },
+  {
+   "num": 3,
+   "title": "The Big Stone Tower",
+   "image": "assets/mio/spread-03.jpg",
+   "text": "Ooh, what a round, round tower! It is built of enormous stones without a single drop of glue, like a giant’s building blocks. Mio gently touches a warm stone with her nose. It smells of sunshine and herbs.",
+   "prompt": ""
+  },
+  {
+   "num": 4,
+   "title": "The Orange Grove",
+   "image": "assets/mio/spread-04.jpg",
+   "text": "And here is the sunny valley of Sóller! Round orange lanterns glow on the green branches: sweet, ripe oranges. They smell so good that they tickle Mio’s nose!",
+   "prompt": "Find and count all the big bright oranges on the branch above Mio! What colour are they?"
+  },
+  {
+   "num": 5,
+   "title": "Clickety-Clack! The Wooden Train",
+   "image": "assets/mio/spread-05.jpg",
+   "text": "Clickety-clack, clickety-clack! The wooden train to Sóller rolls merrily through the mountains with its shiny little windows. Mio waves her hoof, and the train calls back, “Toot-toooot!”",
+   "prompt": ""
+  },
+  {
+   "num": 6,
+   "title": "Streets with Painted Shutters",
+   "image": "assets/mio/spread-06.jpg",
+   "text": "In cosy Valldemossa every little house smiles with its green shutters. On every stone step there are pots of flowers, red and pink, like tiny celebrations!",
+   "prompt": "Find the cat snoozing in the sunshine on the little street, and point to the red flowers in the pots!"
+  },
+  {
+   "num": 7,
+   "title": "The Secret Cove",
+   "image": "assets/mio/spread-07.jpg",
+   "text": "Shh, shh… can you hear the sea singing? Mio runs out onto the soft golden sand of a quiet cove. A warm turquoise wave gently tickles her hooves!",
+   "prompt": ""
+  },
+  {
+   "num": 8,
+   "title": "The Seagrass Blanket",
+   "image": "assets/mio/spread-08.jpg",
+   "text": "Mio peeps into the clear water. Down below, green Posidonia seagrass sways to and fro. It keeps the sea as clear as glass, and little silver fish play hide-and-seek among its leaves!",
+   "prompt": "Count the little silver fish in the clear water! Can you see a starfish on the sand?"
+  },
+  {
+   "num": 9,
+   "title": "The Fairy-Tale Cave",
+   "image": "assets/mio/spread-09.jpg",
+   "text": "Inside the warm cave there is something magical: golden stone icicles hang from the ceiling and glow in the soft light. Drip… drop… sing the water drops, like little crystal bells.",
+   "prompt": ""
+  },
+  {
+   "num": 10,
+   "title": "The Tall White Lighthouse",
+   "image": "assets/mio/spread-10.jpg",
+   "text": "High, high above the cliffs stands a white lighthouse on Cape Formentor. From here you can see the whole sea and the little white sailboats, off to visit the clouds!",
+   "prompt": "Count all the white sailboats on the sea! Now wave to them, just like Mio!"
+  },
+  {
+   "num": 11,
+   "title": "Golden Sunset",
+   "image": "assets/mio/spread-11.jpg",
+   "text": "Slowly, slowly the sun sinks into the sea and paints the sky apricot and pink. The mountains turn soft and warm, and the breeze hums a quiet lullaby.",
+   "prompt": ""
+  },
+  {
+   "num": 12,
+   "title": "Goodnight, Mallorca",
+   "image": "assets/mio/spread-12.jpg",
+   "text": "The first golden stars twinkle over the island. Mio curls into a warm little ball beneath an old olive tree and gives a tiny yawn. Goodnight, mountains. Goodnight, sea. Goodnight, Mallorca!",
+   "prompt": "Say goodnight to little goat Mio, to the moon and to the stars. It’s time to close your eyes."
+  }
+ ],
+ "parents_note": {
+  "title": "A little tip for parents",
+  "intro": "A short extra page at the end of the book, for grown-ups who would like to turn the story into a real family outing on Mallorca.",
+  "items": [
+   {
+    "title": "Who is Mio?",
+    "text": "Her name is a nod to Myotragus balearicus, a tiny mountain goat of long ago that lived only in the Balearic Islands and has become a symbol of Mallorca’s wild nature."
+   },
+   {
+    "title": "Stone steps and towers:",
+    "text": "the old terraces of Banyalbufar and the prehistoric stone towers called talayots (at Capocorb Vell or Ses Païsses, for example) are easy to show even to the smallest children."
+   },
+   {
+    "title": "Oranges and a wooden train:",
+    "text": "the old train from Palma to Sóller and a stroll along the flower-filled streets of Valldemossa make a perfect unhurried half-day adventure."
+   },
+   {
+    "title": "The sea and Posidonia:",
+    "text": "the turquoise colour of Mallorca’s coves is protected by underwater meadows of Posidonia oceanica, the Mediterranean’s natural filter."
+   },
+   {
+    "title": "Lighthouse and caves:",
+    "text": "the white lighthouse on Cape Formentor and the lit-up caves of the east coast (the Caves of Drach or of Artà, for example) feel like a real fairy tale."
+   }
+  ]
+ },
+ "copyright": "© 2026 A.I.uthor. All rights reserved."
+}

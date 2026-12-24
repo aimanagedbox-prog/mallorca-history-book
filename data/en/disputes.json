@@ -1,0 +1,598 @@
+{
+ "count": 15,
+ "disputes": [
+  {
+   "id": "D-01",
+   "period": "P01",
+   "topic_uk": "When the first people arrived",
+   "event_ids": [
+    "E-P01-05",
+    "E-P01-04"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Secure traces of people appear only c. 2400–2200 BC; older dates were rejected after a critical review of the radiocarbon results.",
+     "sources": [
+      "S-P01-06",
+      "S-P01-05"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Some researchers (notably Waldren earlier on) allowed for older dates; there is no proof that would close the question completely.",
+     "sources": [
+      "S-P01-07",
+      "S-P01-05"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We present the consensus (c. 3rd millennium BC) as {A}/{B}, and the early dates as the history of a debate {E}, explaining why the method rejected some of them.",
+   "kids_framing_uk": "We say it honestly: scholars have found very old traces of people, but not all the dates could be checked, so archaeologists are still arguing and looking for new evidence.",
+   "chapter": "ch01",
+   "events": [
+    {
+     "id": "E-P01-05",
+     "title": "When people first arrived: the debate",
+     "date": "4th–3rd millennium BC, or c. 2300 BC?"
+    },
+    {
+     "id": "E-P01-04",
+     "title": "The first secure traces of people",
+     "date": "c. 2470–2210 BC (calibrated)"
+    }
+   ]
+  },
+  {
+   "id": "D-02",
+   "period": "P01",
+   "topic_uk": "Myotragus and the first people: did they meet?",
+   "event_ids": [
+    "E-P01-03",
+    "E-P01-04"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Recent dating narrows the “gap” between the last Myotragus and the first people: animals and humans may have coexisted.",
+     "sources": [
+      "S-P01-08"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "The chronology remains rough: the statistical margin of the dates does not allow us to state firmly either coexistence or an ecological catastrophe before people arrived.",
+     "sources": [
+      "S-P01-06",
+      "S-P01-08"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We do not claim that people “wiped out” Myotragus: we present it as an open question, with the margins of error of the radiocarbon dates.",
+   "kids_framing_uk": "A riddle: the goat with a rodent’s teeth vanished at almost the same time as people appeared. Did they ever see it? Scientists don’t know for sure yet!",
+   "chapter": "ch01",
+   "events": [
+    {
+     "id": "E-P01-03",
+     "title": "The last known Myotragus",
+     "date": "c. 2830–2470 BC (calibrated)"
+    },
+    {
+     "id": "E-P01-04",
+     "title": "The first secure traces of people",
+     "date": "c. 2470–2210 BC (calibrated)"
+    }
+   ]
+  },
+  {
+   "id": "D-03",
+   "period": "P01",
+   "topic_uk": "What the talayots were for, and the society of the talayotic culture",
+   "event_ids": [
+    "E-P01-07",
+    "E-P01-06",
+    "E-P01-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Talayots were centres of communities (dwellings, working and symbolic buildings) with a hierarchical society and expanding settlements.",
+     "sources": [
+      "S-P01-01",
+      "S-P01-04"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Fortifications (such as the wall of Ses Païsses) point to growing conflict and a need for defence in the Iron Age; the exact role of each type of building is still debated.",
+     "sources": [
+      "S-P01-02",
+      "S-P01-06"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We separate descriptive facts {A} (layout, dates) from interpretations of function {B}/{E}, with no confident claims about rituals or language.",
+   "kids_framing_uk": "No one knows for certain what each talayot was built for: a tower, a house or a meeting place. We will look at the clues like real detectives.",
+   "chapter": "ch01",
+   "events": [
+    {
+     "id": "E-P01-07",
+     "title": "The first talayots go up",
+     "date": "c. 1000–800 BC"
+    },
+    {
+     "id": "E-P01-06",
+     "title": "Son Fornés: a settlement that lasted a thousand years",
+     "date": "1000–100 BC"
+    },
+    {
+     "id": "E-P01-08",
+     "title": "Ses Païsses gets a wall",
+     "date": "c. 650–540 BC"
+    }
+   ]
+  },
+  {
+   "id": "D-04",
+   "period": "P02",
+   "topic_uk": "Where the name “Balearic” comes from",
+   "event_ids": [
+    "E-P02-06"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "The ancient explanation: from the Greek ballein (“to throw”), because of the slingers’ fame; it is already given by Polybius.",
+     "sources": [
+      "S-P02-01",
+      "S-P02-02",
+      "S-P02-09"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Some philologists look for a non-Greek (Punic or native) origin of the name; there is no decisive proof.",
+     "sources": [
+      "S-P02-02"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We present the ancient etymology as testimony {C} and the alternatives as hypotheses {B}/{E}, without picking a “winner”.",
+   "kids_framing_uk": "The ancient Greeks thought the name came from the word “to throw”, because the locals threw stones with slings. The truth may be different, but this is the best-known version.",
+   "chapter": "ch02",
+   "events": [
+    {
+     "id": "E-P02-06",
+     "title": "Where does the name “Balearic” come from? The debate",
+     "date": "ancient authors (1st century BC – 1st century AD)"
+    }
+   ]
+  },
+  {
+   "id": "D-05",
+   "period": "P03",
+   "topic_uk": "When Palma and Pollentia were founded (123 BC or c. 70 BC)",
+   "event_ids": [
+    "E-P03-02",
+    "E-P03-01"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "The colonies were founded after the conquest of 123–122 BC, as the written tradition says (Livy, Florus, Orosius).",
+     "sources": [
+      "S-P02-04",
+      "S-P03-07",
+      "S-P03-08",
+      "S-P03-01"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Archaeology finds town buildings only from c. 70–60 BC; there were probably camps (castella) first, and the town was founded later.",
+     "sources": [
+      "S-P03-02",
+      "S-P03-03"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We show the clash of “texts against the spade”: 123 BC is the starting point of the tradition, while the town is confirmed by archaeology from the 1st century BC.",
+   "kids_framing_uk": "The Romans arrived in 123 BC, but archaeologists find the first real streets a little later. So first there was a military stronghold, and then a town.",
+   "chapter": "ch03",
+   "events": [
+    {
+     "id": "E-P03-02",
+     "title": "When were Palma and Pollentia founded? The debate",
+     "date": "123 BC or c. 70 BC?"
+    },
+    {
+     "id": "E-P03-01",
+     "title": "Metellus conquers the Balearics",
+     "date": "123–122 BC"
+    }
+   ]
+  },
+  {
+   "id": "D-06",
+   "period": "P03",
+   "topic_uk": "Pollentia’s crisis in the 3rd century: a blow or a slow decline",
+   "event_ids": [
+    "E-P03-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Destruction and fires around 270–280: a sharp crisis for the town.",
+     "sources": [
+      "S-P03-05"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "A gradual shrinking of the town’s area; life in the town went on into late antiquity.",
+     "sources": [
+      "S-P03-05",
+      "S-P03-06",
+      "S-P04-01"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We explain both models and which archaeological layers point to what, and avoid a one-off “catastrophe” without evidence.",
+   "kids_framing_uk": "A town does not always vanish suddenly: sometimes it quietly shrinks. Archaeologists argue about what happened to Pollentia.",
+   "chapter": "ch03",
+   "events": [
+    {
+     "id": "E-P03-08",
+     "title": "Pollentia’s crisis: what happened?",
+     "date": "3rd century AD"
+    }
+   ]
+  },
+  {
+   "id": "D-07",
+   "period": "P04",
+   "topic_uk": "The “dark centuries” of 455–902: break or continuity",
+   "event_ids": [
+    "E-P04-03",
+    "E-P04-06",
+    "E-P04-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Vandal and Byzantine rule brought political breaks and poor coverage in written sources; much is unknown.",
+     "sources": [
+      "S-P04-06",
+      "S-P04-07"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "New archaeological data (basilicas, Cabrera) show a lively Christian and trading life in the 5th–8th centuries, so these centuries should not be called “dark”.",
+     "sources": [
+      "S-P04-01",
+      "S-P04-04",
+      "S-P04-08"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We mark this as a “blank spot”: written sources are few, but archaeology points to active life, so we avoid words like “decline” and “wasteland” without evidence.",
+   "kids_framing_uk": "Few written histories survive from these centuries, but the earth keeps churches and ruins. It is like doing a jigsaw with many pieces missing.",
+   "chapter": "ch04",
+   "events": [
+    {
+     "id": "E-P04-03",
+     "title": "The Vandals seize the Balearics",
+     "date": "c. 455"
+    },
+    {
+     "id": "E-P04-06",
+     "title": "The Byzantines occupy the islands",
+     "date": "534"
+    },
+    {
+     "id": "E-P04-08",
+     "title": "The first Muslim raid",
+     "date": "707"
+    }
+   ]
+  },
+  {
+   "id": "D-08",
+   "period": "P05",
+   "topic_uk": "The conquest by Isam al-Khawlani: 902 or 903",
+   "event_ids": [
+    "E-P05-01"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Conquest in 902 (according to some accounts).",
+     "sources": [
+      "S-P05-01"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "903 (al-Himyari and others); the Arabic sources disagree among themselves.",
+     "sources": [
+      "S-P05-08",
+      "S-P05-05"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We give “902/903” and explain the difference in the Arabic sources; until they are fully checked against the primary texts, we do not choose one date.",
+   "kids_framing_uk": "The chroniclers wrote down different years, so we write “902 or 903”. Good historians do not pretend to know more precisely than they do.",
+   "chapter": "ch05",
+   "events": [
+    {
+     "id": "E-P05-01",
+     "title": "Isam al-Khawlani conquers Mallorca",
+     "date": "902 or 903"
+    }
+   ]
+  },
+  {
+   "id": "D-09",
+   "period": "P06",
+   "topic_uk": "The fate of the Muslim population after 1229",
+   "event_ids": [
+    "E-P06-06"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Mass enslavement and replacement of the population by colonists.",
+     "sources": [
+      "S-P06-05",
+      "S-P05-04"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Some Muslims stayed, and assimilation was gradual and long.",
+     "sources": [
+      "S-P06-05",
+      "S-P05-04"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We treat it as {E}: we present both models and the kinds of sources (the Repartiment, the Arabic chronicle) and avoid giving a single figure.",
+   "kids_framing_uk": "After 1229 life on the island changed sharply. Historians do not have one shared answer about what happened to the Muslims, and we will tell it honestly and without horrors.",
+   "chapter": "ch06",
+   "events": [
+    {
+     "id": "E-P06-06",
+     "title": "The fate of the Muslim population",
+     "date": "1230–1232 and after"
+    }
+   ]
+  },
+  {
+   "id": "D-10",
+   "period": "P06",
+   "topic_uk": "The fall of the last mountain castles: 1231 or 1232",
+   "event_ids": [
+    "E-P06-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "The last castles surrender at the end of 1231.",
+     "sources": [
+      "S-P05-04"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Resistance lasts until mid-1232; Pollença or Santueri castle is called “the last”.",
+     "sources": [
+      "S-P06-01",
+      "S-P05-04"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We give both chronologies and the different readings of the Llibre dels Fets, and mark it {E}.",
+   "kids_framing_uk": "James I wrote down his memories, and the defeated wrote theirs. The fight for the mountain castles lasted longer than you might think, and the dates differ a little.",
+   "chapter": "ch06",
+   "events": [
+    {
+     "id": "E-P06-08",
+     "title": "The last mountain castles: Alaró, Pollença, Santueri",
+     "date": "late 1231 or 1232"
+    }
+   ]
+  },
+  {
+   "id": "D-11",
+   "period": "P07",
+   "topic_uk": "The date of Ramon Llull’s death: late 1315 or 1316",
+   "event_ids": [
+    "E-P07-12"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "Most researchers reject the traditional date of 29 June 1315 (death after being beaten in Béjaïa); he was alive in Tunis at the end of 1315.",
+     "sources": [
+      "S-P07-10",
+      "S-P07-02"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Death at the end of 1315 or in spring 1316; the place (Tunis, a ship or Mallorca) is still uncertain.",
+     "sources": [
+      "S-P07-09",
+      "S-P07-10"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We show how the legend of a martyr’s death gave way to documents {D}/{E}; the clear date is “1315/16”.",
+   "kids_framing_uk": "People used to say that Llull was stoned to death on a particular day. But new documents showed that he was still writing books after it! So we don’t know the exact date.",
+   "chapter": "ch06",
+   "events": [
+    {
+     "id": "E-P07-12",
+     "title": "Ramon Llull dies",
+     "date": "December 1315 or 1316"
+    }
+   ]
+  },
+  {
+   "id": "D-12",
+   "period": "P09",
+   "topic_uk": "The Xuetes: the historiography of persecution and identity",
+   "event_ids": [
+    "E-P09-01"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "The Xuetes are descendants of converted Jews (conversos) who suffered social and religious discrimination for centuries; the persistence of the stigma is stressed.",
+     "sources": [
+      "S-P09-02",
+      "S-P09-05"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "New archival documents clarify the role of the Inquisition and of economics; researchers differ on how far these were religious, economic or social conflicts.",
+     "sources": [
+      "S-P09-07",
+      "S-P09-05"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We describe it with care: we separate Inquisition records {A}, interpretations of the causes {B}/{E} and the community’s memory today, with no generalisations of the “all Xuetes…” kind.",
+   "kids_framing_uk": "We will tell of people who were unfairly singled out among their neighbours. Historians are still studying why this happened, and it is an important lesson about respect.",
+   "chapter": "ch07",
+   "events": [
+    {
+     "id": "E-P09-01",
+     "title": "The Inquisition against the Xuetes",
+     "date": "6 May 1691"
+    }
+   ]
+  },
+  {
+   "id": "D-13",
+   "period": "P10",
+   "topic_uk": "Phylloxera or a structural crisis in wine-growing",
+   "event_ids": [
+    "E-P10-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "The main cause of the decline was the phylloxera of 1891.",
+     "sources": [
+      "S-P10-03"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "The structural crisis began before phylloxera (prices, markets, competition).",
+     "sources": [
+      "S-P10-02",
+      "S-P10-03"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We show phylloxera as the trigger in an already weakened industry, and avoid a single-cause story.",
+   "kids_framing_uk": "A tiny insect destroyed the vineyards, but they had problems before that too. History rarely has just one cause.",
+   "chapter": "ch08",
+   "events": [
+    {
+     "id": "E-P10-08",
+     "title": "Phylloxera destroys the vineyards",
+     "date": "1891"
+    }
+   ]
+  },
+  {
+   "id": "D-14",
+   "period": "P11",
+   "topic_uk": "The repression of 1936–1939: how many victims",
+   "event_ids": [
+    "E-P11-05",
+    "E-P11-03"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "We rely on documentarily verified lists with names and dates: this is the lower bound.",
+     "sources": [
+      "S-P11-02"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "Higher estimates include unrecorded killings; particular figures from consular reports still need checking.",
+     "sources": [
+      "S-P11-02",
+      "S-P11-03"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We give the lower bound from documents and the range of estimates with an explanation of the method, and no round “sensational” figures without a source.",
+   "kids_framing_uk": "This is about sad events. We give no frightening details but explain the main thing: there were unjust arrests, and historians make lists of names so that no one is forgotten.",
+   "chapter": "ch09",
+   "events": [
+    {
+     "id": "E-P11-05",
+     "title": "Repression: how many victims?",
+     "date": "1936–1939"
+    },
+    {
+     "id": "E-P11-03",
+     "title": "The military rising in Palma",
+     "date": "19 July 1936"
+    }
+   ]
+  },
+  {
+   "id": "D-15",
+   "period": "P11",
+   "topic_uk": "Catalan or “Mallorquin”: language policy and terms",
+   "event_ids": [
+    "E-P11-06",
+    "E-P12-02"
+   ],
+   "positions": [
+    {
+     "label_uk": "Position 1",
+     "summary_uk": "The philological consensus: Mallorquin is a dialect of Catalan (Alcover, Moll); the bans under Franco were aimed at Catalan as a whole.",
+     "sources": [
+      "S-CULT-05",
+      "S-P11-04",
+      "S-CULT-01"
+     ]
+    },
+    {
+     "label_uk": "Position 2",
+     "summary_uk": "In public politics there are also particular identity-based positions on the name of the language; the 1986 law and surveys record the use of the language.",
+     "sources": [
+      "S-P12-03",
+      "S-P12-04"
+     ]
+    }
+   ],
+   "adult_framing_uk": "We separate scholarly consensus from political quarrels and use “the Mallorcan dialect of Catalan”, presenting the dispute neutrally.",
+   "kids_framing_uk": "People on Mallorca speak their own language, which scholars consider a dialect of Catalan. What to call it is sometimes argued about, but everyone agrees it should be looked after.",
+   "chapter": "ch09",
+   "events": [
+    {
+     "id": "E-P11-06",
+     "title": "Francoism and the Catalan language",
+     "date": "1939–1975"
+    },
+    {
+     "id": "E-P12-02",
+     "title": "The Linguistic Normalisation Law",
+     "date": "19 April 1986"
+    }
+   ]
+  }
+ ]
+}
