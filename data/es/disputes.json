@@ -1,0 +1,598 @@
+{
+ "count": 15,
+ "disputes": [
+  {
+   "id": "D-01",
+   "period": "P01",
+   "topic_uk": "Cuándo llegaron los primeros pobladores",
+   "event_ids": [
+    "E-P01-05",
+    "E-P01-04"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Las huellas humanas fiables aparecen solo hacia 2400–2200 a. C.; las fechas más antiguas fueron descartadas tras una revisión crítica de las dataciones por radiocarbono.",
+     "sources": [
+      "S-P01-06",
+      "S-P01-05"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Parte de los investigadores (entre ellos Waldren anteriormente) admitía fechas más tempranas; no hay pruebas que cierren por completo la cuestión.",
+     "sources": [
+      "S-P01-07",
+      "S-P01-05"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Presentamos el consenso (hacia el III milenio a. C.) como opinión científica consolidada y las fechas tempranas como historia del debate, explicando por qué la metodología descartó parte de ellas.",
+   "kids_framing_uk": "Lo decimos con sinceridad: los científicos han hallado huellas humanas muy antiguas, pero no todas las fechas se han podido confirmar, así que los arqueólogos siguen debatiendo y buscando nuevas pistas.",
+   "chapter": "ch01",
+   "events": [
+    {
+     "id": "E-P01-05",
+     "title": "Cuándo llegó el ser humano: pregunta abierta",
+     "date": "¿IV–III milenio a. C. o hacia el 2300 a. C.?"
+    },
+    {
+     "id": "E-P01-04",
+     "title": "Primeras huellas humanas fiables",
+     "date": "hacia 2470–2210 a. C. (calibr.)"
+    }
+   ]
+  },
+  {
+   "id": "D-02",
+   "period": "P01",
+   "topic_uk": "Myotragus y los primeros humanos: ¿llegaron a encontrarse?",
+   "event_ids": [
+    "E-P01-03",
+    "E-P01-04"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Las dataciones más recientes acortan la «brecha» entre el último Myotragus y los primeros pobladores: es posible que animales y humanos coexistieran.",
+     "sources": [
+      "S-P01-08"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "La cronología sigue siendo imprecisa: el margen estadístico de error no permite afirmar con certeza ni la coexistencia ni una crisis ecológica anterior a la llegada humana.",
+     "sources": [
+      "S-P01-06",
+      "S-P01-08"
+     ]
+    }
+   ],
+   "adult_framing_uk": "No afirmamos que los humanos «exterminaran» al Myotragus: lo planteamos como una cuestión abierta marcada por los márgenes de error del radiocarbono.",
+   "kids_framing_uk": "Un misterio: la cabra-rata desapareció casi al mismo tiempo que llegaron las personas. ¿Llegaron a verse? ¡Los científicos aún no lo saben con seguridad!",
+   "chapter": "ch01",
+   "events": [
+    {
+     "id": "E-P01-03",
+     "title": "Último Myotragus conocido",
+     "date": "hacia 2830–2470 a. C. (calibr.)"
+    },
+    {
+     "id": "E-P01-04",
+     "title": "Primeras huellas humanas fiables",
+     "date": "hacia 2470–2210 a. C. (calibr.)"
+    }
+   ]
+  },
+  {
+   "id": "D-03",
+   "period": "P01",
+   "topic_uk": "Función de los talayots y sociedad de la cultura talayótica",
+   "event_ids": [
+    "E-P01-07",
+    "E-P01-06",
+    "E-P01-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Los talayots eran centros comunitarios (edificios residenciales, económicos y simbólicos) de una sociedad jerarquizada con poblados en expansión.",
+     "sources": [
+      "S-P01-01",
+      "S-P01-04"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Las fortificaciones (como la muralla de Ses Païsses) apuntan a un aumento de los conflictos y la defensa en la Edad del Hierro; el papel exacto de cada tipo de construcción sigue siendo objeto de debate.",
+     "sources": [
+      "S-P01-02",
+      "S-P01-06"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Distinguimos entre hechos descriptivos (plantas, fechas) e interpretaciones sobre su función, sin afirmaciones tajantes sobre rituales ni lengua.",
+   "kids_framing_uk": "Nadie sabe con certeza para qué se construyó cada talayot —si como torre, casa o lugar de reunión—, así que examinamos las pistas como auténticos detectives.",
+   "chapter": "ch01",
+   "events": [
+    {
+     "id": "E-P01-07",
+     "title": "Se levantan los primeros talayots",
+     "date": "hacia 1000–800 a. C."
+    },
+    {
+     "id": "E-P01-06",
+     "title": "Son Fornés: un poblado milenario",
+     "date": "1000–100 a. C."
+    },
+    {
+     "id": "E-P01-08",
+     "title": "Ses Païsses levanta su muralla",
+     "date": "hacia 650–540 a. C."
+    }
+   ]
+  },
+  {
+   "id": "D-04",
+   "period": "P02",
+   "topic_uk": "De dónde procede el nombre «Baleares»",
+   "event_ids": [
+    "E-P02-06"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Versión antigua: del griego ballein («lanzar»), por la fama de los honderos; ya la recoge Polibio.",
+     "sources": [
+      "S-P02-01",
+      "S-P02-02",
+      "S-P02-09"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Parte de los filólogos busca un origen no griego (púnico o autóctono); no existe una prueba concluyente.",
+     "sources": [
+      "S-P02-02"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Presentamos la etimología antigua como testimonio clásico y las alternativas como hipótesis, sin declarar un «ganador».",
+   "kids_framing_uk": "Los antiguos griegos creían que el nombre venía de la palabra «lanzar», porque los isleños lanzaban piedras con honda. Quizá el origen sea otro, pero esta es la explicación más conocida.",
+   "chapter": "ch02",
+   "events": [
+    {
+     "id": "E-P02-06",
+     "title": "¿De dónde viene el nombre «Baleares»? Pregunta abierta",
+     "date": "autores antiguos (siglo I a. C. – siglo I d. C.)"
+    }
+   ]
+  },
+  {
+   "id": "D-05",
+   "period": "P03",
+   "topic_uk": "Cuándo nacieron Palma y Pollentia (123 o hacia el 70 a. C.)",
+   "event_ids": [
+    "E-P03-02",
+    "E-P03-01"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Las colonias se fundaron tras la conquista de 123–122 a. C., según la tradición escrita (Livio, Floro, Orosio).",
+     "sources": [
+      "S-P02-04",
+      "S-P03-07",
+      "S-P03-08",
+      "S-P03-01"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "La arqueología solo documenta trazado urbano hacia 70–60 a. C.; probablemente primero hubo campamentos (castella) y la ciudad se fundó más tarde.",
+     "sources": [
+      "S-P03-02",
+      "S-P03-03"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Mostramos la tensión entre «el texto y la excavación»: el año 123 a. C. es el punto de partida de la tradición, mientras que la ciudad aparece confirmada por la arqueología a partir del siglo I a. C.",
+   "kids_framing_uk": "Los romanos llegaron en el 123 a. C., pero las primeras calles de verdad que encuentran los arqueólogos son algo posteriores. Así que primero hubo un fuerte militar y después una ciudad.",
+   "chapter": "ch03",
+   "events": [
+    {
+     "id": "E-P03-02",
+     "title": "¿Cuándo nacieron Palma y Pollentia? Pregunta abierta",
+     "date": "¿123 a. C. o hacia el 70 a. C.?"
+    },
+    {
+     "id": "E-P03-01",
+     "title": "Metelo conquista las Baleares",
+     "date": "123–122 a. C."
+    }
+   ]
+  },
+  {
+   "id": "D-06",
+   "period": "P03",
+   "topic_uk": "La crisis de Pollentia en el siglo III: golpe súbito o declive lento",
+   "event_ids": [
+    "E-P03-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Las destrucciones e incendios de hacia 270–280 reflejan una crisis brusca de la ciudad.",
+     "sources": [
+      "S-P03-05"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Hubo una reducción gradual del recinto urbano; la ciudad siguió habitada durante la Antigüedad tardía.",
+     "sources": [
+      "S-P03-05",
+      "S-P03-06",
+      "S-P04-01"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Explicamos ambos modelos y qué estratos arqueológicos respaldan cada uno, evitando hablar de una «catástrofe» única sin pruebas.",
+   "kids_framing_uk": "Una ciudad no siempre desaparece de golpe: a veces se va haciendo pequeña poco a poco. Los arqueólogos siguen discutiendo qué ocurrió con Pollentia.",
+   "chapter": "ch03",
+   "events": [
+    {
+     "id": "E-P03-08",
+     "title": "La crisis de Pollentia: ¿qué ocurrió?",
+     "date": "siglo III d. C."
+    }
+   ]
+  },
+  {
+   "id": "D-07",
+   "period": "P04",
+   "topic_uk": "Los «siglos oscuros» (455–902): ruptura o continuidad",
+   "event_ids": [
+    "E-P04-03",
+    "E-P04-06",
+    "E-P04-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "El dominio vándalo y bizantino trajo rupturas políticas y muy pocas fuentes escritas; quedan muchas lagunas.",
+     "sources": [
+      "S-P04-06",
+      "S-P04-07"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Los nuevos datos arqueológicos (basílicas, Cabrera) revelan una vida cristiana y comercial activa en los siglos V–VIII, por lo que no conviene llamarlos «siglos oscuros».",
+     "sources": [
+      "S-P04-01",
+      "S-P04-04",
+      "S-P04-08"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Señalamos la escasez documental: hay pocos textos, pero la arqueología demuestra una vida activa; evitamos términos como «decadencia» o «vacío» sin pruebas.",
+   "kids_framing_uk": "De estos siglos se conservan pocas historias escritas, pero la tierra guarda iglesias y ruinas. Es como montar un puzle al que le faltan muchas piezas.",
+   "chapter": "ch04",
+   "events": [
+    {
+     "id": "E-P04-03",
+     "title": "Los vándalos conquistan las Baleares",
+     "date": "hacia el 455"
+    },
+    {
+     "id": "E-P04-06",
+     "title": "Los bizantinos ocupan las islas",
+     "date": "534"
+    },
+    {
+     "id": "E-P04-08",
+     "title": "Primera incursión musulmana",
+     "date": "707"
+    }
+   ]
+  },
+  {
+   "id": "D-08",
+   "period": "P05",
+   "topic_uk": "La conquista de Isam al-Jawlani: ¿902 o 903?",
+   "event_ids": [
+    "E-P05-01"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "La conquista tuvo lugar en el 902 (según parte de las crónicas).",
+     "sources": [
+      "S-P05-01"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Ocurrió en el 903 (al-Himyari y otros autores); las fuentes árabes discrepan entre sí.",
+     "sources": [
+      "S-P05-08",
+      "S-P05-05"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Indicamos «902/903» y explicamos la divergencia entre las fuentes árabes, sin forzar una fecha única.",
+   "kids_framing_uk": "Los cronistas anotaron años distintos, por eso escribimos «902 o 903». Los buenos historiadores no fingen saber más exactitud de la que tienen.",
+   "chapter": "ch05",
+   "events": [
+    {
+     "id": "E-P05-01",
+     "title": "Isam al-Jawlani somete Mallorca",
+     "date": "902 o 903"
+    }
+   ]
+  },
+  {
+   "id": "D-09",
+   "period": "P06",
+   "topic_uk": "El destino de la población musulmana después de 1229",
+   "event_ids": [
+    "E-P06-06"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Esclavización masiva y sustitución de la población por colonos cristianos.",
+     "sources": [
+      "S-P06-05",
+      "S-P05-04"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Parte de la población musulmana permaneció en la isla y la asimilación fue gradual y prolongada.",
+     "sources": [
+      "S-P06-05",
+      "S-P05-04"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Lo tratamos como cuestión abierta: exponemos ambos modelos y los tipos de fuentes (Llibre del Repartiment, crónica árabe), sin dar una cifra cerrada.",
+   "kids_framing_uk": "Tras 1229 la vida en la isla cambió bruscamente. Los historiadores no coinciden del todo sobre qué ocurrió con la población musulmana, y lo contamos con honestidad y sin crudeza.",
+   "chapter": "ch06",
+   "events": [
+    {
+     "id": "E-P06-06",
+     "title": "El destino de la población musulmana",
+     "date": "1230–1232 y años posteriores"
+    }
+   ]
+  },
+  {
+   "id": "D-10",
+   "period": "P06",
+   "topic_uk": "La caída de los últimos castillos de montaña: ¿1231 o 1232?",
+   "event_ids": [
+    "E-P06-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Los últimos castillos se rinden a finales de 1231.",
+     "sources": [
+      "S-P05-04"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "La resistencia continúa hasta mediados de 1232; se señala como «último» el castillo de Pollença o el de Santueri.",
+     "sources": [
+      "S-P06-01",
+      "S-P05-04"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Presentamos las dos cronologías y las distintas lecturas del Llibre dels Fets.",
+   "kids_framing_uk": "Jaume I escribió sus recuerdos y los vencidos escribieron los suyos. La lucha por los castillos de montaña duró más de lo que parece y las fechas varían un poco.",
+   "chapter": "ch06",
+   "events": [
+    {
+     "id": "E-P06-08",
+     "title": "Los últimos castillos de montaña: Alaró, Pollença y Santueri",
+     "date": "finales de 1231 o 1232"
+    }
+   ]
+  },
+  {
+   "id": "D-11",
+   "period": "P07",
+   "topic_uk": "Fecha de la muerte de Ramon Llull: ¿finales de 1315 o 1316?",
+   "event_ids": [
+    "E-P07-12"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "La fecha tradicional del 29 de junio de 1315 (muerte tras ser lapidado en Bugía) ha sido descartada por la mayoría de los especialistas: seguía vivo en Túnez a finales de 1315.",
+     "sources": [
+      "S-P07-10",
+      "S-P07-02"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Murió a finales de 1315 o en la primavera de 1316; el lugar exacto (Túnez, un barco o Mallorca) sigue sin determinarse.",
+     "sources": [
+      "S-P07-09",
+      "S-P07-10"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Mostramos cómo la leyenda del martirio cedió ante los documentos; la datación más precisa es «1315/1316».",
+   "kids_framing_uk": "Antes se decía que habían apedreado a Llull un día concreto, pero nuevos documentos demostraron que en esa fecha seguía escribiendo libros. Por eso no sabemos el día exacto.",
+   "chapter": "ch06",
+   "events": [
+    {
+     "id": "E-P07-12",
+     "title": "Muere Ramon Llull",
+     "date": "diciembre de 1315 o 1316"
+    }
+   ]
+  },
+  {
+   "id": "D-12",
+   "period": "P09",
+   "topic_uk": "Los xuetes (chuetas): historiografía de la persecución y la identidad",
+   "event_ids": [
+    "E-P09-01"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Los xuetes son descendientes de judíos conversos que sufrieron discriminación social y religiosa durante siglos; se subraya la continuidad del estigma.",
+     "sources": [
+      "S-P09-02",
+      "S-P09-05"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Nuevos documentos de archivo precisan el papel de la Inquisición y de la economía; los historiadores valoran de distinta manera el peso de los factores religiosos, económicos y sociales.",
+     "sources": [
+      "S-P09-07",
+      "S-P09-05"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Abordamos el tema con rigor: distinguimos los documentos inquisitoriales, las interpretaciones sobre las causas y la memoria actual de la comunidad, sin generalizaciones.",
+   "kids_framing_uk": "Hablamos de personas a las que se señaló injustamente entre sus vecinos. Los historiadores siguen estudiando por qué ocurrió, y es una lección importante sobre el respeto.",
+   "chapter": "ch07",
+   "events": [
+    {
+     "id": "E-P09-01",
+     "title": "La Inquisición contra los xuetes",
+     "date": "6 de mayo de 1691"
+    }
+   ]
+  },
+  {
+   "id": "D-13",
+   "period": "P10",
+   "topic_uk": "¿Filoxera o crisis estructural de la viticultura?",
+   "event_ids": [
+    "E-P10-08"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "La causa principal del desplome fue la llegada de la filoxera en 1891.",
+     "sources": [
+      "S-P10-03"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "La crisis estructural había comenzado antes de la filoxera (precios, mercados y competencia).",
+     "sources": [
+      "S-P10-02",
+      "S-P10-03"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Mostramos la filoxera como detonante en un sector ya debilitado, evitando explicaciones de causa única.",
+   "kids_framing_uk": "Un insecto diminuto destruyó los viñedos, pero ya arrastraban problemas desde antes. En historia, casi nunca hay una sola causa.",
+   "chapter": "ch08",
+   "events": [
+    {
+     "id": "E-P10-08",
+     "title": "La filoxera arrasa los viñedos",
+     "date": "1891"
+    }
+   ]
+  },
+  {
+   "id": "D-14",
+   "period": "P11",
+   "topic_uk": "Represión de 1936–1939: cuántas víctimas hubo",
+   "event_ids": [
+    "E-P11-05",
+    "E-P11-03"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Partimos de listas verificadas documentalmente con nombres y fechas, que marcan el límite mínimo.",
+     "sources": [
+      "S-P11-02"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "Las estimaciones más altas incluyen asesinatos no registrados; ciertas cifras procedentes de informes consulares requieren aún verificación documental.",
+     "sources": [
+      "S-P11-02",
+      "S-P11-03"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Indicamos el mínimo documentado y el abanico de estimaciones explicando el método, sin cifras redondas ni sensacionalistas carentes de fuente.",
+   "kids_framing_uk": "Se trata de hechos tristes. No entramos en detalles duros, sino en lo esencial: hubo detenciones injustas y los historiadores elaboran listas con nombres para que nadie caiga en el olvido.",
+   "chapter": "ch09",
+   "events": [
+    {
+     "id": "E-P11-05",
+     "title": "La represión: ¿cuántas víctimas hubo?",
+     "date": "1936–1939"
+    },
+    {
+     "id": "E-P11-03",
+     "title": "Golpe militar en Palma",
+     "date": "19 de julio de 1936"
+    }
+   ]
+  },
+  {
+   "id": "D-15",
+   "period": "P11",
+   "topic_uk": "Catalán o «mallorquín»: política lingüística y terminología",
+   "event_ids": [
+    "E-P11-06",
+    "E-P12-02"
+   ],
+   "positions": [
+    {
+     "label_uk": "Postura 1",
+     "summary_uk": "Consenso filológico: el mallorquín es una variedad dialectal del catalán (Alcover, Moll); las prohibiciones del franquismo iban dirigidas contra el catalán en su conjunto.",
+     "sources": [
+      "S-CULT-05",
+      "S-P11-04",
+      "S-CULT-01"
+     ]
+    },
+    {
+     "label_uk": "Postura 2",
+     "summary_uk": "En la política pública también surgen posturas identitarias sobre el nombre de la lengua; la ley de 1986 y las encuestas recogen su uso social.",
+     "sources": [
+      "S-P12-03",
+      "S-P12-04"
+     ]
+    }
+   ],
+   "adult_framing_uk": "Separamos el consenso científico de los debates políticos; empleamos «variedad mallorquina del catalán» y exponemos la discusión de forma neutral.",
+   "kids_framing_uk": "En Mallorca la gente habla su propia lengua, que los lingüistas consideran una variedad del catalán. A veces se discute cómo llamarla, pero todos coinciden en que hay que cuidarla.",
+   "chapter": "ch09",
+   "events": [
+    {
+     "id": "E-P11-06",
+     "title": "El franquismo y la lengua catalana",
+     "date": "1939–1975"
+    },
+    {
+     "id": "E-P12-02",
+     "title": "Ley de Normalización Lingüística",
+     "date": "19 de abril de 1986"
+    }
+   ]
+  }
+ ]
+}

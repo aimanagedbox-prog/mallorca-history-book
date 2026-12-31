@@ -1,0 +1,218 @@
+{
+ "count": 6,
+ "routes": [
+  {
+   "id": "palma-old-town",
+   "stops": [
+    {
+     "place_id": "patis-palma",
+     "stay_uk": "20–30 min",
+     "tip_uk": "Empiecen por las callejuelas tranquilas alrededor de Can Vivot a primera hora: fíjense en los arcos de piedra, las escalinatas y los escudos de las familias mallorquinas."
+    },
+    {
+     "place_id": "banys-arabs",
+     "stay_uk": "20–30 min",
+     "tip_uk": "A cinco minutos a pie hacia el sur: el único monumento conservado de la Madina Mayurqa islámica, con un jardín silencioso en su interior."
+    },
+    {
+     "place_id": "catedral-la-seu",
+     "stay_uk": "45–60 min",
+     "tip_uk": "Conviene entrar por la mañana, cuando el sol atraviesa el gran rosetón; comprueben el horario vigente en Google Maps."
+    },
+    {
+     "place_id": "palau-almudaina",
+     "stay_uk": "40–50 min",
+     "tip_uk": "Situado justo enfrente de la catedral: un lugar ideal para comparar las huellas de la fortaleza árabe con la residencia gótica de los reyes de Mallorca."
+    },
+    {
+     "place_id": "sa-llotja",
+     "stay_uk": "20–30 min",
+     "tip_uk": "Final a pocos minutos por el paseo marítimo: entrada libre a la sala de columnas helicoidales de Guillem Sagrera, con muchos cafés cercanos para comer."
+    }
+   ],
+   "title_uk": "La Palma antigua en medio día",
+   "subtitle_uk": "Patis, Baños Árabes, La Seu, Almudaina y Sa Llotja (La Lonja)",
+   "duration_uk": "Medio día · 3–4 h",
+   "transport_uk": "A pie",
+   "audience": "all",
+   "kids_ok": true,
+   "best_time_uk": "Por la mañana (9:00–12:30): calles más tranquilas, luz suave en las fachadas y menos colas en la catedral.",
+   "summary_uk": "Un cómodo paseo a pie por el corazón histórico de Palma, sin coche ni rodeos: desde los recoletos patis medievales y los Baños Árabes hasta el frente gótico del puerto."
+  },
+  {
+   "id": "tramuntana-scenic",
+   "stops": [
+    {
+     "place_id": "torre-del-verger",
+     "stay_uk": "15–20 min",
+     "tip_uk": "Primera parada panorámica junto a la carretera Ma-10: pequeño apartadero para aparcar y vista abierta de la costa rocosa."
+    },
+    {
+     "place_id": "banyalbufar",
+     "stay_uk": "30–40 min",
+     "tip_uk": "A pocos minutos en coche hacia el nordeste: paseen entre los bancales de piedra levantados ya en tiempos de Mayurqa y tomen un café frente al mar."
+    },
+    {
+     "place_id": "cartoixa-valldemossa",
+     "stay_uk": "60–90 min",
+     "tip_uk": "Parada ideal para pasear y almorzar en el centro de Valldemossa; dejen el coche en el aparcamiento municipal a la entrada del pueblo."
+    },
+    {
+     "place_id": "son-marroig",
+     "stay_uk": "35–45 min",
+     "tip_uk": "Breve trayecto hacia el norte hasta la finca del archiduque Ludwig Salvator, con su templete de mármol blanco sobre la peña de Sa Foradada."
+    },
+    {
+     "place_id": "barranc-biniaraix",
+     "stay_uk": "45–60 min",
+     "tip_uk": "Final en el valle de Sóller: suban al menos los primeros 15–20 minutos por la antigua calzada empedrada del GR-221 con calzado cómodo."
+    }
+   ],
+   "title_uk": "Serra de Tramuntana: la carretera de montaña Ma-10",
+   "subtitle_uk": "Torres vigía, bancales de Banyalbufar, Valldemossa, Son Marroig y Biniaraix",
+   "duration_uk": "Día completo · 6–7 h",
+   "transport_uk": "Coche",
+   "audience": "all",
+   "kids_ok": true,
+   "best_time_uk": "Salgan antes de las 9:00 para encontrar aparcamiento en Valldemossa y recorrer las curvas de montaña con menos tráfico de frente.",
+   "summary_uk": "Ruta panorámica por la mítica Ma-10 de oeste a nordeste sin volver sobre sus pasos: torres contra piratas, bancales árabes y fincas románticas."
+  },
+  {
+   "id": "north-pollentia-formentor",
+   "stops": [
+    {
+     "place_id": "s-albufera",
+     "stay_uk": "60–75 min",
+     "tip_uk": "Aparquen junto a la entrada en la Ma-12 y lleven agua: la visita matinal ofrece sombra en los senderos llanos y la mayor actividad de aves."
+    },
+    {
+     "place_id": "pollentia",
+     "stay_uk": "50–60 min",
+     "tip_uk": "A 10 minutos al norte, junto a las murallas de la Alcúdia antigua: empiecen por el foro y el barrio residencial, y coman en el casco histórico de Alcúdia."
+    },
+    {
+     "place_id": "teatre-roma-pollentia",
+     "stay_uk": "25–30 min",
+     "tip_uk": "A solo unos minutos del yacimiento principal de Pollentia: un singular teatro romano excavado directamente en la roca natural."
+    },
+    {
+     "place_id": "cap-de-formentor",
+     "stay_uk": "60–75 min",
+     "tip_uk": "En verano se restringe el acceso de vehículos privados al faro; conviene entonces tomar el autobús lanzadera estacional del TIB desde Port de Pollença."
+    }
+   ],
+   "title_uk": "El norte de la isla: S'Albufera, Pollentia y Formentor",
+   "subtitle_uk": "Humedales protegidos, la capital romana en Alcúdia y los acantilados del Cap de Formentor",
+   "duration_uk": "Día completo · 6–7 h",
+   "transport_uk": "Coche",
+   "audience": "all",
+   "kids_ok": true,
+   "best_time_uk": "Por la mañana, observación de aves en S'Albufera y ruinas romanas antes del calor del mediodía; dejen Formentor para la tarde.",
+   "summary_uk": "Recorrido lineal por las bahías del norte de Mallorca de sur a norte: del parque natural de marismas, pasando por la antigua Pollentia, hasta el faro más septentrional de la isla."
+  },
+  {
+   "id": "ancient-south-east",
+   "stops": [
+    {
+     "place_id": "capocorb-vell",
+     "stay_uk": "40–50 min",
+     "tip_uk": "Cómodo punto de partida en el sur, cerca de Llucmajor: cinco talayots monumentales justo junto al aparcamiento; comprueben el día de cierre antes de ir."
+    },
+    {
+     "place_id": "cala-mondrago",
+     "stay_uk": "75–90 min",
+     "tip_uk": "Pausa lógica junto al mar y descanso en el parque natural de Santanyí: un corto paseo por el sendero de pinos entre Cala Mondragó y S'Amarador."
+    },
+    {
+     "place_id": "museu-historia-manacor",
+     "stay_uk": "40–50 min",
+     "tip_uk": "Desplazamiento hacia el interior hasta Manacor: este museo conserva los mosaicos paleocristianos rescatados de la basílica de Son Peretó."
+    },
+    {
+     "place_id": "son-pereto",
+     "stay_uk": "25–30 min",
+     "tip_uk": "A 10 minutos hacia el nordeste por la Ma-15: recinto arqueológico al aire libre con un baptisterio de los siglos V–VI."
+    },
+    {
+     "place_id": "ses-paisses",
+     "stay_uk": "40–50 min",
+     "tip_uk": "Última parada en Artà: imponente puerta ciclópea y poblado talayótico a la sombra de encinas centenarias."
+    }
+   ],
+   "title_uk": "Piedras talayóticas y costa oriental",
+   "subtitle_uk": "Capocorb Vell, Cala Mondragó, museo de Manacor, Son Peretó y Ses Païsses",
+   "duration_uk": "Día completo · 6–7 h",
+   "transport_uk": "Coche",
+   "audience": "all",
+   "kids_ok": true,
+   "best_time_uk": "Primavera, otoño o primera hora de la mañana en verano: los yacimientos al aire libre apenas tienen sombra, así que el sombrero y el agua son imprescindibles.",
+   "summary_uk": "Viaje por tres milenios en el sur y el este de la isla: de las torres de piedra de la Edad del Bronce al parque natural y los mosaicos paleocristianos."
+  },
+  {
+   "id": "family-explorer-quest",
+   "stops": [
+    {
+     "place_id": "castell-de-bellver",
+     "stay_uk": "50–60 min",
+     "tip_uk": "Empiecen en la colina de Bellver mientras hace fresco: suban a la terraza superior para contemplar toda la Badia de Palma y busquen ángulos rectos."
+    },
+    {
+     "place_id": "es-baluard",
+     "stay_uk": "35–45 min",
+     "tip_uk": "Bajen a las murallas renacentistas de Palma: a los niños les encantará recorrer la parte alta de los baluartes con vistas al puerto y a la catedral."
+    },
+    {
+     "place_id": "museu-de-mallorca",
+     "stay_uk": "40–50 min",
+     "tip_uk": "A 10 minutos a pie por el casco antiguo: salas compactas con hallazgos fenicios, romanos y árabes; una buena pausa al fresco."
+    },
+    {
+     "place_id": "ferrocarril-soller",
+     "stay_uk": "30–40 min",
+     "tip_uk": "Final en la estación histórica de 1912 junto a la Plaça d'Espanya: observen los vagones de madera y, si les apetece, prolonguen el día viajando hasta Sóller."
+    }
+   ],
+   "title_uk": "Ruta familiar de exploradores (8–12 años)",
+   "subtitle_uk": "Castillo circular de Bellver, baluartes de Es Baluard, Museu de Mallorca y tren de madera de Sóller",
+   "duration_uk": "Medio día · 3–4 h",
+   "transport_uk": "Coche / autobús + a pie",
+   "audience": "kids",
+   "kids_ok": true,
+   "best_time_uk": "Primera mitad del día (9:30–13:30): trayectos cortos dentro de Palma, muchos detalles visuales y poco cansancio para los niños.",
+   "summary_uk": "Un recorrido familiar dinámico por Palma con «Misiones de explorador» en cada parada: sin largos puertos de montaña, pero con un castillo circular, una fortaleza y un tren de madera."
+  },
+  {
+   "id": "soller-train-gardens",
+   "stops": [
+    {
+     "place_id": "ferrocarril-soller",
+     "stay_uk": "20–30 min",
+     "tip_uk": "Lleguen con margen a la estación: el tren histórico atraviesa 13 túneles en la sierra; el horario cambia según la temporada, así que conviene consultarlo antes."
+    },
+    {
+     "place_id": "jardins-alfabia",
+     "stay_uk": "50–60 min",
+     "tip_uk": "Situados justo a la salida sur del túnel de Sóller, en Bunyola: una umbrosa avenida de fuentes, pérgola y casa señorial antigua."
+    },
+    {
+     "place_id": "barranc-biniaraix",
+     "stay_uk": "45–60 min",
+     "tip_uk": "Breve ascenso por el sendero empedrado en el valle de Sóller, ideal para almorzar después en la plaza mayor del pueblo."
+    },
+    {
+     "place_id": "torre-picada",
+     "stay_uk": "45–60 min",
+     "tip_uk": "Desde Port de Sóller sube un pintoresco sendero peatonal hasta la torre vigía del siglo XVI, con vista abierta a la bahía y al mar."
+    }
+   ],
+   "title_uk": "El valle de Sóller: tren, jardines y torre contra piratas",
+   "subtitle_uk": "Estación del tren histórico, jardines de Alfàbia, Barranc de Biniaraix y Torre Picada",
+   "duration_uk": "Día completo · 5–6 h",
+   "transport_uk": "Tren + autobús o coche",
+   "audience": "all",
+   "kids_ok": true,
+   "best_time_uk": "Tomen el tren de la mañana desde Palma para llegar con calma a los jardines de Alfàbia y ver la puesta de sol en Port de Sóller.",
+   "summary_uk": "Corredor directo al norte de Palma a través del puerto de Bunyola hasta el valle de naranjos de Sóller: un ferrocarril clásico de 1912, jardines de raíz árabe y una torre vigía sobre la bahía."
+  }
+ ]
+}

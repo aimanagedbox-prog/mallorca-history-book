@@ -1,0 +1,533 @@
+{
+ "count": 30,
+ "eras": [
+  {
+   "id": "ancient",
+   "label_uk": "Cap. 1–3 Antigüedad",
+   "chapters": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "medieval",
+   "label_uk": "Cap. 4–6 Edad Media",
+   "chapters": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "early_modern",
+   "label_uk": "Cap. 7–9 Edad Moderna",
+   "chapters": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "modern",
+   "label_uk": "Cap. 10–12 Contemporánea",
+   "chapters": [
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "capocorb-vell",
+   "name_uk": "Capocorb Vell",
+   "name_orig": "Talaiot Capocorb Vell (Llucmajor)",
+   "maps_query": "Talaiot Capocorb Vell, Llucmajor, Mallorca",
+   "lat": 39.3976,
+   "lng": 2.82422,
+   "region_uk": "Sur y Pla",
+   "chapters": [
+    1
+   ],
+   "era_group": "ancient",
+   "summary_uk": "Uno de los poblados talayóticos más antiguos y mejor estudiados de Mallorca: cinco torres monumentales de piedra y barrios de viviendas anteriores a Roma.",
+   "adult_tip_uk": "Acceso por la carretera Ma-6014 (km 23), con un pequeño bar junto al aparcamiento; el recinto arqueológico abre todos los días salvo los jueves (entrada ~3 €). Fíjense en la combinación de tres talayots cuadrados y dos circulares levantados en piedra en seco, sin mortero.",
+   "kids_mission_uk": "Cazador de formas: rodea las cinco torres de piedra y cuenta cuántas son redondas y cuántas cuadradas. Compruébalo: ¡tres talayots cuadrados y dos redondos!"
+  },
+  {
+   "id": "ses-paisses",
+   "name_uk": "Ses Païsses",
+   "name_orig": "Poblat talaiòtic de Ses Païsses (Artà)",
+   "maps_query": "Poblat talaiòtic de Ses Païsses, Artà, Mallorca",
+   "lat": 39.6874,
+   "lng": 3.3538,
+   "region_uk": "Este",
+   "chapters": [
+    1
+   ],
+   "era_group": "ancient",
+   "summary_uk": "Poblado talayótico de la Edad del Hierro en un encinar a las afueras de Artà, rodeado por una muralla defensiva ciclópea.",
+   "adult_tip_uk": "Deténganse ante la puerta sudeste: las jambas y el dintel están formados por tres bloques descomunales de varias toneladas, encajados sin mortero.",
+   "kids_mission_uk": "Colócate bajo la puerta principal de Ses Païsses y mira hacia arriba a los tres bloques gigantescos de piedra. ¡Imagina cuántas personas harían falta para levantar una mole así sin grúa!"
+  },
+  {
+   "id": "son-real",
+   "name_uk": "Necrópolis de Son Real",
+   "name_orig": "Necròpolis de Son Real",
+   "maps_query": "Necròpolis de Son Real, Santa Margalida, Mallorca",
+   "lat": 39.75497,
+   "lng": 3.18222,
+   "region_uk": "Norte",
+   "chapters": [
+    1,
+    2
+   ],
+   "era_group": "ancient",
+   "summary_uk": "Singular necrópolis costera de los siglos VII–II a. C. en un promontorio rocoso de la bahía de Alcúdia, con más de un centenar de tumbas-talayot en miniatura.",
+   "adult_tip_uk": "Se llega por un sendero costero de 20–30 minutos a pie desde Can Picafort; la mejor luz llega al atardecer, cuando destacan las formas rectangulares y de herradura de las tumbas.",
+   "kids_mission_uk": "Cuenta cuántas formas distintas tienen las antiguas construcciones de piedra junto al mar —redondas, cuadradas o de herradura— y fíjate hacia dónde miran sus entradas."
+  },
+  {
+   "id": "museu-de-mallorca",
+   "name_uk": "Museu de Mallorca",
+   "name_orig": "Museu de Mallorca (Palma)",
+   "maps_query": "Museu de Mallorca, Palma, Mallorca",
+   "lat": 39.56722,
+   "lng": 2.65073,
+   "region_uk": "Palma",
+   "chapters": [
+    2,
+    3
+   ],
+   "era_group": "ancient",
+   "summary_uk": "Principal museo histórico y arqueológico de la isla, instalado en el palacio renacentista de Ca la Gran Cristiana, en la Palma antigua.",
+   "adult_tip_uk": "El museo del palacio de Ca la Gran Cristiana está abierto al público (colección permanente de arte y exposiciones temporales de arqueología; las salas fijas de arqueología llevan tiempo en reforma, por lo que para una gran colección romana conviene visitar también el Museu Monogràfic de Pol·lèntia en Alcúdia).",
+   "kids_mission_uk": "Busca en las vitrinas las figurillas de bronce de guerreros con casco y el brazo levantado (los «Martes baleáricos») y comprueba si alguno conserva todavía su lanza."
+  },
+  {
+   "id": "puig-de-sa-morisca",
+   "name_uk": "Puig de sa Morisca",
+   "name_orig": "Parc Arqueològic Puig de sa Morisca (Santa Ponça)",
+   "maps_query": "Parc Arqueològic Puig de sa Morisca, Santa Ponça, Mallorca",
+   "lat": 39.5088,
+   "lng": 2.48391,
+   "region_uk": "Palma",
+   "chapters": [
+    2
+   ],
+   "era_group": "ancient",
+   "summary_uk": "Parque arqueológico en una colina costera sobre la bahía de Santa Ponça, donde la comunidad talayótica local comerciaba con mercaderes fenicios y púnicos.",
+   "adult_tip_uk": "Entrada gratuita las 24 horas y aparcamiento gratuito junto al acceso principal en el Carrer del Puig de na Morisca. Lleven calzado cómodo: el sendero hasta la cima y los miradores es empinado y pedregoso.",
+   "kids_mission_uk": "Sube a lo alto de la colina sobre la bahía e imagina que eres el vigía: ¿hasta dónde alcanzas a ver el mar y qué intercambiarías con los antiguos mercaderes por una copa de bronce?"
+  },
+  {
+   "id": "pollentia",
+   "name_uk": "Ciudad romana de Pollentia",
+   "name_orig": "Ciutat Romana de Pol·lèntia (Alcúdia)",
+   "maps_query": "Ciutat Romana de Pol·lèntia, Alcúdia, Mallorca",
+   "lat": 39.84931,
+   "lng": 3.12242,
+   "region_uk": "Norte",
+   "chapters": [
+    3
+   ],
+   "era_group": "ancient",
+   "summary_uk": "La ciudad romana mejor conservada de las Baleares, fundada tras la campaña del cónsul Quinto Cecilio Metelo en el 123 a. C. junto a la actual Alcúdia.",
+   "adult_tip_uk": "Recorran el barrio residencial de Sa Portella (la «Casa de los Dos Tesoros»), el Foro con su Capitolio y visiten el Museu Monogràfic de Pol·lèntia en el centro de Alcúdia.",
+   "kids_mission_uk": "Contador de columnas: pasea por la calle empedrada de Sa Portella, cuenta las columnas que siguen en pie y localiza el patio abierto o atrio. ¿Para qué necesitaba una casa romana un patio sin techo?"
+  },
+  {
+   "id": "teatre-roma-pollentia",
+   "name_uk": "Teatro romano de Pollentia",
+   "name_orig": "Teatre Romà de Pol·lèntia (Alcúdia)",
+   "maps_query": "Teatre Romà de Pol·lèntia, Alcúdia, Mallorca",
+   "lat": 39.84736,
+   "lng": 3.12641,
+   "region_uk": "Norte",
+   "chapters": [
+    3
+   ],
+   "era_group": "ancient",
+   "summary_uk": "Teatro antiguo de finales del siglo I d. C., cuyas gradas están excavadas directamente en la roca caliza natural al sur del Foro romano.",
+   "adult_tip_uk": "El acceso oficial al teatro romano se realiza a través del conjunto arqueológico de Pollentia en Alcúdia. Observen las gradas semicirculares (cávea) talladas directamente en la roca madre para unos 1.000 espectadores.",
+   "kids_mission_uk": "Acústica de la roca: sube a la grada de piedra más alta y pide a alguien de tu familia que diga una palabra en voz baja desde el escenario. ¡Comprueba si se oye sin micrófono!"
+  },
+  {
+   "id": "museu-historia-manacor",
+   "name_uk": "Museu d'Història de Manacor (Torre dels Enagistes)",
+   "name_orig": "Museu d'Història de Manacor (Torre dels Enagistes)",
+   "maps_query": "Museu d'Història de Manacor, Manacor, Mallorca",
+   "lat": 39.558,
+   "lng": 3.2178,
+   "region_uk": "Este",
+   "chapters": [
+    4
+   ],
+   "era_group": "medieval",
+   "summary_uk": "Principal museo del patrimonio paleocristiano del este de Mallorca, en una torre medieval del siglo XIV: aquí se conservan los mosaicos originales de las basílicas de Son Peretó y Sa Carrotxa, incluida la célebre lápida de Baleria.",
+   "adult_tip_uk": "Entrada gratuita y aparcamiento propio (Ctra. de Cales de Mallorca, km 1,5). Conviene combinar la visita con las ruinas de la basílica de Son Peretó, a 10 minutos en coche, para unir mosaicos y arquitectura de los siglos V–VII.",
+   "kids_mission_uk": "Encuentra en la sala de mosaicos paleocristianos la lápida de piedra de Baleria con su inscripción en latín y fíjate en las diminutas piedrecillas de colores (teselas) con las que los artesanos formaron los dibujos hace más de mil cuatrocientos años."
+  },
+  {
+   "id": "son-pereto",
+   "name_uk": "Basílica de Son Peretó",
+   "name_orig": "Basílica de Son Peretó (Manacor)",
+   "maps_query": "Basílica de Son Peretó, Manacor, Mallorca",
+   "lat": 39.5964,
+   "lng": 3.2651,
+   "region_uk": "Este",
+   "chapters": [
+    4
+   ],
+   "era_group": "medieval",
+   "summary_uk": "Conjunto paleocristiano de los siglos V–VII entre Manacor y Sant Llorenç, con los cimientos de una basílica de tres naves y su baptisterio.",
+   "adult_tip_uk": "Recinto arqueológico gratuito al aire libre junto a la Ma-15, cerca de Manacor, con aparcamiento sin coste y paneles informativos; se conservan los muros de la basílica y el baptisterio con dos pilas. Los mosaicos policromos originales se exhiben cerca, en el Museu d'Història de Manacor.",
+   "kids_mission_uk": "El enigma de la cruz: colócate junto a la pila de piedra de Son Peretó y observa su forma desde arriba. Fíjate en los escalones interiores y piensa para qué ceremonia se diseñó así."
+  },
+  {
+   "id": "banyalbufar",
+   "name_uk": "Mirador de Banyalbufar y bancales",
+   "name_orig": "Mirador Banyalbufar (Marjades)",
+   "maps_query": "Mirador Banyalbufar, Banyalbufar, Mallorca",
+   "lat": 39.6917,
+   "lng": 2.5141,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    5
+   ],
+   "era_group": "medieval",
+   "summary_uk": "Pueblo de montaña cuyo nombre deriva del árabe «viña junto al mar», rodeado de cientos de bancales de piedra regados por canales subterráneos (qanats).",
+   "adult_tip_uk": "Caminen por los senderos entre muros de piedra en seco (pedra en sec) para ver las acequias (síquies) vivas por las que el agua de la montaña sigue repartiéndose entre las parcelas.",
+   "kids_mission_uk": "Ingeniero de laderas: cuenta cuántos «escalones» o bancales de piedra caben entre la carretera y el mar, y explica por qué sin esos muros la lluvia arrastraría la tierra cuesta abajo."
+  },
+  {
+   "id": "banys-arabs",
+   "name_uk": "Baños Árabes de Palma",
+   "name_orig": "Banys Àrabs (Palma)",
+   "maps_query": "Banys Àrabs, Palma, Mallorca",
+   "lat": 39.56664,
+   "lng": 2.651,
+   "region_uk": "Palma",
+   "chapters": [
+    5
+   ],
+   "era_group": "medieval",
+   "summary_uk": "El monumento mejor conservado de la Madina Mayurqa islámica de los siglos X–XI: una sala abovedada sobre doce columnas con un tranquilo jardín interior.",
+   "adult_tip_uk": "Fíjense en las doce columnas: son spolia (piezas reutilizadas) procedentes de edificios romanos, bizantinos y cordobeses, de modo que ningún par de capiteles se repite.",
+   "kids_mission_uk": "Caza de capiteles: rodea las doce columnas de la sala con cúpula y busca las dos menos parecidas entre sí. ¿Por qué los antiguos constructores no las hicieron todas iguales?"
+  },
+  {
+   "id": "barranc-biniaraix",
+   "name_uk": "Barranc de Biniaraix y sendero GR-221",
+   "name_orig": "Barranc de Biniaraix (GR-221, Sóller)",
+   "maps_query": "Barranc de Biniaraix, Sóller, Mallorca",
+   "lat": 39.76679,
+   "lng": 2.74692,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    5,
+    11,
+    12
+   ],
+   "era_group": "modern",
+   "summary_uk": "Camino empedrado a lo largo del célebre barranco sobre el valle de Sóller, joya de la ruta de piedra en seco GR-221 en la Serra de Tramuntana (Patrimonio de la UNESCO).",
+   "adult_tip_uk": "Incluso un ascenso breve desde la aldea de Biniaraix descubre cientos de metros de antigua calzada empedrada y bancales escalonados de olivos levantados sin una gota de cemento.",
+   "kids_mission_uk": "Prueba del cemento: acércate bien a uno de los muros de piedra del barranco y revisa las juntas entre los bloques. ¿Ves cemento? (Compruébalo: ¡no, es técnica de pedra en sec!)"
+  },
+  {
+   "id": "jardins-alfabia",
+   "name_uk": "Jardins d'Alfàbia",
+   "name_orig": "Jardins d'Alfàbia (Bunyola)",
+   "maps_query": "Jardins d'Alfàbia, Bunyola, Mallorca",
+   "lat": 39.7164,
+   "lng": 2.69254,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    5
+   ],
+   "era_group": "medieval",
+   "summary_uk": "Finca histórica al pie del puerto de Sóller con un complejo sistema hidráulico de origen andalusí, avenida de fuentes y jardines.",
+   "adult_tip_uk": "Los jardines abren por temporada (por lo general de mediados de febrero a finales de octubre; cierran en invierno). Fíjense en la pérgola con surtidores que funcionan por gravedad desde las fuentes de la sierra y en la red árabe de canales.",
+   "kids_mission_uk": "Cruza bajo la pérgola de piedra con fuentes y sigue el rastro del agua que baja de la montaña: ¿cómo lograron los antiguos ingenieros hacerla brotar sin bombas eléctricas?"
+  },
+  {
+   "id": "palau-almudaina",
+   "name_uk": "Palau Reial de l'Almudaina",
+   "name_orig": "Palau Reial de l'Almudaina (Palma)",
+   "maps_query": "Palau Reial de l'Almudaina, Palma, Mallorca",
+   "lat": 39.56759,
+   "lng": 2.64681,
+   "region_uk": "Palma",
+   "chapters": [
+    5,
+    6
+   ],
+   "era_group": "medieval",
+   "summary_uk": "Residencia real junto a La Seu, reconstruida por el rey Jaume II a principios del siglo XIV directamente sobre los muros del alcázar islámico.",
+   "adult_tip_uk": "Observen el contraste entre las sólidas torres exteriores de la fortaleza, la capilla gótica de Santa Anna y los patios interiores, donde perduran restos de los baños medievales.",
+   "kids_mission_uk": "Detective de épocas: mira los muros del palacio desde el lado del mar y busca en la torre la figura del arcángel que hace de veleta. Recuerda quién vivía en esta fortaleza antes de la llegada de Jaume I."
+  },
+  {
+   "id": "castell-de-bellver",
+   "name_uk": "Castell de Bellver",
+   "name_orig": "Castell de Bellver (Palma)",
+   "maps_query": "Castell de Bellver, Palma, Mallorca",
+   "lat": 39.56381,
+   "lng": 2.61935,
+   "region_uk": "Palma",
+   "chapters": [
+    6
+   ],
+   "era_group": "medieval",
+   "summary_uk": "El único castillo real gótico de planta totalmente circular en Europa, construido a comienzos del siglo XIV por el rey Jaume II sobre una colina frente a la Badia de Palma.",
+   "adult_tip_uk": "No dejen de subir a la terraza superior para disfrutar de la panorámica completa de la bahía y visiten el Museo de Historia de la Ciudad en la planta baja, en torno al patio circular.",
+   "kids_mission_uk": "En busca de esquinas: da una vuelta completa al patio interior del castillo de Bellver contando los pasos e intenta encontrar una sola esquina en ángulo recto. ¿Por qué resultaba más fácil defender una fortaleza redonda?"
+  },
+  {
+   "id": "catedral-la-seu",
+   "name_uk": "Catedral de La Seu",
+   "name_orig": "Catedral-Basílica de Santa Maria de Mallorca",
+   "maps_query": "Catedral-Basílica de Santa Maria de Mallorca, Palma",
+   "lat": 39.5674,
+   "lng": 2.6483,
+   "region_uk": "Palma",
+   "chapters": [
+    6
+   ],
+   "era_group": "medieval",
+   "summary_uk": "Principal catedral gótica de Mallorca, iniciada tras la conquista de 1229 en el solar de la mezquita mayor de Madina Mayurqa, justo frente a las aguas de la bahía.",
+   "adult_tip_uk": "Entren en la nave central para apreciar unas de las columnas más esbeltas del gótico mediterráneo, el gran rosetón conocido como el «Ojo del Gótico», las reformas de Antoni Gaudí y la capilla cerámica de Miquel Barceló.",
+   "kids_mission_uk": "Columnas hacia el cielo: colócate en el centro de la catedral y sigue con la mirada las finas columnas octogonales hasta la bóveda. ¡Compáralas con los gruesos muros de los talayots del Capítulo 1!"
+  },
+  {
+   "id": "es-baluard",
+   "name_uk": "Fortaleza-museo Es Baluard",
+   "name_orig": "Es Baluard Museu d'Art Contemporani (Palma)",
+   "maps_query": "Es Baluard Museu d'Art Contemporani de Palma, Mallorca",
+   "lat": 39.5702,
+   "lng": 2.6411,
+   "region_uk": "Palma",
+   "chapters": [
+    7,
+    9,
+    11
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "Baluarte renacentista de Sant Pere de finales del siglo XVI, en el que en 2004 se integró con delicadeza el principal museo de arte contemporáneo de Mallorca.",
+   "adult_tip_uk": "Recorran los adarves superiores del baluarte con vistas al puerto y a la catedral de La Seu: es uno de los mejores ejemplos de reconversión de una fortificación histórica en espacio cultural moderno.",
+   "kids_mission_uk": "Encuentro de dos siglos: busca en Es Baluard el punto donde el muro defensivo del siglo XVI se junta con el vidrio y el hormigón del museo actual. ¿De quién protegía antaño a Palma?"
+  },
+  {
+   "id": "sa-llotja",
+   "name_uk": "Sa Llotja (La Lonja)",
+   "name_orig": "Llotja de Palma",
+   "maps_query": "Llotja de Palma, Palma, Mallorca",
+   "lat": 39.56837,
+   "lng": 2.64437,
+   "region_uk": "Palma",
+   "chapters": [
+    7
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "Obra maestra del gótico civil mediterráneo, construida por Guillem Sagrera entre 1420 y 1452 como lonja marítima de contratación de Palma.",
+   "adult_tip_uk": "La entrada a la sala principal suele ser gratuita: fíjense en las seis columnas helicoidales sin capitel, las claves labradas de las bóvedas y el ángel guardián del comercio sobre el portal.",
+   "kids_mission_uk": "Palmeras de piedra: entra en la sala de Sa Llotja, mira hacia la bóveda y cuenta las columnas retorcidas que parecen troncos de palmera; después busca al ángel de piedra sobre la entrada."
+  },
+  {
+   "id": "torre-del-verger",
+   "name_uk": "Torre del Verger",
+   "name_orig": "Torre del Verger (Banyalbufar)",
+   "maps_query": "Torre del Verger, Banyalbufar, Mallorca",
+   "lat": 39.68394,
+   "lng": 2.50003,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    7
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "Una de las torres vigía (talaies) más conocidas, levantada en 1579 sobre un acantilado de la costa occidental para transmitir señales de humo y fuego ante la llegada de piratas.",
+   "adult_tip_uk": "Desde el mirador junto a la torre se entiende al instante cómo funcionaba la red costera de alerta: los cabos vecinos se divisan a decenas de kilómetros a lo largo de la Tramuntana.",
+   "kids_mission_uk": "Colócate en el mirador junto a la torre y mira a lo largo de la costa: ¿hasta dónde ves el mar? Piensa por qué de día los vigías avisaban con humo espeso y de noche con fuego."
+  },
+  {
+   "id": "torre-picada",
+   "name_uk": "Torre Picada",
+   "name_orig": "Torre Picada (Port de Sóller)",
+   "maps_query": "Torre Picada, Sóller, Mallorca",
+   "lat": 39.8067,
+   "lng": 2.6973,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    7
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "La mayor torre defensiva costera de Mallorca (principios del siglo XVII), alzada sobre el acantilado que domina la entrada al puerto de Port de Sóller tras las incursiones corsarias.",
+   "adult_tip_uk": "La visita exterior es gratuita las 24 horas (el interior suele permanecer cerrado); los 30–40 minutos de agradable subida a pie desde Port de Sóller regalan una de las mejores panorámicas del noroeste.",
+   "kids_mission_uk": "Puesto de vigía: junto a Torre Picada, ponte frente al mar y observa la boca de la bahía de Port de Sóller. ¿Queda algún punto ciego donde pudiera esconderse una barca corsaria?"
+  },
+  {
+   "id": "cartoixa-valldemossa",
+   "name_uk": "Cartuja de Valldemossa",
+   "name_orig": "Real Cartuja de Valldemossa",
+   "maps_query": "Real Cartuja de Valldemossa, Valldemossa, Mallorca",
+   "lat": 39.7089,
+   "lng": 2.6219,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    8
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "Antiguo palacio real y monasterio cartujo en las montañas de la Tramuntana, donde pasaron el invierno de 1838–1839 Frédéric Chopin y George Sand.",
+   "adult_tip_uk": "Antes de ir en invierno, comprueben los horarios estacionales (puede haber cierres temporales). La entrada incluye la visita a las celdas históricas, la antigua farmacia, los jardines y un breve recital de piano con obras de Chopin.",
+   "kids_mission_uk": "Prueba del invierno en Valldemossa: localiza las celdas donde invernaron Chopin y la familia de George Sand y toca los gruesos muros de piedra. ¿Crees que era fácil calentar aquellas habitaciones en un invierno lluvioso?"
+  },
+  {
+   "id": "ferrocarril-soller",
+   "name_uk": "Ferrocarril de Sóller (estación de Palma)",
+   "name_orig": "Ferrocarril de Sóller (Estació de Palma)",
+   "maps_query": "Ferrocarril de Sóller, Palma, Mallorca",
+   "lat": 39.57668,
+   "lng": 2.65385,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    8,
+    9
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "Histórico ferrocarril de vía estrecha con vagones de madera, inaugurado en 1912, que perfora trece túneles en la sierra entre Palma y el valle de Sóller.",
+   "adult_tip_uk": "El tren sale de la estación situada junto a la Plaça d'Espanya en Palma; el trayecto dura alrededor de una hora y sigue utilizando material móvil original de principios del siglo XX.",
+   "kids_mission_uk": "Contador de túneles: en el tren de madera hacia Sóller, siéntate junto a la ventanilla y cuenta cada túnel oscuro a través de la montaña. ¡Piensa por qué los ingenieros perforaron la roca en lugar de rodearla!"
+  },
+  {
+   "id": "son-marroig",
+   "name_uk": "Son Marroig",
+   "name_orig": "Son Marroig (Deià)",
+   "maps_query": "Son Marroig, Deià, Mallorca",
+   "lat": 39.75133,
+   "lng": 2.62901,
+   "region_uk": "Serra de Tramuntana",
+   "chapters": [
+    8
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "Finca del archiduque Ludwig Salvator de Habsburgo, con su templete de mármol blanco de Carrara sobre la peña de Sa Foradada, entre Valldemossa y Deià.",
+   "adult_tip_uk": "La casa-museo conserva primeras ediciones de la enciclopedia Die Balearen, dibujos y objetos personales del archiduque; desde la terraza se abre la vista clásica sobre el cabo de Sa Foradada.",
+   "kids_mission_uk": "Encuentra el templete blanco de mármol al borde del acantilado y busca abajo, en el mar, el saliente rocoso de Sa Foradada con su enorme «ventana» natural en la piedra."
+  },
+  {
+   "id": "cap-de-formentor",
+   "name_uk": "Cap de Formentor y faro",
+   "name_orig": "Far de Formentor (Pollença)",
+   "maps_query": "Far de Formentor, Pollença, Mallorca",
+   "lat": 39.96147,
+   "lng": 3.2123,
+   "region_uk": "Norte",
+   "chapters": [
+    9
+   ],
+   "era_group": "early_modern",
+   "summary_uk": "El cabo más septentrional de Mallorca, unido por la sinuosa carretera del ingeniero Antoni Parietti de principios de los años treinta y hogar del mítico hotel Formentor (1929).",
+   "adult_tip_uk": "El acceso al mirador junto al faro es gratuito (no se puede entrar en la torre; hay cafetería al lado). En temporada alta (mediados de mayo a mediados de octubre, 10:00–22:00) se restringe el paso de coches privados: utilicen el autobús TIB 334 desde Port de Pollença o Alcúdia.",
+   "kids_mission_uk": "Cuenta cuántas curvas cerradas traza la carretera entre acantilados y pinos hasta el extremo norte de la isla y comprueba si en un día despejado se distingue la vecina Menorca."
+  },
+  {
+   "id": "es-trenc",
+   "name_uk": "Playa de Es Trenc",
+   "name_orig": "Platja d'es Trenc",
+   "maps_query": "Platja d'es Trenc, Campos, Mallorca",
+   "lat": 39.34456,
+   "lng": 2.98459,
+   "region_uk": "Sur y Pla",
+   "chapters": [
+    10,
+    11
+   ],
+   "era_group": "modern",
+   "summary_uk": "Franja virgen de tres kilómetros de arena blanca, dunas y saladares en el sur de Mallorca, salvada de la urbanización hotelera gracias a la movilización ciudadana.",
+   "adult_tip_uk": "Vayan a primera hora o fuera del pico de agosto; no se sorprendan por los «colchones» secos de Posidonia en la orilla: son ellos los que protegen la playa frente a los temporales de invierno.",
+   "kids_mission_uk": "Comparación de dos costas: mira la línea del horizonte tras las dunas y los pinos de Es Trenc. ¿Qué NO ves aquí en comparación con Platja de Palma? (Compruébalo: ¡hoteles altos!)"
+  },
+  {
+   "id": "platja-de-palma",
+   "name_uk": "Platja de Palma",
+   "name_orig": "Platja de Palma / s'Arenal",
+   "maps_query": "Platja de Palma, Mallorca",
+   "lat": 39.5181,
+   "lng": 2.7424,
+   "region_uk": "Palma",
+   "chapters": [
+    10
+   ],
+   "era_group": "modern",
+   "summary_uk": "Seis kilómetros de costa arenosa al este de Palma donde en las décadas de 1950 y 1960 nació el turismo de masas y se levantaron los primeros grandes hoteles vacacionales.",
+   "adult_tip_uk": "Paseen por el frente marítimo desde Can Pastilla hasta Ses Cadenes y s'Arenal: aquí comenzó en 1953, con el Hotel San Francisco, la historia de la cadena hotelera RIU.",
+   "kids_mission_uk": "Controlador aéreo por 10 minutos: en el paseo marítimo de Platja de Palma, cronometra diez minutos y cuenta todos los aviones que bajan a aterrizar. Multiplica la cifra por seis: ¿cuántos vuelos serían en una hora?"
+  },
+  {
+   "id": "son-sant-joan",
+   "name_uk": "Aeropuerto de Son Sant Joan",
+   "name_orig": "Aeroport de Palma de Mallorca",
+   "maps_query": "Aeroport de Palma de Mallorca, Mallorca",
+   "lat": 39.55168,
+   "lng": 2.73881,
+   "region_uk": "Palma",
+   "chapters": [
+    10
+   ],
+   "era_group": "modern",
+   "summary_uk": "Principal puerta aérea de las Baleares, abierta a los vuelos civiles en 1960, que convirtió a Mallorca en uno de los aeropuertos con mayor tráfico de Europa.",
+   "adult_tip_uk": "La escala de este «puente aéreo» se percibe mejor en verano desde el paseo de Can Pastilla o el Passeig Marítim, cuando los aviones descienden casi en cadena continua.",
+   "kids_mission_uk": "Recuerda en qué año recibió el aeropuerto de Son Sant Joan sus primeros vuelos civiles (1960) y mira la pantalla de llegadas: ¿de qué países de Europa han llegado más vuelos hoy?"
+  },
+  {
+   "id": "cala-mondrago",
+   "name_uk": "Cala Mondragó y S'Amarador",
+   "name_orig": "Parc Natural de Mondragó / S'Amarador",
+   "maps_query": "Parc Natural de Mondragó, Santanyí, Mallorca",
+   "lat": 39.35233,
+   "lng": 3.1885,
+   "region_uk": "Este",
+   "chapters": [
+    11,
+    12
+   ],
+   "era_group": "modern",
+   "summary_uk": "Parque natural en el sudeste de la isla con dos calas turquesas, pinares, muros de piedra en seco y praderas submarinas de Posidonia oceanica.",
+   "adult_tip_uk": "Recorran los cortos senderos señalizados en torno a ambas calas: en pocos kilómetros conviven antiguos hornos de cal, barracas de piedra y agua cristalina sobre praderas de posidonia.",
+   "kids_mission_uk": "El escudo marrón: cuando veas en la orilla cintas secas de hojas de Posidonia oceanica, explícales a los adultos por qué no conviene retirarlas: ¡en invierno protegen la arena de los temporales!"
+  },
+  {
+   "id": "s-albufera",
+   "name_uk": "Parc Natural de s'Albufera",
+   "name_orig": "Parc Natural de s'Albufera",
+   "maps_query": "Parc Natural de s'Albufera de Mallorca, Muro, Mallorca",
+   "lat": 39.80039,
+   "lng": 3.11897,
+   "region_uk": "Norte",
+   "chapters": [
+    11
+   ],
+   "era_group": "modern",
+   "summary_uk": "El mayor humedal de las Islas Baleares, junto a la bahía de Alcúdia, salvado de la desecación y la urbanización con su declaración como parque natural en 1988.",
+   "adult_tip_uk": "Entrada gratuita (requiere registro en el acceso); lleven prismáticos y recorran las pasarelas de madera hasta los observatorios para avistar más de 200 especies de aves.",
+   "kids_mission_uk": "Observador silencioso: entra en una caseta de madera del parque, guarda silencio durante dos minutos e intenta contar al menos tres especies distintas de aves acuáticas en los canales."
+  },
+  {
+   "id": "patis-palma",
+   "name_uk": "Patis históricos de Palma (Can Vivot)",
+   "name_orig": "Can Vivot / Patis de Palma",
+   "maps_query": "Can Vivot, Palma, Mallorca",
+   "lat": 39.56957,
+   "lng": 2.65181,
+   "region_uk": "Palma",
+   "chapters": [
+    12
+   ],
+   "era_group": "modern",
+   "summary_uk": "Patios interiores de piedra de los palacios urbanos de la Palma antigua, entre los que destaca Can Vivot con su escalinata barroca, arcadas y heráldica del siglo XVII.",
+   "adult_tip_uk": "Tracen un paseo por la Palma antigua pasando por Can Vivot, Can Oleza y Can Marques: la mayoría de los patis pueden contemplarse desde el zaguán o en visitas guiadas por la ciudad.",
+   "kids_mission_uk": "Detective de arquitectura: asómate al patio de Can Vivot y busca el pozo de piedra en el centro. ¡Nota cuánto más fresco se está dentro del patio que en la calle soleada!"
+  }
+ ]
+}

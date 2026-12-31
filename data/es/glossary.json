@@ -1,0 +1,1399 @@
+{
+ "count": 127,
+ "terms": [
+  {
+   "id": "almohads",
+   "term_uk": "Almohades",
+   "orig": "ár. al-muwaḥḥidūn",
+   "short_uk": "Dinastía bereber que sucedió a los almorávides en el Magreb y al-Ándalus; gobernó Mallorca hasta 1229.",
+   "kids_uk": "Últimos gobernantes musulmanes de Mallorca antes de la llegada de Jaume I.",
+   "patterns": [
+    "almohades",
+    "almohade"
+   ]
+  },
+  {
+   "id": "almoravids",
+   "term_uk": "Almorávides",
+   "orig": "ár. al-murābiṭūn",
+   "short_uk": "Dinastía bereber del norte de África que dominó al-Ándalus entre finales del siglo XI y el XII; Mallorca reconoció su autoridad a comienzos del siglo XII.",
+   "kids_uk": "Gobernantes del norte de África que también dominaron Mallorca.",
+   "patterns": [
+    "almorávides",
+    "almorávide"
+   ]
+  },
+  {
+   "id": "almudaina",
+   "term_uk": "Almudaina",
+   "orig": "cat. Almudaina, del ár. al-mudayna — «pequeña ciudad»",
+   "short_uk": "Ciudadela fortificada y residencia del gobernante dentro de la ciudad; en Palma es hoy el Palau de l’Almudaina.",
+   "kids_uk": "Fortaleza-palacio dentro de la ciudad donde vivía el gobernante.",
+   "patterns": [
+    "almudaina"
+   ]
+  },
+  {
+   "id": "alqueria",
+   "term_uk": "Alquería",
+   "orig": "cat. alqueria, del ár. al-qarya",
+   "short_uk": "Aldea rural de al-Ándalus basada en lazos de parentesco, cuyos vecinos poseían y gestionaban colectivamente el regadío.",
+   "kids_uk": "Aldea agrícola cuyas familias compartían por turnos el agua de riego.",
+   "patterns": [
+    "alquerías",
+    "alquería",
+    "alqueries"
+   ]
+  },
+  {
+   "id": "amphora",
+   "term_uk": "Ánfora",
+   "orig": "gr. amphoreus",
+   "short_uk": "Vasija alta de barro con dos asas utilizada en todo el Mediterráneo antiguo para transportar vino, aceite de oliva y salsas de pescado.",
+   "kids_uk": "Vasija alta de barro con dos asas para llevar aceite, vino y alimentos por mar.",
+   "patterns": [
+    "ánforas",
+    "ánfora"
+   ]
+  },
+  {
+   "id": "anei",
+   "term_uk": "ANEI",
+   "orig": "cat. Àrea Natural d’Especial Interès",
+   "short_uk": "Categoría de protección del suelo en la legislación balear que resguarda los paisajes naturales frente a la urbanización.",
+   "kids_uk": "Zona natural protegida por ley contra nuevas construcciones.",
+   "patterns": [
+    "anei"
+   ]
+  },
+  {
+   "id": "archduke",
+   "term_uk": "Archiduque",
+   "orig": "al. Erzherzog",
+   "short_uk": "Título de los príncipes de la dinastía austriaca de los Habsburgo; el archiduque Ludwig Salvator documentó Mallorca en detalle.",
+   "kids_uk": "Alto título real de la familia austriaca de los Habsburgo.",
+   "patterns": [
+    "archiduque",
+    "archiduques"
+   ]
+  },
+  {
+   "id": "arianism",
+   "term_uk": "Arrianismo",
+   "orig": "por el presbítero Arrio",
+   "short_uk": "Doctrina cristiana primitiva que negaba que el Hijo fuera de la misma esencia que el Padre; fue profesada por los reyes vándalos.",
+   "kids_uk": "Una antigua rama del cristianismo que seguían los vándalos.",
+   "patterns": [
+    "arrianismo",
+    "arriano",
+    "arrianos"
+   ]
+  },
+  {
+   "id": "salted-article",
+   "term_uk": "Article salat",
+   "orig": "cat. article salat — «artículo salado»",
+   "short_uk": "Artículos definidos característicos del mallorquín —es, sa, ses (del latín ipse)— usados en lugar del catalán estándar el, la.",
+   "kids_uk": "Palabras locales de Mallorca —es, sa y ses— que significan «el» y «la».",
+   "patterns": [
+    "article salat"
+   ]
+  },
+  {
+   "id": "atlas",
+   "term_uk": "Atlas",
+   "orig": "por el titán Atlas",
+   "short_uk": "Colección de mapas; el Atlas Catalán de 1375 se creó en Mallorca en el taller de Abraham Cresques.",
+   "kids_uk": "Libro o colección de mapas.",
+   "patterns": [
+    "atlas"
+   ]
+  },
+  {
+   "id": "atrium",
+   "term_uk": "Atrio",
+   "orig": "lat. atrium",
+   "short_uk": "Patio central abierto de una casa romana que daba luz a las estancias y recogía el agua de lluvia.",
+   "kids_uk": "Patio interior abierto en medio de una casa romana.",
+   "patterns": [
+    "atrio",
+    "atrios"
+   ]
+  },
+  {
+   "id": "autarky",
+   "term_uk": "Autarquía",
+   "orig": "gr. autarkeia — «autosuficiencia»",
+   "short_uk": "Política de aislamiento económico aplicada por la España franquista en los años cuarenta y principios de los cincuenta.",
+   "kids_uk": "Cuando un país casi no compra nada fuera e intenta producirlo todo solo.",
+   "patterns": [
+    "autarquía"
+   ]
+  },
+  {
+   "id": "autonomy",
+   "term_uk": "Autonomía",
+   "orig": "gr. autonomia — «autogobierno»",
+   "short_uk": "Derecho de un territorio a gestionar sus asuntos internos; las Islas Baleares son comunidad autónoma de España desde el Estatuto de 1983.",
+   "kids_uk": "Cuando una región aprueba muchas de sus propias leyes y decisiones.",
+   "patterns": [
+    "autonomía"
+   ]
+  },
+  {
+   "id": "slinger",
+   "term_uk": "Honderos baleares",
+   "orig": "lat. funditores Baleares",
+   "short_uk": "Guerreros de las Islas Baleares célebres por su puntería letal con la honda, que sirvieron como mercenarios de Cartago y Roma.",
+   "kids_uk": "Guerreros de las Baleares famosos por su puntería con la honda.",
+   "patterns": [
+    "honderos baleares",
+    "honderos",
+    "hondero"
+   ]
+  },
+  {
+   "id": "balearitzacio",
+   "term_uk": "Balearización",
+   "orig": "cat. balearització",
+   "short_uk": "Término acuñado por la prensa europea para describir la urbanización caótica de grandes hoteles en la costa por el turismo de masas.",
+   "kids_uk": "Construcción desordenada de hoteles altos a lo largo de la costa.",
+   "patterns": [
+    "balearización",
+    "balearització"
+   ]
+  },
+  {
+   "id": "font",
+   "term_uk": "Pila bautismal",
+   "orig": "lat. fons — «fuente»",
+   "short_uk": "Pila o piscina de piedra utilizada en el rito cristiano del bautismo.",
+   "kids_uk": "Pila de piedra usada para el bautismo.",
+   "patterns": [
+    "pila bautismal",
+    "pilas bautismales"
+   ]
+  },
+  {
+   "id": "baptistery",
+   "term_uk": "Baptisterio",
+   "orig": "lat. baptisterium",
+   "short_uk": "Sala o edificio junto a una basílica que albergaba una pila de piedra para el bautismo por inmersión.",
+   "kids_uk": "Sala junto a la iglesia donde se celebraban los bautismos.",
+   "patterns": [
+    "baptisterio",
+    "baptisterios"
+   ]
+  },
+  {
+   "id": "basilica",
+   "term_uk": "Basílica",
+   "orig": "lat. basilica",
+   "short_uk": "Edificio rectangular dividido por filas de columnas en naves; en la Antigüedad tardía fue la forma habitual de iglesia paleocristiana con ábside.",
+   "kids_uk": "Iglesia antigua grande dividida en naves con columnas.",
+   "patterns": [
+    "basílicas",
+    "basílica"
+   ]
+  },
+  {
+   "id": "bastion",
+   "term_uk": "Bastión",
+   "orig": "it. bastione",
+   "short_uk": "Saliente macizo de cinco lados en una muralla, diseñado para instalar artillería y defender los flancos.",
+   "kids_uk": "Torre saliente y gruesa de una muralla para colocar cañones.",
+   "patterns": [
+    "bastiones",
+    "bastión"
+   ]
+  },
+  {
+   "id": "byzantium",
+   "term_uk": "Bizancio",
+   "orig": "de la ciudad de Bizancio",
+   "short_uk": "Nombre moderno del Imperio romano de Oriente, con capital en Constantinopla; las Baleares quedaron bajo su dominio en el siglo VI.",
+   "kids_uk": "El Imperio romano de Oriente, que gobernó Mallorca en el siglo VI.",
+   "patterns": [
+    "bizancio",
+    "bizantino",
+    "bizantina",
+    "bizantinos"
+   ]
+  },
+  {
+   "id": "caliphate",
+   "term_uk": "Califato",
+   "orig": "ár. khilāfa",
+   "short_uk": "Estado musulmán encabezado por un califa; el Califato de Córdoba (929–1031) gobernó al-Ándalus.",
+   "kids_uk": "Gran Estado musulmán gobernado por un califa.",
+   "patterns": [
+    "califato",
+    "califatos"
+   ]
+  },
+  {
+   "id": "call",
+   "term_uk": "Call",
+   "orig": "cat. call jueu",
+   "short_uk": "Barrio judío de las ciudades medievales de lengua catalana; el Call de Palma fue un gran centro de comercio, medicina y cartografía.",
+   "kids_uk": "Barrio judío medieval de Palma, famoso por sus médicos y cartógrafos.",
+   "patterns": [
+    "call"
+   ]
+  },
+  {
+   "id": "capital-column",
+   "term_uk": "Capitel",
+   "orig": "lat. capitellum — «cabecita»",
+   "short_uk": "Remate superior decorado de una columna que transmite el peso del arco o del techo.",
+   "kids_uk": "Parte superior decorada de una columna.",
+   "patterns": [
+    "capiteles",
+    "capitel"
+   ]
+  },
+  {
+   "id": "capitolium",
+   "term_uk": "Capitolio",
+   "orig": "lat. Capitolium",
+   "short_uk": "Templo principal de una ciudad romana, dedicado a Júpiter, Juno y Minerva.",
+   "kids_uk": "Templo principal de una ciudad romana.",
+   "patterns": [
+    "capitolio"
+   ]
+  },
+  {
+   "id": "franqueses",
+   "term_uk": "Carta de Franqueses",
+   "orig": "cat. «Carta de Franquicias», 1230",
+   "short_uk": "Privilegio real concedido por Jaume I que garantizaba a los nuevos pobladores de Mallorca derechos legales y exenciones fiscales.",
+   "kids_uk": "Documento del rey Jaume I que daba derechos y ventajas a los nuevos vecinos de Mallorca.",
+   "patterns": [
+    "carta de franqueses",
+    "carta de franquezas"
+   ]
+  },
+  {
+   "id": "carthusian",
+   "term_uk": "Cartujo",
+   "orig": "lat. Cartusia — Chartreuse",
+   "short_uk": "Perteneciente a la orden monástica de la Cartuja (fundada en 1084), cuyos monjes vivían en silencio y soledad; en Valldemossa se conserva una antigua cartuja.",
+   "kids_uk": "Monje que vivía en silencio y soledad, como en el monasterio de Valldemossa.",
+   "patterns": [
+    "cartuja",
+    "cartujo",
+    "cartujos",
+    "cartujanas",
+    "cartujano",
+    "cartoixa"
+   ]
+  },
+  {
+   "id": "centuriatio",
+   "term_uk": "Centuriación",
+   "orig": "lat. centuriatio",
+   "short_uk": "Sistema romano de parcelación del campo en cuadrículas geométricas regulares.",
+   "kids_uk": "Forma romana de dividir el campo en parcelas cuadradas.",
+   "patterns": [
+    "centuriación",
+    "centuriatio"
+   ]
+  },
+  {
+   "id": "chronicle",
+   "term_uk": "Crónica",
+   "orig": "gr. chronika",
+   "short_uk": "Obra histórica que relata los hechos año tras año, como el Llibre dels Fets de Jaume I.",
+   "kids_uk": "Libro antiguo que cuenta la historia paso a paso.",
+   "patterns": [
+    "crónicas",
+    "crónica"
+   ]
+  },
+  {
+   "id": "citadel",
+   "term_uk": "Ciudadela",
+   "orig": "it. cittadella",
+   "short_uk": "Recinto fortificado interior de una ciudad que servía como última línea de defensa.",
+   "kids_uk": "Fortaleza interior de una ciudad.",
+   "patterns": [
+    "ciudadela",
+    "ciudadelas"
+   ]
+  },
+  {
+   "id": "colonists",
+   "term_uk": "Colonos",
+   "orig": "lat. coloni",
+   "short_uk": "Pobladores enviados por un Estado para habitar y cultivar nuevos territorios; Roma estableció colonos en Mallorca tras el 123 a. C.",
+   "kids_uk": "Personas enviadas a vivir y trabajar en una tierra nueva.",
+   "patterns": [
+    "colonos",
+    "colono"
+   ]
+  },
+  {
+   "id": "comarca",
+   "term_uk": "Comarca",
+   "orig": "cat. comarca",
+   "short_uk": "Distrito histórico y paisajístico tradicional que agrupa varios municipios (como el Raiguer, Es Pla o Llevant).",
+   "kids_uk": "Zona tradicional de la isla que reúne varios pueblos.",
+   "patterns": [
+    "comarcas",
+    "comarca"
+   ]
+  },
+  {
+   "id": "consolat",
+   "term_uk": "Consolat de Mar",
+   "orig": "cat. Consolat de Mar",
+   "short_uk": "Tribunal de comercio marítimo y edificio histórico de Palma; desde 1983 es sede de la presidencia del Govern balear.",
+   "kids_uk": "Antiguo tribunal de marinos y comerciantes de Palma.",
+   "patterns": [
+    "consolat de mar",
+    "consulado de mar"
+   ]
+  },
+  {
+   "id": "converso",
+   "term_uk": "Converso",
+   "orig": "esp. converso",
+   "short_uk": "Judío (o descendiente de judíos) convertido al cristianismo, a menudo bajo presión.",
+   "kids_uk": "Persona judía que se convirtió al cristianismo.",
+   "patterns": [
+    "conversos",
+    "converso"
+   ]
+  },
+  {
+   "id": "corsair",
+   "term_uk": "Corsario",
+   "orig": "cat. corsari, it. corsaro",
+   "short_uk": "Marino autorizado por un gobernante para atacar barcos y costas enemigas; a diferencia del pirata, actuaba con patente oficial.",
+   "kids_uk": "Marino que atacaba barcos y pueblos con permiso de un gobernante.",
+   "patterns": [
+    "corsarios",
+    "corsario",
+    "corsaria"
+   ]
+  },
+  {
+   "id": "cortes",
+   "term_uk": "Cortes",
+   "orig": "cat. Corts",
+   "short_uk": "Asamblea representativa de los estamentos (clero, nobleza y ciudades) en los reinos ibéricos, que aprobaba impuestos y leyes.",
+   "kids_uk": "Asamblea de nobles, clérigos y ciudades que decidía impuestos y campañas.",
+   "patterns": [
+    "cortes",
+    "corts"
+   ]
+  },
+  {
+   "id": "cruise",
+   "term_uk": "Crucero",
+   "orig": "ing. cruise liner",
+   "short_uk": "Gran buque de pasajeros dedicado a viajes marítimos de recreo con escalas en varios puertos.",
+   "kids_uk": "Barco gigante de vacaciones que para en varios puertos.",
+   "patterns": [
+    "cruceros",
+    "crucero"
+   ]
+  },
+  {
+   "id": "cyclopean",
+   "term_uk": "Aparejo ciclópeo",
+   "orig": "de los míticos gigantes cíclopes",
+   "short_uk": "Construcción en piedra seca con enormes bloques de caliza sin argamasa, atribuida en el pasado a gigantes.",
+   "kids_uk": "Muros hechos con piedras gigantes sin cemento.",
+   "patterns": [
+    "ciclópeo",
+    "ciclópea",
+    "ciclópeos",
+    "ciclópeas"
+   ]
+  },
+  {
+   "id": "desalination",
+   "term_uk": "Desalinización",
+   "orig": "cat. dessalinització",
+   "short_uk": "Proceso para transformar agua de mar salada en agua potable; Mallorca cuenta con plantas en Palma, Alcúdia y Andratx.",
+   "kids_uk": "Proceso que quita la sal al agua del mar para poder beberla.",
+   "patterns": [
+    "desalinizadoras",
+    "desalinizadora",
+    "desalinización"
+   ]
+  },
+  {
+   "id": "desamortization",
+   "term_uk": "Desamortización",
+   "orig": "esp. desamortización",
+   "short_uk": "Confiscación y subasta pública de tierras y edificios de monasterios y la Iglesia por el Estado español en el siglo XIX.",
+   "kids_uk": "Venta por el Estado de las tierras y edificios de antiguos monasterios en el siglo XIX.",
+   "patterns": [
+    "desamortización"
+   ]
+  },
+  {
+   "id": "dictatorship",
+   "term_uk": "Dictadura",
+   "orig": "lat. dictatura",
+   "short_uk": "Gobierno de una sola persona o grupo sin elecciones libres y con libertades recortadas; en España, el régimen de Franco (1939–1975).",
+   "kids_uk": "Gobierno sin elecciones libres donde manda una sola persona o grupo.",
+   "patterns": [
+    "dictadura"
+   ]
+  },
+  {
+   "id": "dolmen",
+   "term_uk": "Dolmen",
+   "orig": "bretón dol men — «mesa de piedra»",
+   "short_uk": "Tumba megalítica construida con grandes losas verticales cubiertas por una gran piedra horizontal.",
+   "kids_uk": "Tumba prehistórica hecha con grandes losas de piedra.",
+   "patterns": [
+    "dólmenes",
+    "dolmen"
+   ]
+  },
+  {
+   "id": "domus",
+   "term_uk": "Domus",
+   "orig": "lat. domus",
+   "short_uk": "Casa urbana de una familia romana acomodada.",
+   "kids_uk": "Casa grande de una familia rica en una ciudad romana.",
+   "patterns": [
+    "domus"
+   ]
+  },
+  {
+   "id": "emir",
+   "term_uk": "Emir",
+   "orig": "ár. amīr — «comandante»",
+   "short_uk": "Gobernante de un Estado o provincia musulmana.",
+   "kids_uk": "Gobernante de un territorio musulmán.",
+   "patterns": [
+    "emires",
+    "emir"
+   ]
+  },
+  {
+   "id": "emirate",
+   "term_uk": "Emirato",
+   "orig": "ár. imāra",
+   "short_uk": "Estado o territorio gobernado por un emir.",
+   "kids_uk": "Territorio gobernado por un emir.",
+   "patterns": [
+    "emirato",
+    "emiratos"
+   ]
+  },
+  {
+   "id": "emporion",
+   "term_uk": "Emporion",
+   "orig": "gr. emporion",
+   "short_uk": "Enclave comercial costero que operaba sin ocupar el territorio interior (como Na Guardis).",
+   "kids_uk": "Pequeño puerto de intercambio comercial en la costa.",
+   "patterns": [
+    "emporion",
+    "emporio"
+   ]
+  },
+  {
+   "id": "ensaimada",
+   "term_uk": "Ensaïmada",
+   "orig": "cat. ensaïmada (de saïm — «manteca»)",
+   "short_uk": "Bollo mallorquín en espiral elaborado con manteca de cerdo y espolvoreado con azúcar glas.",
+   "kids_uk": "Dulce típico mallorquín en forma de espiral.",
+   "patterns": [
+    "ensaïmades",
+    "ensaïmada",
+    "ensaimada"
+   ]
+  },
+  {
+   "id": "estraperlo",
+   "term_uk": "Estraperlo",
+   "orig": "esp. estraperlo",
+   "short_uk": "Mercado negro de la posguerra española: comercio ilegal de productos escasos a precios inflados.",
+   "kids_uk": "Comercio ilegal de alimentos y productos escasos tras la guerra.",
+   "patterns": [
+    "estraperlo"
+   ]
+  },
+  {
+   "id": "exarchate",
+   "term_uk": "Exarcado",
+   "orig": "gr. exarchos — «gobernador»",
+   "short_uk": "Provincia militar y administrativa fronteriza de Bizancio gobernada por un exarca (como el Exarcado de Cartago).",
+   "kids_uk": "Provincia fronteriza del Imperio bizantino.",
+   "patterns": [
+    "exarcado"
+   ]
+  },
+  {
+   "id": "falange",
+   "term_uk": "Falange",
+   "orig": "esp. Falange Española",
+   "short_uk": "Partido español de extrema derecha fundado en 1933 que, bajo Franco, formó el núcleo del partido único.",
+   "kids_uk": "Partido político que sostuvo la dictadura de Franco.",
+   "patterns": [
+    "falange"
+   ]
+  },
+  {
+   "id": "forum",
+   "term_uk": "Foro",
+   "orig": "lat. forum",
+   "short_uk": "Plaza principal cívica, judicial y comercial de una ciudad romana.",
+   "kids_uk": "Plaza central de una ciudad romana con templos y tiendas.",
+   "patterns": [
+    "foro",
+    "foros"
+   ]
+  },
+  {
+   "id": "francoism",
+   "term_uk": "Franquismo",
+   "orig": "esp. franquismo",
+   "short_uk": "Régimen dictatorial del general Francisco Franco en España (1939–1975).",
+   "kids_uk": "Época en la que gobernó el dictador Francisco Franco en España.",
+   "patterns": [
+    "franquismo",
+    "franquista"
+   ]
+  },
+  {
+   "id": "garum",
+   "term_uk": "Garum",
+   "orig": "lat. garum",
+   "short_uk": "Salsa romana de pescado fermentado, muy apreciada y comercializada en todo el Imperio.",
+   "kids_uk": "Famosa salsa romana hecha con pescado fermentado.",
+   "patterns": [
+    "garum"
+   ]
+  },
+  {
+   "id": "glans",
+   "term_uk": "Glande",
+   "orig": "lat. glans, pl. glandes",
+   "short_uk": "Proyectil de plomo o barro cocido en forma de almendra lanzado con honda.",
+   "kids_uk": "Bala de plomo o barro con forma de almendra para la honda.",
+   "patterns": [
+    "glandes",
+    "glande"
+   ]
+  },
+  {
+   "id": "gothic",
+   "term_uk": "Gótico",
+   "orig": "de «godos»",
+   "short_uk": "Estilo arquitectónico medieval (siglos XII–XVI) de arcos apuntados, bóvedas de crucería y altos ventanales; la catedral de Palma es un gran ejemplo.",
+   "kids_uk": "Estilo medieval de grandes catedrales con arcos en punta y ventanales altos.",
+   "patterns": [
+    "gótico",
+    "gótica",
+    "góticos",
+    "góticas"
+   ]
+  },
+  {
+   "id": "gymnesiae",
+   "term_uk": "Gimnesias",
+   "orig": "lat. Gymnesiae, gr. Γυμνησίαι",
+   "short_uk": "Nombre griego antiguo de Mallorca y Menorca; su origen exacto se debate (de gymnos, «desnudo», o gymnetes, «soldados ligeros»).",
+   "kids_uk": "Nombre que los antiguos griegos daban a Mallorca y Menorca.",
+   "patterns": [
+    "gimnesias",
+    "gymnesiae"
+   ]
+  },
+  {
+   "id": "heir",
+   "term_uk": "Heredero",
+   "orig": "lat. heres",
+   "short_uk": "Persona que recibe bienes, un título o derechos tras la muerte del titular anterior.",
+   "kids_uk": "Persona que hereda una casa o unas tierras.",
+   "patterns": [
+    "herederos",
+    "heredero"
+   ]
+  },
+  {
+   "id": "hereu",
+   "term_uk": "Hereu",
+   "orig": "cat. hereu",
+   "short_uk": "En el derecho sucesorio tradicional catalán y mallorquín, el heredero principal que recibía el núcleo de la hacienda familiar.",
+   "kids_uk": "El hijo que heredaba la finca principal de la familia.",
+   "patterns": [
+    "hereu"
+   ]
+  },
+  {
+   "id": "hipogeu",
+   "term_uk": "Hipogeo",
+   "orig": "cat. hipogeu, del gr. hypogeion — «subterráneo»",
+   "short_uk": "Cueva funeraria artificial excavada en la caliza para enterramientos colectivos en la Mallorca pretalayótica.",
+   "kids_uk": "Cueva artificial excavada en la roca para enterrar a los antepasados.",
+   "patterns": [
+    "hipogeos",
+    "hipogeo",
+    "hipogeu"
+   ]
+  },
+  {
+   "id": "hypostyle",
+   "term_uk": "Sala hipóstila",
+   "orig": "del gr. hypostylos — «apoyado en columnas»",
+   "short_uk": "Amplia sala de piedra cuyo techo plano descansaba sobre filas de columnas (como en Ses Païsses).",
+   "kids_uk": "Gran sala de piedra con el techo sostenido por filas de columnas.",
+   "patterns": [
+    "hipóstila",
+    "hipóstilas"
+   ]
+  },
+  {
+   "id": "indianos",
+   "term_uk": "Indianos",
+   "orig": "esp. indianos",
+   "short_uk": "Emigrantes mallorquines de los siglos XIX y comienzos del XX que hicieron fortuna en América y regresaron para levantar casas señoriales.",
+   "kids_uk": "Mallorquines que hicieron fortuna en América y volvieron a construir grandes casas.",
+   "patterns": [
+    "indianos",
+    "indiano"
+   ]
+  },
+  {
+   "id": "inquisition",
+   "term_uk": "Inquisición",
+   "orig": "lat. inquisitio — «investigación»",
+   "short_uk": "Tribunal eclesiástico creado para perseguir la herejía; en España funcionó como institución estatal desde finales del siglo XV hasta 1834.",
+   "kids_uk": "Tribunal religioso que perseguía a quienes tenían creencias distintas.",
+   "patterns": [
+    "inquisición"
+   ]
+  },
+  {
+   "id": "island-dwarf",
+   "term_uk": "Enanismo insular",
+   "orig": "ing. insular dwarfism",
+   "short_uk": "Fenómeno evolutivo por el cual un animal aislado en una isla se vuelve mucho más pequeño que sus parientes continentales, como el Myotragus.",
+   "kids_uk": "Cuando un animal de una isla se vuelve mucho más pequeño que sus parientes del continente.",
+   "patterns": [
+    "enanismo insular"
+   ]
+  },
+  {
+   "id": "karst",
+   "term_uk": "Karst",
+   "orig": "al. Karst",
+   "short_uk": "Paisaje calizo donde el agua disuelve la roca formando cuevas, ríos subterráneos y simas.",
+   "kids_uk": "Roca caliza donde el agua excava cuevas y galerías.",
+   "patterns": [
+    "karst",
+    "kárstico",
+    "kárstica"
+   ]
+  },
+  {
+   "id": "repartiment",
+   "term_uk": "Llibre del Repartiment",
+   "orig": "cat. «Libro del Reparto», 1232",
+   "short_uk": "Registro oficial que consignaba cómo se repartieron las tierras y edificios de Mallorca entre los conquistadores de 1229.",
+   "kids_uk": "Libro oficial donde se anotó quién recibió cada tierra tras 1229.",
+   "patterns": [
+    "llibre del repartiment"
+   ]
+  },
+  {
+   "id": "llibre-fets",
+   "term_uk": "Llibre dels Fets",
+   "orig": "cat. «Libro de los Hechos»",
+   "short_uk": "Crónica autobiográfica del rey Jaume I el Conquistador, dictada en catalán.",
+   "kids_uk": "Libro de recuerdos dictado por el rey Jaume I.",
+   "patterns": [
+    "llibre dels fets"
+   ]
+  },
+  {
+   "id": "madina",
+   "term_uk": "Madina",
+   "orig": "ár. madīna — «ciudad»",
+   "short_uk": "Ciudad amurallada que actuaba como centro administrativo, religioso y comercial; Madina Mayurqa fue la Palma islámica.",
+   "kids_uk": "Ciudad musulmana amurallada.",
+   "patterns": [
+    "madina"
+   ]
+  },
+  {
+   "id": "magnate",
+   "term_uk": "Magnate",
+   "orig": "lat. magnas — «grande»",
+   "short_uk": "Miembro de la alta nobleza y gran propietario de tierras.",
+   "kids_uk": "Noble muy rico y poderoso.",
+   "patterns": [
+    "magnates",
+    "magnate"
+   ]
+  },
+  {
+   "id": "mallorqui",
+   "term_uk": "Mallorquí",
+   "orig": "cat. mallorquí",
+   "short_uk": "Variedad mallorquina de la lengua catalana.",
+   "kids_uk": "La forma local de hablar catalán en Mallorca.",
+   "patterns": [
+    "mallorquí"
+   ]
+  },
+  {
+   "id": "marger",
+   "term_uk": "Marger",
+   "orig": "cat. marger",
+   "short_uk": "Maestro de la piedra en seco que levanta bancales y muros de montaña sin mortero.",
+   "kids_uk": "Artesano experto en levantar muros de piedra sin cemento.",
+   "patterns": [
+    "margers",
+    "marger"
+   ]
+  },
+  {
+   "id": "mars-balearicus",
+   "term_uk": "Marte balear",
+   "orig": "lat. Mars Balearicus",
+   "short_uk": "Serie de figurillas posttalayóticas de bronce que representan guerreros desnudos con casco (siglos V–III a. C.).",
+   "kids_uk": "Pequeñas estatuas de bronce de guerreros antiguos encontradas en Mallorca.",
+   "patterns": [
+    "marte balear",
+    "mars balearicus"
+   ]
+  },
+  {
+   "id": "mercenary",
+   "term_uk": "Mercenario",
+   "orig": "lat. mercenarius",
+   "short_uk": "Soldado que combate en un ejército extranjero a cambio de una paga.",
+   "kids_uk": "Soldado que lucha por dinero para otro país.",
+   "patterns": [
+    "mercenarios",
+    "mercenario"
+   ]
+  },
+  {
+   "id": "messinian",
+   "term_uk": "Crisis salina del Messiniense",
+   "orig": "ing. Messinian salinity crisis",
+   "short_uk": "Desecación parcial del mar Mediterráneo hace unos 5,96–5,33 millones de años al cerrarse su conexión con el Atlántico.",
+   "kids_uk": "Época lejana en que el Mediterráneo casi se secó por completo.",
+   "patterns": [
+    "messiniense"
+   ]
+  },
+  {
+   "id": "migrant",
+   "term_uk": "Migrante",
+   "orig": "lat. migrans",
+   "short_uk": "Persona que se traslada a otra región o país, por lo general en busca de trabajo.",
+   "kids_uk": "Persona que se muda a otra tierra para buscar trabajo o una vida mejor.",
+   "patterns": [
+    "migrantes",
+    "migrante",
+    "emigrantes",
+    "emigrante"
+   ]
+  },
+  {
+   "id": "missionary",
+   "term_uk": "Misionero",
+   "orig": "lat. missio — «envío»",
+   "short_uk": "Persona enviada a difundir una fe religiosa entre otros pueblos, como Juníper Serra en California.",
+   "kids_uk": "Persona enviada lejos para enseñar su religión.",
+   "patterns": [
+    "misioneros",
+    "misionero"
+   ]
+  },
+  {
+   "id": "modernisme",
+   "term_uk": "Modernismo",
+   "orig": "cat. Modernisme",
+   "short_uk": "Corriente catalana y balear del Art Nouveau hacia 1900, célebre por sus líneas curvas, cerámica y hierro forjado.",
+   "kids_uk": "Estilo artístico de hacia 1900 con curvas, flores, cerámica y hierro forjado.",
+   "patterns": [
+    "modernismo",
+    "modernista",
+    "modernistas",
+    "modernisme"
+   ]
+  },
+  {
+   "id": "monastery",
+   "term_uk": "Monasterio",
+   "orig": "gr. monasterion",
+   "short_uk": "Residencia comunitaria de monjes o monjas que viven bajo la regla de una orden religiosa.",
+   "kids_uk": "Edificio donde viven juntos monjes o monjas.",
+   "patterns": [
+    "monasterios",
+    "monasterio"
+   ]
+  },
+  {
+   "id": "mosaic",
+   "term_uk": "Mosaico",
+   "orig": "it. mosaico",
+   "short_uk": "Imagen o dibujo compuesto por diminutas piezas de colores de piedra, vidrio o cerámica.",
+   "kids_uk": "Dibujo hecho con piedrecitas de colores.",
+   "patterns": [
+    "mosaicos",
+    "mosaico"
+   ]
+  },
+  {
+   "id": "myotragus",
+   "term_uk": "Myotragus balearicus",
+   "orig": "lat. Myotragus balearicus",
+   "short_uk": "Pequeña «cabra-rata» endémica y extinta de Mallorca y Menorca que vivió millones de años sin grandes depredadores.",
+   "kids_uk": "Pequeña cabra antigua única de Mallorca, ya extinguida.",
+   "patterns": [
+    "myotragus balearicus",
+    "myotragus"
+   ]
+  },
+  {
+   "id": "natural-park",
+   "term_uk": "Parque natural",
+   "orig": "cat. parc natural",
+   "short_uk": "Espacio protegido donde la ley restringe la construcción y preserva la fauna, la flora y el paisaje tradicional.",
+   "kids_uk": "Espacio natural protegido donde no se puede construir.",
+   "patterns": [
+    "parque natural",
+    "parques naturales",
+    "parc natural"
+   ]
+  },
+  {
+   "id": "naveta",
+   "term_uk": "Naveta",
+   "orig": "cat. naveta («barquita»)",
+   "short_uk": "Construcción de piedra con forma de barca invertida; en Menorca designa tumbas colectivas de la Edad del Bronce, mientras las viviendas similares de Mallorca suelen llamarse naviformes.",
+   "kids_uk": "Construcción prehistórica de piedra con forma de barca boca abajo.",
+   "patterns": [
+    "navetas",
+    "naveta"
+   ]
+  },
+  {
+   "id": "naviforme",
+   "term_uk": "Naviforme",
+   "orig": "cat. naviforme",
+   "short_uk": "Vivienda alargada de piedra del Bronce medio (hacia 1700–1050 a. C.) con forma de barca invertida.",
+   "kids_uk": "Casa prehistórica alargada de piedra con forma de barco boca abajo.",
+   "patterns": [
+    "naviformes",
+    "naviforme"
+   ]
+  },
+  {
+   "id": "necropolis",
+   "term_uk": "Necrópolis",
+   "orig": "gr. nekropolis — «ciudad de los muertos»",
+   "short_uk": "Gran cementerio antiguo, a menudo con tumbas, cuevas funerarias o hipogeos.",
+   "kids_uk": "Gran cementerio antiguo.",
+   "patterns": [
+    "necrópolis"
+   ]
+  },
+  {
+   "id": "nicene",
+   "term_uk": "Cristianismo niceno",
+   "orig": "del Primer Concilio de Nicea (325)",
+   "short_uk": "Rama ortodoxa (católica) del cristianismo definida en el Primer Concilio de Nicea en el 325.",
+   "kids_uk": "La corriente principal del cristianismo acordada en el año 325.",
+   "patterns": [
+    "niceno",
+    "nicena"
+   ]
+  },
+  {
+   "id": "nueva-planta",
+   "term_uk": "Decreto de Nueva Planta",
+   "orig": "esp. Decreto de Nueva Planta",
+   "short_uk": "Decreto de Felipe V de Borbón tras la guerra de Sucesión que abolió las instituciones y leyes propias del Reino de Mallorca (1715–1716).",
+   "kids_uk": "Ley de 1715 que suprimió el antiguo gobierno propio de Mallorca.",
+   "patterns": [
+    "nueva planta"
+   ]
+  },
+  {
+   "id": "oppidum",
+   "term_uk": "Oppidum",
+   "orig": "lat. oppidum",
+   "short_uk": "Ciudad amurallada o núcleo urbano en una provincia romana.",
+   "kids_uk": "Ciudad romana amurallada.",
+   "patterns": [
+    "oppidum"
+   ]
+  },
+  {
+   "id": "ordinacions",
+   "term_uk": "Ordinacions",
+   "orig": "cat. Ordinacions, 1300",
+   "short_uk": "Reforma urbanística de Jaume II que fundó o replanteó unas catorce villas rurales en Mallorca.",
+   "kids_uk": "Plan del rey Jaume II en 1300 para fundar catorce pueblos con calles rectas.",
+   "patterns": [
+    "ordinacions"
+   ]
+  },
+  {
+   "id": "patron",
+   "term_uk": "Mecenas",
+   "orig": "lat. patronus",
+   "short_uk": "Persona adinerada que financia el arte, el saber o las obras públicas con sus propios medios.",
+   "kids_uk": "Persona rica que apoya a artistas y proyectos culturales.",
+   "patterns": [
+    "mecenas"
+   ]
+  },
+  {
+   "id": "pedra-en-sec",
+   "term_uk": "Piedra en seco",
+   "orig": "cat. pedra en sec",
+   "short_uk": "Técnica tradicional de construcción con piedra sin argamasa; base de los bancales de la Serra de Tramuntana, declarada Patrimonio Cultural Inmaterial por la UNESCO (2018).",
+   "kids_uk": "Arte de construir muros y bancales solo con piedras encajadas, sin cemento.",
+   "patterns": [
+    "piedra en seco",
+    "pedra en sec"
+   ]
+  },
+  {
+   "id": "phylloxera",
+   "term_uk": "Filoxera",
+   "orig": "lat. Daktulosphaira vitifoliae",
+   "short_uk": "Insecto microscópico de las raíces de la vid llegado de Norteamérica; a finales del siglo XIX arrasó los viñedos de Mallorca.",
+   "kids_uk": "Pequeño insecto que destruyó las viñas de Europa y Mallorca en el siglo XIX.",
+   "patterns": [
+    "filoxera"
+   ]
+  },
+  {
+   "id": "pityusae",
+   "term_uk": "Pitiusas",
+   "orig": "gr. Pityoussai — «islas de los pinos»",
+   "short_uk": "Nombre griego antiguo de Eivissa (Ibiza) y Formentera.",
+   "kids_uk": "Nombre antiguo de Ibiza y Formentera.",
+   "patterns": [
+    "pitiusas"
+   ]
+  },
+  {
+   "id": "portolan",
+   "term_uk": "Portulano",
+   "orig": "cat. portolà",
+   "short_uk": "Carta náutica medieval con rumbos de brújula y perfiles costeros precisos; la Mallorca del siglo XIV fue un gran centro de esta cartografía.",
+   "kids_uk": "Mapa marino medieval muy preciso para guiar barcos hasta el puerto.",
+   "patterns": [
+    "portulanos",
+    "portulano"
+   ]
+  },
+  {
+   "id": "posidonia",
+   "term_uk": "Posidonia oceanica",
+   "orig": "lat. Posidonia oceanica",
+   "short_uk": "Planta marina endémica del Mediterráneo con raíces, hojas y flores; sus praderas limpian el agua y protegen las playas de la erosión.",
+   "kids_uk": "Planta marina con raíces y hojas que mantiene limpia el agua y protege la arena.",
+   "patterns": [
+    "posidonia oceanica",
+    "posidonia"
+   ]
+  },
+  {
+   "id": "possessio",
+   "term_uk": "Possessió",
+   "orig": "cat. possessió, pl. possessions",
+   "short_uk": "Gran finca rural tradicional mallorquina que reúne casa señorial, dependencias agrícolas y tierras.",
+   "kids_uk": "Gran finca tradicional del campo mallorquín.",
+   "patterns": [
+    "possessions",
+    "possessió"
+   ]
+  },
+  {
+   "id": "posttalaiotic",
+   "term_uk": "Período postalayótico",
+   "orig": "cat. període posttalaiòtic",
+   "short_uk": "Última fase de la Mallorca prerromana (hacia 550–123 a. C.), cuando los isleños comerciaban activamente con Cartago y el mundo griego.",
+   "kids_uk": "Última etapa antes de la llegada de los romanos.",
+   "patterns": [
+    "postalayótico",
+    "postalayótica",
+    "posttalayótico"
+   ]
+  },
+  {
+   "id": "prelude",
+   "term_uk": "Preludio",
+   "orig": "lat. praeludium",
+   "short_uk": "Pieza instrumental breve; Frédéric Chopin terminó su ciclo de 24 preludios en Valldemossa durante el invierno de 1838–1839.",
+   "kids_uk": "Pieza musical corta, como las que Chopin terminó en Valldemossa.",
+   "patterns": [
+    "preludios",
+    "preludio"
+   ]
+  },
+  {
+   "id": "punic",
+   "term_uk": "Púnico",
+   "orig": "lat. Punicus — «fenicio»",
+   "short_uk": "Cartaginés: relativo a la lengua, la cultura y el Estado de Cartago, fundado por fenicios.",
+   "kids_uk": "Relacionado con Cartago, la gran potencia rival de Roma.",
+   "patterns": [
+    "púnico",
+    "púnica",
+    "púnicos",
+    "púnicas"
+   ]
+  },
+  {
+   "id": "qanat",
+   "term_uk": "Qanat",
+   "orig": "ár. qanāt",
+   "short_uk": "Galería subterránea con ligera pendiente excavada en una ladera para conducir agua subterránea a la superficie sin evaporación.",
+   "kids_uk": "Túnel subterráneo inclinado para sacar agua de la montaña sin que se evapore.",
+   "patterns": [
+    "qanats",
+    "qanat"
+   ]
+  },
+  {
+   "id": "radiocarbon",
+   "term_uk": "Radiocarbono",
+   "orig": "ing. radiocarbon dating",
+   "short_uk": "Método para calcular la edad de restos orgánicos (hueso, carbón, madera) midiendo la desintegración del carbono-14.",
+   "kids_uk": "Método científico para saber cuántos miles de años tiene un hueso o un trozo de carbón.",
+   "patterns": [
+    "radiocarbono"
+   ]
+  },
+  {
+   "id": "rafal",
+   "term_uk": "Rafal",
+   "orig": "cat. rafal, del ár. raḥl",
+   "short_uk": "Finca rural privada o huerta suburbana, distinta de la alquería colectiva.",
+   "kids_uk": "Pequeña finca rural privada de época islámica.",
+   "patterns": [
+    "rafales",
+    "rafal"
+   ]
+  },
+  {
+   "id": "ration-cards",
+   "term_uk": "Cartillas de racionamiento",
+   "orig": "esp. cartillas de racionamiento",
+   "short_uk": "Cupones que daban derecho a cantidades fijas de alimentos escasos en España tras la Guerra Civil, hasta 1952.",
+   "kids_uk": "Vales que limitaban cuánta comida podía comprar cada familia tras la guerra.",
+   "patterns": [
+    "cartillas de racionamiento",
+    "racionamiento"
+   ]
+  },
+  {
+   "id": "renaixenca",
+   "term_uk": "Renaixença",
+   "orig": "cat. Renaixença — «Renacimiento»",
+   "short_uk": "Movimiento cultural de la segunda mitad del siglo XIX que impulsó la recuperación de la lengua y la literatura catalanas.",
+   "kids_uk": "Movimiento cultural del siglo XIX que recuperó la lengua catalana.",
+   "patterns": [
+    "renaixença"
+   ]
+  },
+  {
+   "id": "republic",
+   "term_uk": "República",
+   "orig": "lat. res publica",
+   "short_uk": "Forma de gobierno sin monarca; la Segunda República española duró de 1931 a 1939.",
+   "kids_uk": "Forma de gobierno sin rey.",
+   "patterns": [
+    "república",
+    "republicano",
+    "republicana"
+   ]
+  },
+  {
+   "id": "rondaies",
+   "term_uk": "Rondaies",
+   "orig": "cat. rondaies mallorquines",
+   "short_uk": "Cuentos populares tradicionales de Mallorca recopilados y publicados por Antoni Maria Alcover.",
+   "kids_uk": "Cuentos populares tradicionales de Mallorca.",
+   "patterns": [
+    "rondaies"
+   ]
+  },
+  {
+   "id": "llotja",
+   "term_uk": "Sa Llotja",
+   "orig": "cat. sa Llotja",
+   "short_uk": "Lonja marítima gótica del siglo XV en Palma donde los mercaderes cerraban contratos y seguros navales.",
+   "kids_uk": "Hermoso edificio gótico de Palma donde se reunían los mercaderes del mar.",
+   "patterns": [
+    "sa llotja",
+    "llotja"
+   ]
+  },
+  {
+   "id": "safareig",
+   "term_uk": "Safareig",
+   "orig": "cat. safareig, del ár. ṣahrīj",
+   "short_uk": "Alberca o depósito de piedra utilizado para almacenar y repartir agua de riego.",
+   "kids_uk": "Depósito de piedra donde se guarda el agua para regar.",
+   "patterns": [
+    "safareigs",
+    "safareig"
+   ]
+  },
+  {
+   "id": "sequia",
+   "term_uk": "Sèquia",
+   "orig": "cat. sèquia, del ár. sāqiya",
+   "short_uk": "Canal abierto de riego que distribuye el agua por bancales y campos.",
+   "kids_uk": "Pequeño canal de piedra que reparte el agua por los huertos.",
+   "patterns": [
+    "sèquies",
+    "sèquia",
+    "acequias",
+    "acequia"
+   ]
+  },
+  {
+   "id": "siege",
+   "term_uk": "Asedio",
+   "orig": "lat. sedere — «sentarse»",
+   "short_uk": "Cerco prolongado de una ciudad fortificada por un ejército para forzar su rendición.",
+   "kids_uk": "Cuando un ejército rodea una ciudad durante meses para obligarla a rendirse.",
+   "patterns": [
+    "asedio",
+    "asedios"
+   ]
+  },
+  {
+   "id": "sinia",
+   "term_uk": "Sínia",
+   "orig": "cat. sínia, del ár. sāniya",
+   "short_uk": "Noria movida por un animal con cangilones de barro para elevar agua de pozo a las tierras llanas.",
+   "kids_uk": "Rueda movida por un animal que saca agua de un pozo.",
+   "patterns": [
+    "sínies",
+    "sínia",
+    "norias",
+    "noria"
+   ]
+  },
+  {
+   "id": "sling",
+   "term_uk": "Honda",
+   "orig": "cat. fona",
+   "short_uk": "Arma de cuerda trenzada con bolsa central para lanzar piedras o proyectiles de plomo a gran velocidad; los honderos baleares fueron célebres en toda la Antigüedad.",
+   "kids_uk": "Cuerda trenzada para lanzar piedras muy lejos y con gran puntería.",
+   "patterns": [
+    "hondas",
+    "honda"
+   ]
+  },
+  {
+   "id": "sobrassada",
+   "term_uk": "Sobrassada",
+   "orig": "cat. sobrassada",
+   "short_uk": "Embutido tradicional mallorquín de cerdo curado con pimentón, blando para untar en pan.",
+   "kids_uk": "Embutido típico de Mallorca de color rojo que se unta en el pan.",
+   "patterns": [
+    "sobrassada"
+   ]
+  },
+  {
+   "id": "spolia",
+   "term_uk": "Spolia",
+   "orig": "lat. spolia — «despojos»",
+   "short_uk": "Bloques de piedra, columnas y losas antiguas reutilizados en construcciones posteriores.",
+   "kids_uk": "Piedras y columnas de edificios antiguos aprovechadas en otros nuevos.",
+   "patterns": [
+    "spolia"
+   ]
+  },
+  {
+   "id": "ecotax",
+   "term_uk": "Impuesto de Turismo Sostenible",
+   "orig": "cat. Impost del Turisme Sostenible (ITS)",
+   "short_uk": "Tasa turística por noche implantada en Baleares en 2016 para financiar la conservación natural y el patrimonio.",
+   "kids_uk": "Pequeño impuesto turístico dedicado a cuidar la naturaleza de la isla.",
+   "patterns": [
+    "impuesto ecológico",
+    "impost del turisme sostenible"
+   ]
+  },
+  {
+   "id": "taberna",
+   "term_uk": "Taberna",
+   "orig": "lat. taberna",
+   "short_uk": "Pequeña tienda o taller romano abierto hacia la calle o el foro.",
+   "kids_uk": "Pequeña tienda en una calle romana.",
+   "patterns": [
+    "tabernae",
+    "tabernas",
+    "taberna"
+   ]
+  },
+  {
+   "id": "taifa",
+   "term_uk": "Taifa",
+   "orig": "ár. ṭāʾifa",
+   "short_uk": "Pequeño reino musulmán independiente surgido tras el hundimiento del Califato de Córdoba en el siglo XI.",
+   "kids_uk": "Pequeño reino musulmán independiente de la Edad Media.",
+   "patterns": [
+    "taifas",
+    "taifa"
+   ]
+  },
+  {
+   "id": "talaia",
+   "term_uk": "Talaia",
+   "orig": "cat. talaia",
+   "short_uk": "Torre de vigilancia costera desde la que se avisaba de barcos enemigos con fuego de noche o humo de día.",
+   "kids_uk": "Torre de vigilancia en la costa para avisar de los piratas con humo o fuego.",
+   "patterns": [
+    "talaies",
+    "talaia"
+   ]
+  },
+  {
+   "id": "talaiot",
+   "term_uk": "Talayot",
+   "orig": "cat. talaiot (de talaia — «atalaya»)",
+   "short_uk": "Torre maciza circular o cuadrada de piedra en seco levantada en el I milenio a. C., centro comunitario de los poblados talayóticos de Mallorca y Menorca.",
+   "kids_uk": "Gran torre prehistórica de piedras sin cemento en el centro del poblado.",
+   "patterns": [
+    "talayots",
+    "talayot",
+    "talaiots",
+    "talaiot"
+   ]
+  },
+  {
+   "id": "talaiotic",
+   "term_uk": "Cultura talayótica",
+   "orig": "cat. cultura talaiòtica",
+   "short_uk": "Civilización de la Edad del Bronce y comienzos del Hierro en Mallorca y Menorca (hacia 1000–550 a. C.), llamada así por sus torres de piedra, los talayots.",
+   "kids_uk": "Antigua cultura de Mallorca famosa por construir grandes torres de piedra.",
+   "patterns": [
+    "cultura talayótica",
+    "talayótico",
+    "talayótica",
+    "talayóticos",
+    "talayóticas"
+   ]
+  },
+  {
+   "id": "temporada",
+   "term_uk": "Temporada",
+   "orig": "cat. y esp. temporada",
+   "short_uk": "Época de mayor afluencia turística (por lo general de abril a octubre) que marca el ritmo económico de la isla.",
+   "kids_uk": "Meses del año en que llegan más turistas a la isla.",
+   "patterns": [
+    "temporada"
+   ]
+  },
+  {
+   "id": "sigillata",
+   "term_uk": "Terra sigillata",
+   "orig": "lat. «tierra sellada»",
+   "short_uk": "Vajilla fina romana de barniz rojo brillante y decoración estampada.",
+   "kids_uk": "Vajilla fina romana de color rojo brillante.",
+   "patterns": [
+    "terra sigillata"
+   ]
+  },
+  {
+   "id": "titulus",
+   "term_uk": "Titulus pictus",
+   "orig": "lat. «inscripción pintada»",
+   "short_uk": "Etiqueta comercial pintada sobre un ánfora antigua que indicaba su contenido, peso y productor.",
+   "kids_uk": "Etiqueta pintada en un ánfora romana con lo que llevaba dentro.",
+   "patterns": [
+    "titulus pictus"
+   ]
+  },
+  {
+   "id": "tour-operator",
+   "term_uk": "Turoperador",
+   "orig": "ing. tour operator",
+   "short_uk": "Empresa que organiza y vende viajes combinados con vuelo, traslados y hotel.",
+   "kids_uk": "Empresa que vende juntos el avión y el hotel para las vacaciones.",
+   "patterns": [
+    "turoperadores",
+    "turoperador"
+   ]
+  },
+  {
+   "id": "trading-post",
+   "term_uk": "Enclave comercial",
+   "orig": "—",
+   "short_uk": "Base costera donde mercaderes navegantes intercambiaban mercancías con las comunidades locales.",
+   "kids_uk": "Pequeño puerto donde comerciantes de fuera intercambiaban productos.",
+   "patterns": [
+    "enclave comercial",
+    "puesto comercial"
+   ]
+  },
+  {
+   "id": "triumph",
+   "term_uk": "Triunfo",
+   "orig": "lat. triumphus",
+   "short_uk": "Procesión ceremonial en Roma concedida por el Senado para honrar a un general victorioso.",
+   "kids_uk": "Gran desfile de victoria en la antigua Roma.",
+   "patterns": [
+    "triunfo"
+   ]
+  },
+  {
+   "id": "world-heritage",
+   "term_uk": "Patrimonio Mundial de la UNESCO",
+   "orig": "ing. World Heritage",
+   "short_uk": "Lista de bienes reconocidos por la UNESCO por su valor universal excepcional; la Serra de Tramuntana fue inscrita en 2011 como Paisaje Cultural.",
+   "kids_uk": "Lugares del mundo tan valiosos que la UNESCO los protege para todos.",
+   "patterns": [
+    "patrimonio mundial"
+   ]
+  },
+  {
+   "id": "vassal",
+   "term_uk": "Vasallo",
+   "orig": "lat. med. vassallus",
+   "short_uk": "Señor o soberano feudal que juraba fidelidad a un rey más poderoso a cambio de protección; en 1279 Mallorca pasó a ser vasalla de Aragón.",
+   "kids_uk": "Gobernante que juraba obediencia a un rey más poderoso.",
+   "patterns": [
+    "vasallos",
+    "vasallo"
+   ]
+  },
+  {
+   "id": "viceroy",
+   "term_uk": "Virrey",
+   "orig": "fr. vice-roi",
+   "short_uk": "Representante real que gobernaba un territorio en nombre del monarca.",
+   "kids_uk": "Gobernante que mandaba en la isla en nombre del rey.",
+   "patterns": [
+    "virreyes",
+    "virrey"
+   ]
+  },
+  {
+   "id": "xuetes",
+   "term_uk": "Xuetes",
+   "orig": "cat. xuetes",
+   "short_uk": "Descendientes de judíos conversos de Palma que sufrieron durante siglos discriminación social por su origen.",
+   "kids_uk": "Familias de Palma descendientes de antiguos judíos conversos que sufrieron discriminación.",
+   "patterns": [
+    "xuetes",
+    "chuetas"
+   ]
+  }
+ ]
+}

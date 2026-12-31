@@ -1,0 +1,47 @@
+{
+  "name": "Історія Майорки",
+  "short_name": "Майорка",
+  "description": "Їдеш на Майорку? Дізнайся про неї — історія острова для дорослих і дітей 8–12 років.",
+  "lang": "uk",
+  "dir": "ltr",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6efe2",
+  "theme_color": "#0e6a86",
+  "categories": [
+    "education",
+    "books",
+    "travel"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Доросла книга",
+      "url": "./index.html#/book/adult"
+    },
+    {
+      "name": "Дитяча книга",
+      "url": "./index.html#/book/kids"
+    },
+    {
+      "name": "Таймлайн",
+      "url": "./index.html#/timeline"
+    }
+  ]
+}

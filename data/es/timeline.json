@@ -1,0 +1,2296 @@
+{
+ "count": 105,
+ "grades": {
+  "A": "Hecho confirmado",
+  "B": "Hipótesis científica",
+  "C": "Testimonio histórico",
+  "D": "Mito o leyenda",
+  "E": "Pregunta abierta"
+ },
+ "periods": [
+  {
+   "id": "P01",
+   "n": 1,
+   "title": "De los primeros pobladores a la civilización talayótica",
+   "dates": "~5,3 millones de años – ~123 a. C."
+  },
+  {
+   "id": "P02",
+   "n": 2,
+   "title": "Mallorca y el Mediterráneo antiguo",
+   "dates": "~900 – 123 a. C."
+  },
+  {
+   "id": "P03",
+   "n": 3,
+   "title": "La Mallorca romana",
+   "dates": "123 a. C. – siglo V d. C."
+  },
+  {
+   "id": "P04",
+   "n": 4,
+   "title": "Vándalos, Bizancio y la Alta Edad Media",
+   "dates": "siglo V – comienzos del X"
+  },
+  {
+   "id": "P05",
+   "n": 5,
+   "title": "La Mallorca islámica: Mayurqa",
+   "dates": "902/903 – 1229"
+  },
+  {
+   "id": "P06",
+   "n": 6,
+   "title": "La conquista de Jaume I y el nacimiento de la nueva Mallorca",
+   "dates": "1229 – 1276"
+  },
+  {
+   "id": "P07",
+   "n": 7,
+   "title": "El Reino de Mallorca y la Europa medieval",
+   "dates": "1276 – 1349"
+  },
+  {
+   "id": "P08",
+   "n": 8,
+   "title": "Mallorca tras el fin del reino",
+   "dates": "1349 – h. 1700"
+  },
+  {
+   "id": "P09",
+   "n": 9,
+   "title": "Mallorca en la Edad Moderna",
+   "dates": "1500 – 1800"
+  },
+  {
+   "id": "P10",
+   "n": 10,
+   "title": "El siglo XIX",
+   "dates": "1800 – 1900"
+  },
+  {
+   "id": "P11",
+   "n": 11,
+   "title": "El siglo XX",
+   "dates": "1900 – 1975"
+  },
+  {
+   "id": "P12",
+   "n": 12,
+   "title": "La Mallorca contemporánea",
+   "dates": "1975 – siglo XXI"
+  }
+ ],
+ "places": {
+  "alaro": "Alaró",
+  "alcudia": "Alcúdia",
+  "almudaina": "Palau de l'Almudaina",
+  "andratx": "Andratx",
+  "arta": "Artà",
+  "balears": "Islas Baleares",
+  "banys-arabs": "Baños Árabes",
+  "bellver": "Castell de Bellver",
+  "cabrera": "Cabrera",
+  "calvia": "Calvià",
+  "capdepera": "Capdepera",
+  "capocorb-vell": "Capocorb Vell",
+  "eivissa": "Eivissa (Ibiza)",
+  "inca": "Inca",
+  "joanot-colom": "Joanot Colom",
+  "junipero-serra": "Juníper Serra",
+  "la-seu": "Catedral de La Seu",
+  "llucmajor": "Llucmajor",
+  "ludwig-salvator": "Ludwig Salvator",
+  "madina-mayurqa": "Madina Mayurqa",
+  "mallorca": "Mallorca",
+  "manacor": "Manacor",
+  "menorca": "Menorca",
+  "miramar": "Miramar",
+  "palma": "Palma",
+  "petra": "Petra",
+  "pollenca": "Pollença",
+  "pollentia": "Pollentia",
+  "porto-cristo": "Porto Cristo",
+  "porto-pi": "Portopí",
+  "santa-ponca": "Santa Ponça",
+  "santueri": "Castillo de Santueri",
+  "serra-de-tramuntana": "Serra de Tramuntana",
+  "ses-paisses": "Ses Païsses",
+  "soller": "Sóller",
+  "son-fornes": "Son Fornés",
+  "son-pereto": "Son Peretó",
+  "valldemossa": "Valldemossa"
+ },
+ "events": [
+  {
+   "id": "E-P01-01",
+   "period": "P01",
+   "sort_year": -15000000,
+   "date": "-15000000",
+   "date_display_uk": "más de 10 millones de años atrás (Mioceno)",
+   "date_prec": "geological",
+   "title_uk": "Se alzan las montañas de la Tramuntana",
+   "summary_uk": "La compresión alpina de la corteza terrestre pliega y cabalga los estratos calizos. Así nace la Serra de Tramuntana a lo largo de la costa noroeste de Mallorca: la base de los futuros bancales, olivares y senderos.",
+   "places": [
+    "serra-de-tramuntana",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-09"
+   ],
+   "kids_hook_uk": "Las rocas de las cumbres de la Tramuntana fueron hace millones de años el fondo de un mar cálido.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P01-02",
+   "period": "P01",
+   "sort_year": -5300000,
+   "date": "-5300000",
+   "date_display_uk": "hacia 5 millones de años atrás",
+   "date_prec": "geological",
+   "title_uk": "La isla aísla a la cabra enana Myotragus",
+   "summary_uk": "Los antepasados de la cabra balear Myotragus balearicus llegan a la isla y evolucionan durante millones de años en aislamiento: patas más cortas, metabolismo lento e incisivos que crecen toda la vida como los de un roedor.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-08"
+   ],
+   "kids_hook_uk": "¡En Mallorca vivió una cabra-rata con incisivos que crecían durante toda su vida, como los de una ardilla o un ratón!",
+   "src_gap": true,
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P01-03",
+   "period": "P01",
+   "sort_year": -2650,
+   "date": "-2650",
+   "date_display_uk": "hacia 2830–2470 a. C. (calibr.)",
+   "date_prec": "range",
+   "title_uk": "Último Myotragus conocido",
+   "summary_uk": "La datación por radiocarbono más reciente de huesos de Myotragus balearicus se sitúa en 2830–2470 a. C. Poco después el animal desaparece y surgen en la isla las primeras huellas humanas.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-08"
+   ],
+   "kids_hook_uk": "Entre el último Myotragus y la primera persona en la isla pudieron pasar tan solo unos pocos siglos.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P01-04",
+   "period": "P01",
+   "sort_year": -2350,
+   "date": "-2350",
+   "date_display_uk": "hacia 2470–2210 a. C. (calibr.)",
+   "date_prec": "range",
+   "title_uk": "Primeras huellas humanas fiables",
+   "summary_uk": "El rastro humano más antiguo datado con seguridad en Mallorca es un hueso de ganado menor introducido desde fuera (2470–2210 a. C.). Los primeros navegantes trajeron animales del continente: es la prueba clave de la colonización.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-08",
+    "S-P01-06"
+   ],
+   "kids_hook_uk": "Los primeros pobladores cruzaron el mar trayendo animales domésticos consigo: lo sabemos gracias a sus huesos.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P01-05",
+   "period": "P01",
+   "sort_year": -2340,
+   "date": "-2340",
+   "date_display_uk": "¿IV–III milenio a. C. o hacia el 2300 a. C.?",
+   "date_prec": "millennium",
+   "title_uk": "Cuándo llegó el ser humano: pregunta abierta",
+   "summary_uk": "Dataciones antiguas (Son Matge, Cova de Moleta) retrasaban el poblamiento varios milenios. Tras aplicar una estricta «higiene cronométrica», el debate actual se centra en la horquilla 2500–2050 a. C.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P01-05",
+    "S-P01-06",
+    "S-P01-07"
+   ],
+   "kids_hook_uk": "Los científicos discuten las fechas usando el análisis de radiocarbono, como detectives con laboratorio.",
+   "dispute_uk": "Postura 1: no existen dataciones fiables anteriores a hacia el 2300 a. C.; las fechas tempranas fueron descartadas por la «higiene cronométrica» (Ramis, Alcover). Postura 2: parte de los investigadores (por ejemplo, Waldren) admitía fechas más antiguas; el debate no está cerrado por completo.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P01-06",
+   "period": "P01",
+   "sort_year": -1000.5,
+   "date": "-1000",
+   "date_display_uk": "1000–100 a. C.",
+   "date_prec": "range",
+   "title_uk": "Son Fornés: un poblado milenario",
+   "summary_uk": "El poblado talayótico de Son Fornés estuvo habitado desde hacia el 1000 a. C. hasta época romana. Las excavaciones iniciadas en 1975 han revelado viviendas, oficios y contactos de los isleños con el Mediterráneo.",
+   "places": [
+    "son-fornes"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-01",
+    "S-P01-10"
+   ],
+   "kids_hook_uk": "Son Fornés se puede visitar: sus talayots y restos de casas siguen en pie al aire libre.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P01-07",
+   "period": "P01",
+   "sort_year": -1000,
+   "date": "-1000",
+   "date_display_uk": "hacia 1000–800 a. C.",
+   "date_prec": "range",
+   "title_uk": "Se levantan los primeros talayots",
+   "summary_uk": "Poblados con torres de piedra o talayots: el «talayot A» de Capocorb Vell se fecha en 1002–833 a. C., y los talayots de Son Fornés en 901–811 a. C. Así comienza la cultura talayótica de Mallorca.",
+   "places": [
+    "capocorb-vell",
+    "son-fornes",
+    "llucmajor"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-06",
+    "S-P01-01",
+    "S-P01-03"
+   ],
+   "kids_hook_uk": "Algunas de estas torres de piedra sin mortero llevan en pie casi tres mil años.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P02-01",
+   "period": "P02",
+   "sort_year": -654,
+   "date": "-654",
+   "date_display_uk": "hacia el 654 a. C.",
+   "date_prec": "year",
+   "title_uk": "Los fenicios fundan Ebusus (Eivissa)",
+   "summary_uk": "Según Diodoro, Ebusus se fundó 160 años después de Cartago, hacia el 654 a. C. Fue el «puerto internacional» más cercano para Mallorca; la arqueología vincula hoy su fundación con los fenicios occidentales.",
+   "places": [
+    "eivissa",
+    "balears"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-02",
+    "S-P02-05"
+   ],
+   "kids_hook_uk": "La vecina Eivissa (Ibiza) se convirtió en puerto fenicio ya en tiempos de los talayots.",
+   "src_gap": true,
+   "chapter": "ch02"
+  },
+  {
+   "id": "E-P01-08",
+   "period": "P01",
+   "sort_year": -650,
+   "date": "-650",
+   "date_display_uk": "hacia 650–540 a. C.",
+   "date_prec": "range",
+   "title_uk": "Ses Païsses levanta su muralla",
+   "summary_uk": "El poblado de Ses Païsses, cerca de Artà, se rodea de una muralla de piedra que los investigadores sitúan entre los siglos VIII y VI a. C., muy probablemente en 650–540 a. C. Es un ejemplo de poblado talayótico fortificado.",
+   "places": [
+    "ses-paisses",
+    "arta"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P01-02"
+   ],
+   "kids_hook_uk": "Los muros de Ses Païsses se levantaron con grandes bloques sin mortero: el poblado parecía una fortaleza de piedra.",
+   "chapter": "ch01"
+  },
+  {
+   "id": "E-P02-02",
+   "period": "P02",
+   "sort_year": -600,
+   "date": "-600",
+   "date_display_uk": "siglo VI a. C.",
+   "date_prec": "century",
+   "title_uk": "Llegan objetos púnicos a Mallorca",
+   "summary_uk": "En los poblados mallorquines aparecen cerámicas y objetos púnicos importados: la isla comercia con Ebusus y Cartago, pero sus habitantes no se vuelven púnicos.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P02-05"
+   ],
+   "kids_hook_uk": "Los arqueólogos encuentran fragmentos de ánforas y vasijas que llegaron navegando por el mar.",
+   "chapter": "ch02"
+  },
+  {
+   "id": "E-P02-03",
+   "period": "P02",
+   "sort_year": -216,
+   "date": "-216",
+   "date_display_uk": "216 a. C.",
+   "date_prec": "year",
+   "title_uk": "Los honderos baleáricos en Cannas",
+   "summary_uk": "Los autores antiguos consideran a los baleáricos los mejores honderos del Mediterráneo: sirven en los ejércitos cartagineses y en Cannas (216 a. C.) forman en la primera línea de combate.",
+   "places": [
+    "balears"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-06",
+    "S-P02-04",
+    "S-P02-08",
+    "S-P02-09"
+   ],
+   "kids_hook_uk": "Los honderos eran la «artillería» de los ejércitos antiguos: una piedra lanzada con honda volaba lejos y a gran velocidad.",
+   "chapter": "ch02"
+  },
+  {
+   "id": "E-P02-04",
+   "period": "P02",
+   "sort_year": -205,
+   "date": "-205",
+   "date_display_uk": "206/205 a. C.",
+   "date_prec": "year",
+   "title_uk": "Los honderos rechazan la flota de Magón",
+   "summary_uk": "Según Tito Livio, el general cartaginés Magón intentó desembarcar en Mallorca, pero los honderos apedrearon sus barcos; zarpó hacia Menorca y durante el invierno reclutó mercenarios.",
+   "places": [
+    "mallorca",
+    "menorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-04",
+    "S-P02-06",
+    "S-P02-07"
+   ],
+   "kids_hook_uk": "Piedras en lugar de lanzas: y la flota enemiga tuvo que retirarse.",
+   "chapter": "ch02"
+  },
+  {
+   "id": "E-P03-01",
+   "period": "P03",
+   "sort_year": -123,
+   "date": "-123",
+   "date_display_uk": "123–122 a. C.",
+   "date_prec": "range",
+   "title_uk": "Metelo conquista las Baleares",
+   "summary_uk": "El cónsul romano Quinto Cecilio Metelo conquista Mallorca y Menorca con el pretexto de combatir la piratería; según los autores antiguos, protegiendo las cubiertas de sus barcos contra las piedras de los honderos.",
+   "places": [
+    "mallorca",
+    "menorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-04",
+    "S-P03-01",
+    "S-P02-01",
+    "S-P03-07",
+    "S-P03-08"
+   ],
+   "kids_hook_uk": "Según el relato antiguo, los romanos cubrieron sus barcos con pieles para protegerse de las piedras de los honderos.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P03-02",
+   "period": "P03",
+   "sort_year": -122,
+   "date": "-122",
+   "date_display_uk": "¿123 a. C. o hacia el 70 a. C.?",
+   "date_prec": "range",
+   "title_uk": "¿Cuándo nacieron Palma y Pollentia? Pregunta abierta",
+   "summary_uk": "Las fuentes escritas vinculan la fundación de Palma y Pollentia a la campaña de Metelo, pero los edificios urbanos más antiguos excavados en Pollentia se fechan hacia 70–60 a. C.",
+   "places": [
+    "palma",
+    "pollentia",
+    "alcudia"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P03-02",
+    "S-P03-03",
+    "S-P03-01",
+    "S-P03-10"
+   ],
+   "kids_hook_uk": "La romana Pollentia está junto a la actual Alcúdia y sus ruinas se pueden visitar.",
+   "dispute_uk": "Postura 1: las ciudades y colonias se fundaron en 123–122 a. C. (tradición escrita). Postura 2: la arqueología solo documenta la ciudad hacia 70–60 a. C.; es posible que primero existieran campamentos (castella) y que la ciudad se fundara más tarde.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P03-03",
+   "period": "P03",
+   "sort_year": -121,
+   "date": "-121",
+   "date_display_uk": "121 a. C.",
+   "date_prec": "year",
+   "title_uk": "Metelo Baleárico",
+   "summary_uk": "Según las fuentes romanas, Metelo celebra su triunfo en Roma y recibe el sobrenombre de Balearicus («Baleárico»); su nombre queda ligado a la fundación de las ciudades romanas de Mallorca.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P03-01",
+    "S-P02-04",
+    "S-P03-07"
+   ],
+   "kids_hook_uk": "La palabra «Baleárico» pasó a formar parte del nombre del cónsul romano para siempre.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P03-04",
+   "period": "P03",
+   "sort_year": -57,
+   "date": "-57",
+   "date_display_uk": "hacia el 57 a. C.",
+   "date_prec": "year",
+   "title_uk": "Honderos baleáricos en el ejército de César",
+   "summary_uk": "Los honderos baleáricos pasan a integrar las tropas auxiliares romanas: Julio César los menciona en la «Guerra de las Galias». Mallorca suministra mercenarios a Roma.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-06",
+    "S-P03-09"
+   ],
+   "kids_hook_uk": "Los honderos mallorquines combatieron en la Galia, a miles de kilómetros de casa.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P02-05",
+   "period": "P02",
+   "sort_year": -30,
+   "date": "-30",
+   "date_display_uk": "hacia el 30 a. C.",
+   "date_prec": "decade",
+   "title_uk": "Diodoro describe las «Gimnesias»",
+   "summary_uk": "Diodoro Sículo escribe sobre las islas Gimnesias: tierra fértil y habitantes maestros de la honda; según él, cada hondero lleva tres hondas —en la cabeza, en la cintura y en la mano.",
+   "places": [
+    "balears",
+    "mallorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-02"
+   ],
+   "kids_hook_uk": "Según Diodoro, cada hondero llevaba tres hondas distintas, una para cada distancia.",
+   "chapter": "ch02"
+  },
+  {
+   "id": "E-P02-06",
+   "period": "P02",
+   "sort_year": -20,
+   "date": "-20",
+   "date_display_uk": "autores antiguos (siglo I a. C. – siglo I d. C.)",
+   "date_prec": "century",
+   "title_uk": "¿De dónde viene el nombre «Baleares»? Pregunta abierta",
+   "summary_uk": "Los autores antiguos derivan el nombre del griego «lanzar» (por los honderos) y llaman Gimnesias a las islas. Los investigadores modernos barajan también otras hipótesis sobre su origen.",
+   "places": [
+    "balears"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P02-01",
+    "S-P02-02"
+   ],
+   "kids_hook_uk": "El nombre de las Islas Baleares quizá venga de la palabra «lanzar», porque la fama de las islas estaba en la honda.",
+   "dispute_uk": "Postura 1: versión antigua, del griego ballo («lanzar»), por la fama de los honderos. Postura 2: parte de los investigadores busca otro origen (fenicio-púnico o autóctono) para el nombre.",
+   "chapter": "ch02"
+  },
+  {
+   "id": "E-P03-05",
+   "period": "P03",
+   "sort_year": 20,
+   "date": "20",
+   "date_display_uk": "hacia el 20 d. C.",
+   "date_prec": "decade",
+   "title_uk": "Estrabón sobre Palma y Pollentia",
+   "summary_uk": "En su «Geografía», Estrabón menciona que Mallorca tiene dos ciudades romanas —Palma y Pollentia— y destaca la fama de sus honderos.",
+   "places": [
+    "palma",
+    "pollentia"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-01"
+   ],
+   "kids_hook_uk": "Hace más de dos mil años ya existían en la isla dos ciudades con nombres latinos.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P03-06",
+   "period": "P03",
+   "sort_year": 25,
+   "date": "25",
+   "date_display_uk": "cambio de era – siglo I d. C.",
+   "date_prec": "century",
+   "title_uk": "El teatro de Pollentia",
+   "summary_uk": "En Pollentia se excava en la roca caliza blanda un pequeño teatro romano. Se convirtió en símbolo de la vida urbana romana en Mallorca y hoy está abierto al público.",
+   "places": [
+    "pollentia",
+    "alcudia"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P03-03",
+    "S-P03-04"
+   ],
+   "kids_hook_uk": "Los espectadores se sentaban en la ladera mientras el escenario miraba hacia la bahía.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P03-07",
+   "period": "P03",
+   "sort_year": 77,
+   "date": "77",
+   "date_display_uk": "hacia el 77 d. C.",
+   "date_prec": "year",
+   "title_uk": "Plinio enumera las ciudades de la isla",
+   "summary_uk": "Plinio el Viejo enumera en su «Historia Natural» los núcleos baleáricos, entre ellos Palma y Pollentia, las ciudades romanas de la isla.",
+   "places": [
+    "palma",
+    "pollentia"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P02-03"
+   ],
+   "kids_hook_uk": "Plinio el Viejo es el mismo autor que murió durante la erupción del Vesubio.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P03-08",
+   "period": "P03",
+   "sort_year": 270,
+   "date": "270",
+   "date_display_uk": "siglo III d. C.",
+   "date_prec": "century",
+   "title_uk": "La crisis de Pollentia: ¿qué ocurrió?",
+   "summary_uk": "En el siglo III Pollentia atraviesa una crisis: las excavaciones muestran incendios y retroceso. Los investigadores debaten si fue una destrucción súbita o una reducción paulatina de la ciudad.",
+   "places": [
+    "pollentia",
+    "alcudia"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P03-05",
+    "S-P03-06"
+   ],
+   "kids_hook_uk": "Los arqueólogos leen los estratos de tierra como las páginas de un libro para saber qué ocurrió con la ciudad.",
+   "dispute_uk": "Postura 1: incendios y destrucciones (hacia 270–280) como crisis brusca. Postura 2: reducción gradual de la ciudad, que siguió habitada en la Antigüedad tardía.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P04-01",
+   "period": "P04",
+   "sort_year": 418,
+   "date": "418",
+   "date_display_uk": "418",
+   "date_prec": "year",
+   "title_uk": "La carta de Severo: cristianos en Menorca",
+   "summary_uk": "El obispo Severo de Menorca escribe una carta sobre la conversión de los judíos de la isla. Es uno de los testimonios escritos más antiguos del cristianismo en las Baleares.",
+   "places": [
+    "menorca",
+    "balears"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-04"
+   ],
+   "kids_hook_uk": "Esta carta tiene más de 1.600 años.",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-02",
+   "period": "P04",
+   "sort_year": 425,
+   "date": "425",
+   "date_display_uk": "425",
+   "date_prec": "year",
+   "title_uk": "Incursión vándala sobre las islas",
+   "summary_uk": "Los vándalos saquean las Baleares antes incluso de fundar su reino en África: es la primera oleada de amenaza llegada por mar.",
+   "places": [
+    "balears",
+    "mallorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-04"
+   ],
+   "kids_hook_uk": "En el 429 los vándalos cruzaron desde Hispania a África y fundaron allí un reino.",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-03",
+   "period": "P04",
+   "sort_year": 455,
+   "date": "455",
+   "date_display_uk": "hacia el 455",
+   "date_prec": "year",
+   "title_uk": "Los vándalos conquistan las Baleares",
+   "summary_uk": "Después del 455, el rey vándalo Genserico toma las Baleares. Las fuentes no precisan la fecha exacta de la ocupación insular, aunque Víctor de Vita menciona las islas entre sus conquistas.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-06",
+    "S-P04-04"
+   ],
+   "kids_hook_uk": "Genserico controlaba Cartago y casi todas las islas del Mediterráneo occidental.",
+   "date_note_uk": "El año 455 es una referencia aproximada: las fuentes escritas mencionan la toma de las islas tras el saqueo de Roma.",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-04",
+   "period": "P04",
+   "sort_year": 475,
+   "date": "475",
+   "date_display_uk": "siglos V–VII (auge en el VI)",
+   "date_prec": "century",
+   "title_uk": "Basílica de Son Peretó",
+   "summary_uk": "Cerca de Manacor se levanta la basílica paleocristiana de Son Peretó, con baptisterio y mosaicos. Es el principal monumento de la Antigüedad tardía en Mallorca.",
+   "places": [
+    "son-pereto",
+    "manacor"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P04-02",
+    "S-P04-01"
+   ],
+   "kids_hook_uk": "El suelo estaba decorado con mosaicos de colores parecidos a los del norte de África.",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-05",
+   "period": "P04",
+   "sort_year": 500,
+   "date": "500",
+   "date_display_uk": "siglos V–VII",
+   "date_prec": "century",
+   "title_uk": "Basílica de Sa Carrotxa en Porto Cristo",
+   "summary_uk": "En Porto Cristo se ha excavado la basílica paleocristiana de Sa Carrotxa, otro testimonio de la vida cristiana en Mallorca durante la Antigüedad tardía.",
+   "places": [
+    "porto-cristo",
+    "manacor"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P04-05"
+   ],
+   "kids_hook_uk": "Justo al lado del pueblo costero de Porto Cristo se conservan los restos de una antigua basílica.",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-06",
+   "period": "P04",
+   "sort_year": 534,
+   "date": "534",
+   "date_display_uk": "534",
+   "date_prec": "year",
+   "title_uk": "Los bizantinos ocupan las islas",
+   "summary_uk": "Tras derrotar a los vándalos, Belisario envía a Apolinario a ocupar Ebusus, Mallorca y Menorca. Según Procopio, no hubo grandes batallas en las islas.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-07"
+   ],
+   "kids_hook_uk": "Mallorca perteneció durante varios siglos al Imperio romano de Oriente (bizantino).",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-07",
+   "period": "P04",
+   "sort_year": 603,
+   "date": "603",
+   "date_display_uk": "603",
+   "date_prec": "year",
+   "title_uk": "El papa Gregorio escribe sobre el monasterio de Cabrera",
+   "summary_uk": "Una carta del papa Gregorio Magno menciona un monasterio en la isla de Cabrera; la arqueología confirma la presencia de monjes en la isla en la Antigüedad tardía.",
+   "places": [
+    "cabrera"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-03"
+   ],
+   "kids_hook_uk": "En Cabrera, una isla hoy deshabitada, vivieron monjes hace más de mil cuatrocientos años.",
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-08",
+   "period": "P04",
+   "sort_year": 707,
+   "date": "707",
+   "date_display_uk": "707",
+   "date_prec": "year",
+   "title_uk": "Primera incursión musulmana",
+   "summary_uk": "Según relatos árabes y posteriores, un hijo de Musa ibn Nusayr realiza la primera incursión islámica sobre las Baleares y captura a los gobernantes locales de Mallorca y Menorca. La conquista plena no llegará hasta 902–903.",
+   "places": [
+    "mallorca",
+    "menorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-08"
+   ],
+   "kids_hook_uk": "Durante varias generaciones la isla vivió entre Bizancio, los francos y los árabes.",
+   "src_gap": true,
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P04-09",
+   "period": "P04",
+   "sort_year": 799,
+   "date": "799",
+   "date_display_uk": "798–799",
+   "date_prec": "range",
+   "title_uk": "Los baleares piden ayuda a Carlomagno",
+   "summary_uk": "Los anales francos relatan que, tras sufrir incursiones, las islas solicitan auxilio a Carlomagno y envían al rey estandartes musulmanes capturados.",
+   "places": [
+    "balears"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P04-08"
+   ],
+   "kids_hook_uk": "Durante un breve tiempo las Baleares quedaron bajo la protección del rey de los francos.",
+   "src_gap": true,
+   "chapter": "ch04"
+  },
+  {
+   "id": "E-P05-01",
+   "period": "P05",
+   "sort_year": 902,
+   "date": "902",
+   "date_display_uk": "902 o 903",
+   "date_prec": "range",
+   "title_uk": "Isam al-Jawlani somete Mallorca",
+   "summary_uk": "Isam al-Jawlani, jefe del linaje de los Banu Jawlani, dirige la expedición mallorquina del emir de Córdoba. Según los cronistas árabes, la isla fue tomada en el 903; parte de las fuentes indican el 902.",
+   "places": [
+    "mallorca",
+    "madina-mayurqa"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P05-05",
+    "S-P05-08",
+    "S-P05-01"
+   ],
+   "kids_hook_uk": "Según los cronistas árabes, una tormenta empujó a Isam hasta Mallorca cuando viajaba hacia La Meca.",
+   "dispute_uk": "Postura 1: conquista en el 902 (según parte de las crónicas). Postura 2: en el 903 (al-Himyari y otros autores). Las fuentes árabes discrepan entre sí.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P05-02",
+   "period": "P05",
+   "sort_year": 950,
+   "date": "950",
+   "date_display_uk": "siglos X–XII",
+   "date_prec": "century",
+   "title_uk": "Madina Mayurqa, capital de la isla islámica",
+   "summary_uk": "La ciudad de Madina Mayurqa, en el emplazamiento de la actual Palma, con su puerto y la alcazaba de la Almudaina, se convierte en el centro de la isla y en puerta comercial del Mediterráneo.",
+   "places": [
+    "madina-mayurqa",
+    "palma",
+    "almudaina"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P05-06",
+    "S-P05-01",
+    "S-P05-10"
+   ],
+   "kids_hook_uk": "En árabe, Mallorca se llamaba Mayurqa: de ahí viene su nombre.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P05-03",
+   "period": "P05",
+   "sort_year": 1000,
+   "date": "1000",
+   "date_display_uk": "hacia los siglos X–XII",
+   "date_prec": "century",
+   "title_uk": "Los Baños Árabes de Palma",
+   "summary_uk": "En Madina Mayurqa se construyen unos baños, uno de los pocos edificios islámicos conservados. Su datación y función exactas siguen precisándose.",
+   "places": [
+    "banys-arabs",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P05-01",
+    "S-P05-12"
+   ],
+   "kids_hook_uk": "Aún se conserva la sala con cúpula perforada por tragaluces para dejar pasar la luz.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P05-04",
+   "period": "P05",
+   "sort_year": 1000.5,
+   "date": "1000",
+   "date_display_uk": "siglos X–XIII",
+   "date_prec": "century",
+   "title_uk": "Sistema hidráulico andalusí y bancales",
+   "summary_uk": "Los pobladores islámicos despliegan una red de regadío con alquerías, bancales y galerías subterráneas (qanats). La huella de este sistema sigue visible cerca de Sóller y en la Tramuntana.",
+   "places": [
+    "soller",
+    "serra-de-tramuntana"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P05-03",
+    "S-P05-11"
+   ],
+   "kids_hook_uk": "El agua corre bajo tierra por galerías, y el nombre de Biniaraix procede de época árabe.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P05-05",
+   "period": "P05",
+   "sort_year": 1000.7,
+   "date": "1000",
+   "date_display_uk": "siglos X–XIII",
+   "date_prec": "century",
+   "title_uk": "Nombres árabes en el mapa de la isla",
+   "summary_uk": "Muchos topónimos mallorquines tienen raíz árabe: Alcúdia proviene probablemente de la palabra árabe para «colina», y los numerosos nombres con Bini- proceden de «hijos de». Es la huella viva de la época islámica.",
+   "places": [
+    "alcudia",
+    "soller"
+   ],
+   "grade": "B",
+   "sources": [
+    "S-CULT-03",
+    "S-CULT-04"
+   ],
+   "kids_hook_uk": "Recorre el mapa de Mallorca: decenas de nombres esconden palabras árabes.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P05-06",
+   "period": "P05",
+   "sort_year": 1114,
+   "date": "1114",
+   "date_display_uk": "1113–1115",
+   "date_prec": "range",
+   "title_uk": "Expedición pisano-catalana",
+   "summary_uk": "Catalanes y pisanos encabezados por Ramon Berenguer III de Barcelona conquistan Mayurqa, pero pronto se retiran y los almorávides recuperan el control de la isla.",
+   "places": [
+    "mallorca",
+    "palma"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P05-01",
+    "S-P05-13"
+   ],
+   "kids_hook_uk": "Un poema latino cantó esta expedición: fue una de las primeras historias «épicas» sobre Mallorca.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P05-07",
+   "period": "P05",
+   "sort_year": 1203,
+   "date": "1203",
+   "date_display_uk": "1203",
+   "date_prec": "year",
+   "title_uk": "Los almohades conquistan Mallorca",
+   "summary_uk": "Los almohades derrocan a la dinastía de los Banu Ganiya y toman el control de la isla. Veintiséis años después, ese régimen se enfrentaría a la invasión de Jaume I.",
+   "places": [
+    "mallorca",
+    "madina-mayurqa"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P05-07",
+    "S-P05-01",
+    "S-P05-09"
+   ],
+   "kids_hook_uk": "Mallorca pasó de manos de una dinastía islámica a otra.",
+   "chapter": "ch05"
+  },
+  {
+   "id": "E-P06-01",
+   "period": "P06",
+   "sort_year": 1229.0905,
+   "date": "1229-09-05",
+   "date_display_uk": "5 de septiembre de 1229",
+   "date_prec": "day",
+   "title_uk": "La flota de Jaume I zarpa de Cataluña",
+   "summary_uk": "Una flota de unas 150 naves zarpa desde Salou, Cambrils y Tarragona. Jaume I parte a la conquista de Mallorca.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P06-01",
+    "S-P06-04"
+   ],
+   "kids_hook_uk": "La travesía desde Cataluña hasta Mallorca duró varios días.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-02",
+   "period": "P06",
+   "sort_year": 1229.091,
+   "date": "1229-09-10",
+   "date_display_uk": "10 de septiembre de 1229",
+   "date_prec": "day",
+   "title_uk": "Desembarco en Santa Ponça",
+   "summary_uk": "Tras una tormenta, Jaume I desembarca en el suroeste de la isla —en la bahía de Santa Ponça, cerca de la actual Calvià— y entabla de inmediato el primer combate con las tropas musulmanas.",
+   "places": [
+    "santa-ponca",
+    "calvia"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P06-01",
+    "S-P06-04"
+   ],
+   "kids_hook_uk": "La misma playa donde hoy toman el sol los viajeros fue el lugar donde comenzó la conquista.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-03",
+   "period": "P06",
+   "sort_year": 1229.0912,
+   "date": "1229-09-12",
+   "date_display_uk": "12 de septiembre de 1229",
+   "date_prec": "day",
+   "title_uk": "Batalla de Portopí (Coll de sa Batalla)",
+   "summary_uk": "Junto al Coll de sa Batalla («puerto de la batalla»), las fuerzas cristianas derrotan al ejército de Mayurqa. En la vanguardia mueren los hermanos Montcada.",
+   "places": [
+    "porto-pi",
+    "calvia"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P06-01",
+    "S-P05-04"
+   ],
+   "kids_hook_uk": "El nombre del paso de montaña todavía recuerda aquel combate.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-04",
+   "period": "P06",
+   "sort_year": 1229.1231,
+   "date": "1229-12-31",
+   "date_display_uk": "31 de diciembre de 1229",
+   "date_prec": "day",
+   "title_uk": "Cae Madina Mayurqa",
+   "summary_uk": "Tras tres meses de asedio, Jaume I toma Madina Mayurqa (la actual Palma). La crónica árabe de Ibn Amira ofrece la mirada de los vencidos.",
+   "places": [
+    "palma",
+    "madina-mayurqa",
+    "almudaina"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P06-01",
+    "S-P05-02",
+    "S-P05-06"
+   ],
+   "kids_hook_uk": "A partir de ese día, Palma se convirtió en la capital cristiana de la isla.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-05",
+   "period": "P06",
+   "sort_year": 1229.5,
+   "date": "1229",
+   "date_display_uk": "1229–1230",
+   "date_prec": "range",
+   "title_uk": "La mezquita se convierte en iglesia; voto a la Virgen",
+   "summary_uk": "Según la tradición, el rey prometió a la Virgen María levantar una iglesia; en el solar de la mezquita nace el templo cristiano del que surgirá la catedral de La Seu.",
+   "places": [
+    "la-seu",
+    "palma"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P06-07",
+    "S-P06-01"
+   ],
+   "kids_hook_uk": "Una promesa real dio origen a una de las catedrales góticas más célebres del Mediterráneo.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-06",
+   "period": "P06",
+   "sort_year": 1230,
+   "date": "1230",
+   "date_display_uk": "1230–1232 y años posteriores",
+   "date_prec": "range",
+   "title_uk": "El destino de la población musulmana",
+   "summary_uk": "Los investigadores debaten cuán drástico fue el cambio demográfico: esclavización y expulsión masivas o permanencia parcial de mudéjares. Es una cuestión clave sobre la «nueva Mallorca».",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P06-05",
+    "S-P05-04"
+   ],
+   "kids_hook_uk": "Los nuevos pobladores llegaron de Cataluña y de otras tierras de la Corona de Aragón.",
+   "dispute_uk": "Postura 1: esclavización masiva y sustitución de la población por colonos. Postura 2: parte de la población musulmana permaneció y la asimilación fue gradual.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-07",
+   "period": "P06",
+   "sort_year": 1230.5,
+   "date": "1230",
+   "date_display_uk": "1230–1232",
+   "date_prec": "range",
+   "title_uk": "Llibre del Repartiment: Sóller se divide entre magnates",
+   "summary_uk": "En el Llibre del Repartiment el distrito de Shulyar (Sóller) se reparte: dos tercios para el conde de Empúries y un tercio para el vizconde de Bearn. El mapa feudal de la isla nació sobre los antiguos distritos islámicos.",
+   "places": [
+    "soller"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P06-03",
+    "S-P06-06"
+   ],
+   "kids_hook_uk": "Las tierras feudales de Sóller seguían las fronteras de los antiguos distritos islámicos.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-08",
+   "period": "P06",
+   "sort_year": 1231.5,
+   "date": "1231",
+   "date_display_uk": "finales de 1231 o 1232",
+   "date_prec": "range",
+   "title_uk": "Los últimos castillos de montaña: Alaró, Pollença y Santueri",
+   "summary_uk": "Los últimos focos de resistencia musulmana se defienden en los castillos de montaña de Alaró, Pollença y Santueri. Las fuentes discrepan sobre la fecha de su caída definitiva.",
+   "places": [
+    "alaro",
+    "pollenca",
+    "santueri"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P05-04",
+    "S-P06-01"
+   ],
+   "kids_hook_uk": "En el norte y en el centro de la isla, los castillos de montaña resistieron mucho después de la caída de Palma.",
+   "dispute_uk": "Postura 1: los últimos castillos se rinden a finales de 1231. Postura 2: la resistencia continúa hasta mediados de 1232 (se señala como último el castillo de Pollença o el de Santueri).",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-09",
+   "period": "P06",
+   "sort_year": 1232,
+   "date": "1232",
+   "date_display_uk": "1232",
+   "date_prec": "year",
+   "title_uk": "Andratx pasa al obispo de Barcelona",
+   "summary_uk": "Según el Llibre del Repartiment, en 1232 Andratx pasa a manos de Berenguer de Palou, obispo de Barcelona; nace la baronía de Andratx y la iglesia de Santa Maria d'Andratx ya se documenta antes de 1248.",
+   "places": [
+    "andratx"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P06-03",
+    "S-P06-06"
+   ],
+   "kids_hook_uk": "La baronía de Andratx surgió de una sola decisión del reparto de tierras en 1232.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P06-10",
+   "period": "P06",
+   "sort_year": 1235,
+   "date": "1235",
+   "date_display_uk": "siglo XIII",
+   "date_prec": "century",
+   "title_uk": "La crónica de Ibn Amira, voz de los vencidos",
+   "summary_uk": "La crónica árabe Kitāb tāʾrīḫ Mayūrqa relata la conquista desde el lado musulmán; el manuscrito se descubrió en 2001 y transformó la comprensión de los hechos.",
+   "places": [
+    "palma",
+    "madina-mayurqa"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P05-02",
+    "S-P05-07"
+   ],
+   "kids_hook_uk": "El manuscrito se descubrió ya en nuestra época y sigue aportando nuevos detalles.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-01",
+   "period": "P07",
+   "sort_year": 1262.0821,
+   "date": "1262-08-21",
+   "date_display_uk": "21 de agosto de 1262",
+   "date_prec": "day",
+   "title_uk": "Testamento de Jaume I: el Reino de Mallorca",
+   "summary_uk": "Jaume I lega a su hijo Jaume II el Reino de Mallorca, Montpellier, el Rosellón y la Cerdaña: así nace un reino independiente.",
+   "places": [
+    "mallorca",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04",
+    "S-P07-01"
+   ],
+   "kids_hook_uk": "Mallorca apareció en el mapa de Europa como un reino propio.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-02",
+   "period": "P07",
+   "sort_year": 1276.0727,
+   "date": "1276-07-27",
+   "date_display_uk": "27 de julio de 1276",
+   "date_prec": "day",
+   "title_uk": "Muere Jaume I y sube al trono Jaume II",
+   "summary_uk": "Tras la muerte de Jaume I entra en vigor su testamento: Jaume II gobierna el Reino de Mallorca y la corte se reparte entre Palma y Perpiñán.",
+   "places": [
+    "palma",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04",
+    "S-P07-01"
+   ],
+   "kids_hook_uk": "El Reino de Mallorca abarcaba las islas y una parte de la actual Francia.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-03",
+   "period": "P07",
+   "sort_year": 1276.1017,
+   "date": "1276-10-17",
+   "date_display_uk": "17 de octubre de 1276",
+   "date_prec": "day",
+   "title_uk": "Miramar: la escuela de lenguas de Ramon Llull",
+   "summary_uk": "Una bula papal confirma el monasterio de Miramar, cerca de Valldemossa, donde los franciscanos aprenden árabe. La idea de Ramon Llull era formar misioneros.",
+   "places": [
+    "miramar",
+    "valldemossa"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-02",
+    "S-P07-09"
+   ],
+   "kids_hook_uk": "Aquí se estudiaba árabe para poder conversar con otros pueblos.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-04",
+   "period": "P07",
+   "sort_year": 1279.012,
+   "date": "1279-01-20",
+   "date_display_uk": "20 de enero de 1279",
+   "date_prec": "day",
+   "title_uk": "Tratado de Perpiñán",
+   "summary_uk": "Jaume II jura fidelidad a su hermano mayor, Pere II de Aragón (Pedro III), y el Reino de Mallorca pasa a ser vasallo.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04",
+    "S-P07-01"
+   ],
+   "kids_hook_uk": "La independencia del reino pasó a ser condicional.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-05",
+   "period": "P07",
+   "sort_year": 1285.11,
+   "date": "1285-11",
+   "date_display_uk": "noviembre de 1285",
+   "date_prec": "month",
+   "title_uk": "Alfons III conquista Mallorca",
+   "summary_uk": "El rey aragonés Alfons III invade y toma Mallorca; poco después ocupará también Eivissa (Ibiza) y Menorca.",
+   "places": [
+    "palma",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04"
+   ],
+   "kids_hook_uk": "El reino cambió de soberano por la fuerza, aunque por poco tiempo.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-06",
+   "period": "P07",
+   "sort_year": 1285.5,
+   "date": "1285",
+   "date_display_uk": "1285 (leyenda)",
+   "date_prec": "year",
+   "title_uk": "La leyenda de Cabrit y Bassa en Alaró",
+   "summary_uk": "Según la tradición catalana, en el castillo de Alaró dos defensores —Guillem Cabrit y Guillem Bassa— se negaron a rendirse ante Alfons III. Los pormenores del relato pertenecen a la leyenda.",
+   "places": [
+    "alaro"
+   ],
+   "grade": "D",
+   "sources": [],
+   "kids_hook_uk": "El castillo de Alaró se alza sobre una peña que domina la llanura: desde allí se ve muy lejos.",
+   "src_gap": true,
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-07",
+   "period": "P07",
+   "sort_year": 1298.0629,
+   "date": "1298-06-29",
+   "date_display_uk": "29 de junio de 1298",
+   "date_prec": "day",
+   "title_uk": "Tratado de Argelers: se devuelve el reino",
+   "summary_uk": "El Tratado de Argelers devuelve el Reino de Mallorca a Jaume II, pero como feudo dependiente de Aragón.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04"
+   ],
+   "kids_hook_uk": "El reino volvió a su rey, aunque ya en situación de dependencia.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-08",
+   "period": "P07",
+   "sort_year": 1300,
+   "date": "1300",
+   "date_display_uk": "hacia 1300–1386",
+   "date_prec": "range",
+   "title_uk": "Capdepera: el pueblo-fortaleza",
+   "summary_uk": "Capdepera se construye como villa amurallada para concentrar a la población frente a los ataques piratas. Sus murallas se completan a finales del siglo XIV.",
+   "places": [
+    "capdepera"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-08"
+   ],
+   "kids_hook_uk": "El pueblo-fortaleza tiene murallas triangulares y una iglesia en su interior.",
+   "src_gap": true,
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-09",
+   "period": "P07",
+   "sort_year": 1306,
+   "date": "1306",
+   "date_display_uk": "hacia 1306",
+   "date_prec": "year",
+   "title_uk": "Comienza la catedral de La Seu",
+   "summary_uk": "Bajo Jaume II se inicia la catedral gótica de La Seu como capilla-mausoleo real. Las obras se prolongarán durante siglos.",
+   "places": [
+    "la-seu",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P06-07",
+    "S-P07-06"
+   ],
+   "kids_hook_uk": "La catedral tardó más de 300 años en construirse.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-10",
+   "period": "P07",
+   "sort_year": 1309,
+   "date": "1309",
+   "date_display_uk": "hacia 1309–1311",
+   "date_prec": "range",
+   "title_uk": "El castillo de Bellver",
+   "summary_uk": "El arquitecto Pere Salvà levanta el castillo circular de Bellver sobre Palma. El libro de obra de 1309–1310 conserva los registros de los trabajadores.",
+   "places": [
+    "bellver",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-07"
+   ],
+   "kids_hook_uk": "Bellver es uno de los poquísimos castillos circulares de Europa.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-11",
+   "period": "P07",
+   "sort_year": 1311,
+   "date": "1311",
+   "date_display_uk": "1311",
+   "date_prec": "year",
+   "title_uk": "Sanç I sube al trono",
+   "summary_uk": "Tras la muerte de Jaume II accede al trono su hijo Sanç I, bajo cuyo reinado se concluye el castillo de Bellver.",
+   "places": [
+    "bellver",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-01",
+    "S-P07-07"
+   ],
+   "kids_hook_uk": "La corte real utilizaba Bellver como residencia de verano.",
+   "src_gap": true,
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-12",
+   "period": "P07",
+   "sort_year": 1316,
+   "date": "1316",
+   "date_display_uk": "diciembre de 1315 o 1316",
+   "date_prec": "range",
+   "title_uk": "Muere Ramon Llull",
+   "summary_uk": "Ramon Llull —filósofo y escritor nacido en Palma hacia 1232— muere entre finales de 1315 y 1316, posiblemente tras un viaje al norte de África.",
+   "places": [
+    "palma"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P07-02",
+    "S-P07-10"
+   ],
+   "kids_hook_uk": "Llull escribió en varias lenguas, entre ellas el catalán.",
+   "dispute_uk": "Postura 1: muerte a finales de 1315. Postura 2: muerte en la primavera de 1316. Las fuentes no ofrecen una fecha unívoca.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-13",
+   "period": "P07",
+   "sort_year": 1343,
+   "date": "1343",
+   "date_display_uk": "1343",
+   "date_prec": "year",
+   "title_uk": "Pere IV (Pedro IV) depone a Jaume III",
+   "summary_uk": "El rey aragonés Pere IV invade Mallorca y destrona a Jaume III: el reino pierde su independencia.",
+   "places": [
+    "mallorca",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04"
+   ],
+   "kids_hook_uk": "La corte real de la isla dejó de existir.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P08-01",
+   "period": "P08",
+   "sort_year": 1348.02,
+   "date": "1348-02",
+   "date_display_uk": "hacia febrero de 1348",
+   "date_prec": "month",
+   "title_uk": "La peste negra llega a Mallorca",
+   "summary_uk": "La peste alcanza la isla y diezma las ciudades; según las estimaciones, muere alrededor de una cuarta parte de la población.",
+   "places": [
+    "palma"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P07-01",
+    "S-P08-06"
+   ],
+   "kids_hook_uk": "La epidemia transformó por completo la vida en la isla.",
+   "chapter": "ch06"
+  },
+  {
+   "id": "E-P07-14",
+   "period": "P07",
+   "sort_year": 1349.1025,
+   "date": "1349-10-25",
+   "date_display_uk": "25 de octubre de 1349",
+   "date_prec": "day",
+   "title_uk": "Batalla de Llucmajor",
+   "summary_uk": "Jaume III desembarca en la zona de Pollença, pero muere en combate junto a Llucmajor. Es el fin definitivo del Reino de Mallorca.",
+   "places": [
+    "llucmajor",
+    "pollenca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-04",
+    "S-P07-03"
+   ],
+   "kids_hook_uk": "El último rey de Mallorca murió en el campo de batalla.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P07-15",
+   "period": "P07",
+   "sort_year": 1375,
+   "date": "1375",
+   "date_display_uk": "hacia 1375",
+   "date_prec": "year",
+   "title_uk": "El Atlas Catalán",
+   "summary_uk": "Los cartógrafos mallorquines Abraham Cresques y su hijo Jafuda crean el Atlas Catalán, uno de los mapas más célebres de la Edad Media.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P07-05",
+    "S-MEDIA-04"
+   ],
+   "kids_hook_uk": "En este mapa aparece dibujado el soberano africano Mansa Musa con oro, ¡y se hizo en Mallorca!",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-02",
+   "period": "P08",
+   "sort_year": 1391.0802,
+   "date": "1391-08-02",
+   "date_display_uk": "2 de agosto de 1391",
+   "date_prec": "day",
+   "title_uk": "Asalto al Call (barrio judío) de Palma",
+   "summary_uk": "Una multitud irrumpe en el Call, el barrio judío de Palma. Hay numerosas víctimas y parte de los judíos se ve obligada a bautizarse; así se forma la comunidad conversa, más tarde conocida como xuetes (chuetas).",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-02",
+    "S-P09-05"
+   ],
+   "kids_hook_uk": "En Palma trabajaban los cartógrafos judíos del Atlas de 1375, y su antiguo barrio aún se recuerda hoy.",
+   "src_gap": true,
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-03",
+   "period": "P08",
+   "sort_year": 1426,
+   "date": "1426",
+   "date_display_uk": "1426–1452",
+   "date_prec": "range",
+   "title_uk": "Sa Llotja (La Lonja)",
+   "summary_uk": "Guillem Sagrera levanta Sa Llotja, la lonja gótica de los mercaderes de Palma, donde seis esbeltas columnas sostienen la bóveda.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P08-09"
+   ],
+   "kids_hook_uk": "Sus columnas retorcidas recuerdan a un bosque de palmeras.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-04",
+   "period": "P08",
+   "sort_year": 1521.0207,
+   "date": "1521-02-07",
+   "date_display_uk": "7 de febrero de 1521",
+   "date_prec": "day",
+   "title_uk": "Comienza la Germania en Mallorca",
+   "summary_uk": "Estalla en Palma la revuelta de las Germanías (Germania): el pueblo libera a los dirigentes encarcelados, entre ellos Joanot Colom.",
+   "places": [
+    "palma",
+    "joanot-colom"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P08-01",
+    "S-P08-02",
+    "S-P08-05"
+   ],
+   "kids_hook_uk": "Fue una rebelión de artesanos y gente común contra la nobleza.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-05",
+   "period": "P08",
+   "sort_year": 1523.0307,
+   "date": "1523-03-07",
+   "date_display_uk": "7 de marzo – 3 de junio de 1523",
+   "date_prec": "range",
+   "title_uk": "Fin de la Germania y ejecución de Colom",
+   "summary_uk": "Palma capitula ante las tropas reales; Joanot Colom, preso en el castillo de Bellver, es ejecutado el 3 de junio de 1523.",
+   "places": [
+    "palma",
+    "bellver",
+    "joanot-colom"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P08-01",
+    "S-P08-02"
+   ],
+   "kids_hook_uk": "Bellver no fue solo una residencia real, sino también una prisión: allí estuvo encerrado Colom.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-06",
+   "period": "P08",
+   "sort_year": 1550.053,
+   "date": "1550-05-30",
+   "date_display_uk": "30–31 de mayo de 1550",
+   "date_prec": "range",
+   "title_uk": "El corsario Dragut frente a Pollença",
+   "summary_uk": "Los corsarios de Dragut desembarcan cerca de Pollença y toman cautivos. Los vecinos, encabezados por Joan Mas, rechazan el ataque y liberan a parte de los prisioneros.",
+   "places": [
+    "pollenca"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P08-03",
+    "S-P08-07"
+   ],
+   "kids_hook_uk": "Tras incursiones como esta, la isla comenzó a levantar torres a lo largo de sus costas.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-07",
+   "period": "P08",
+   "sort_year": 1561.0511,
+   "date": "1561-05-11",
+   "date_display_uk": "11 de mayo de 1561",
+   "date_prec": "day",
+   "title_uk": "Batalla de Es Firó en Sóller",
+   "summary_uk": "Corsarios turco-argelinos desembarcan en el puerto de Sóller. Los vecinos, liderados por Joan Angelats, logran rechazar a los asaltantes.",
+   "places": [
+    "soller"
+   ],
+   "grade": "C",
+   "sources": [
+    "S-P08-03",
+    "S-P08-08"
+   ],
+   "kids_hook_uk": "Cada mes de mayo, Sóller recrea aquella batalla en la fiesta de Es Firó.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P08-08",
+   "period": "P08",
+   "sort_year": 1570,
+   "date": "1570",
+   "date_display_uk": "segunda mitad del siglo XVI – siglo XVII",
+   "date_prec": "range",
+   "title_uk": "Torres costeras y talaies",
+   "summary_uk": "Tras los ataques corsarios, la isla se cubre de torres costeras y atalayas (talaies) que avisan de la llegada de enemigos con fuego y humo.",
+   "places": [
+    "mallorca",
+    "serra-de-tramuntana"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P08-03",
+    "S-P08-04"
+   ],
+   "kids_hook_uk": "La señal saltaba de torre en torre por toda la isla más rápido que un mensajero a caballo.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P09-01",
+   "period": "P09",
+   "sort_year": 1691.0506,
+   "date": "1691-05-06",
+   "date_display_uk": "6 de mayo de 1691",
+   "date_prec": "day",
+   "title_uk": "La Inquisición contra los xuetes",
+   "summary_uk": "En Palma, la Inquisición celebra un auto de fe contra los conversos: ese día son ejecutadas 37 personas. Los xuetes permanecerán durante mucho tiempo como una comunidad apartada.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-07",
+    "S-P09-02",
+    "S-P09-05"
+   ],
+   "kids_hook_uk": "Palma conserva todavía hoy la memoria de aquellos hechos.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P09-02",
+   "period": "P09",
+   "sort_year": 1706.1004,
+   "date": "1706-10-04",
+   "date_display_uk": "4 de octubre de 1706",
+   "date_prec": "day",
+   "title_uk": "Mallorca reconoce al archiduque Carlos",
+   "summary_uk": "En la guerra de sucesión española, Mallorca proclama rey al archiduque Carlos de Habsburgo («Carlos III») en lugar de Felipe V.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-04"
+   ],
+   "kids_hook_uk": "La isla quedó atrapada entre dos aspirantes al trono de España.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P09-03",
+   "period": "P09",
+   "sort_year": 1713.1124,
+   "date": "1713-11-24",
+   "date_display_uk": "24 de noviembre de 1713",
+   "date_prec": "day",
+   "title_uk": "Nace Juníper Serra (Junípero Serra)",
+   "summary_uk": "Nace en Petra Juníper Serra; en 1749 zarpa hacia América y se convierte en fundador de las misiones de California.",
+   "places": [
+    "petra",
+    "junipero-serra"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-10"
+   ],
+   "kids_hook_uk": "Aquel niño de la pequeña Petra fundó la misión de San Diego en 1769.",
+   "chapter": "ch07"
+  },
+  {
+   "id": "E-P09-04",
+   "period": "P09",
+   "sort_year": 1715.0702,
+   "date": "1715-07-02",
+   "date_display_uk": "2 de julio de 1715",
+   "date_prec": "day",
+   "title_uk": "Capitulación ante los Borbones",
+   "summary_uk": "Mallorca depone las armas ante las tropas de Felipe V: fue uno de los últimos territorios fieles al archiduque.",
+   "places": [
+    "palma",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-04",
+    "S-P09-03"
+   ],
+   "kids_hook_uk": "Mallorca resistió más tiempo que muchas otras tierras.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P09-05",
+   "period": "P09",
+   "sort_year": 1715.1128,
+   "date": "1715-11-28",
+   "date_display_uk": "28 de noviembre de 1715",
+   "date_prec": "day",
+   "title_uk": "Decreto de Nueva Planta",
+   "summary_uk": "Felipe V suprime las instituciones propias de Mallorca e implanta la Real Audiencia y los cargos reales.",
+   "places": [
+    "palma",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-03"
+   ],
+   "kids_hook_uk": "La isla pasó a regirse por nuevas normas de gobierno.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P09-06",
+   "period": "P09",
+   "sort_year": 1780,
+   "date": "1780",
+   "date_display_uk": "1730–1830",
+   "date_prec": "range",
+   "title_uk": "El comercio de Mallorca con América",
+   "summary_uk": "Los mercaderes mallorquines comercian con América y Palma gana nuevos mercados y mercancías.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P09-06"
+   ],
+   "kids_hook_uk": "Mallorca comerciaba al otro lado del océano mucho antes de la llegada del turismo.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-01",
+   "period": "P10",
+   "sort_year": 1808,
+   "date": "1808",
+   "date_display_uk": "1808",
+   "date_prec": "year",
+   "title_uk": "Mallorca frente a Napoleón",
+   "summary_uk": "Durante la guerra de la Independencia española, Mallorca se posiciona contra las tropas francesas.",
+   "places": [
+    "palma",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-08"
+   ],
+   "kids_hook_uk": "A raíz de aquella guerra acabarían recluidos en Cabrera miles de prisioneros franceses.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-02",
+   "period": "P10",
+   "sort_year": 1809,
+   "date": "1809",
+   "date_display_uk": "1809–1814",
+   "date_prec": "range",
+   "title_uk": "Cabrera, la isla de los prisioneros",
+   "summary_uk": "Tras la batalla de Bailén, miles de soldados franceses son confinados en la desierta isla de Cabrera. La mayoría de los historiadores estima entre 3.500 y 5.000 fallecidos, aunque las cifras varían.",
+   "places": [
+    "cabrera"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-06",
+    "S-P10-08"
+   ],
+   "kids_hook_uk": "Una isla deshabitada se convirtió en una «prisión al aire libre».",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-03",
+   "period": "P10",
+   "sort_year": 1830,
+   "date": "1830",
+   "date_display_uk": "1830–1960",
+   "date_prec": "range",
+   "title_uk": "La emigración mallorquina",
+   "summary_uk": "Miles de mallorquines cruzan el océano en busca de trabajo y futuro.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-05"
+   ],
+   "kids_hook_uk": "Muchas familias de la isla siguen teniendo parientes en América.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-10",
+   "period": "P10",
+   "sort_year": 1836,
+   "date": "1836",
+   "date_display_uk": "1836–1846",
+   "date_prec": "range",
+   "title_uk": "Desamortización: las tierras eclesiásticas salen a subasta",
+   "summary_uk": "Tras los decretos de Mendizábal se subastan los bienes de monasterios y clero. En Mallorca la tierra pasa a nuevos propietarios, lo que transforma el mapa agrario y el espacio urbano.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-09",
+    "S-P10-10"
+   ],
+   "kids_hook_uk": "Las antiguas tierras de los monasterios salieron de golpe a la venta y cambiaron de manos en toda la isla.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-04",
+   "period": "P10",
+   "sort_year": 1838.1108,
+   "date": "1838-11-08",
+   "date_display_uk": "8 de noviembre de 1838 – 13 de febrero de 1839",
+   "date_prec": "range",
+   "title_uk": "Chopin y George Sand en Mallorca",
+   "summary_uk": "El compositor Frédéric Chopin y la escritora George Sand pasan el invierno en la isla, gran parte del tiempo en la Cartuja de Valldemossa. Allí Chopin termina sus «Preludios».",
+   "places": [
+    "valldemossa",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-11"
+   ],
+   "kids_hook_uk": "El invierno fue frío y lluvioso, pero los preludios quedaron terminados.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-05",
+   "period": "P10",
+   "sort_year": 1869,
+   "date": "1869",
+   "date_display_uk": "1869–1891",
+   "date_prec": "range",
+   "title_uk": "«Die Balearen» del archiduque Ludwig Salvator",
+   "summary_uk": "El archiduque Ludwig Salvator publica una obra monumental en varios volúmenes sobre las Baleares: naturaleza, costumbres e historia de la isla.",
+   "places": [
+    "ludwig-salvator",
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-01"
+   ],
+   "kids_hook_uk": "Uno de los libros más importantes sobre Mallorca lo escribió un archiduque austriaco.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-06",
+   "period": "P10",
+   "sort_year": 1872,
+   "date": "1872",
+   "date_display_uk": "1872",
+   "date_prec": "year",
+   "title_uk": "Ludwig Salvator compra Miramar",
+   "summary_uk": "El archiduque adquiere Miramar, cerca de Valldemossa, y lo convierte en su residencia y en centro de estudios sobre la isla.",
+   "places": [
+    "miramar",
+    "valldemossa",
+    "ludwig-salvator"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-01"
+   ],
+   "kids_hook_uk": "Miramar une en un mismo lugar los nombres de Ramon Llull y del archiduque.",
+   "src_gap": true,
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-07",
+   "period": "P10",
+   "sort_year": 1875.0224,
+   "date": "1875-02-24",
+   "date_display_uk": "24 de febrero de 1875",
+   "date_prec": "day",
+   "title_uk": "El primer ferrocarril de Mallorca",
+   "summary_uk": "Se inaugura la línea ferroviaria Palma – Inca, la primera de la isla: comienza una nueva era para el transporte.",
+   "places": [
+    "palma",
+    "inca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P10-04"
+   ],
+   "kids_hook_uk": "Aquella primera línea medía unos 28,6 km.",
+   "src_gap": true,
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-08",
+   "period": "P10",
+   "sort_year": 1891,
+   "date": "1891",
+   "date_display_uk": "1891",
+   "date_prec": "year",
+   "title_uk": "La filoxera arrasa los viñedos",
+   "summary_uk": "La filoxera golpea los viñedos de Mallorca. Los historiadores debaten si la crisis se debió únicamente a la plaga.",
+   "places": [
+    "llucmajor",
+    "mallorca"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P10-02",
+    "S-P10-03"
+   ],
+   "kids_hook_uk": "Un insecto diminuto acabó con viñedos enteros.",
+   "dispute_uk": "Postura 1: la causa principal de la crisis fue la filoxera de 1891. Postura 2: la crisis estructural de la viticultura comenzó antes de su llegada.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P10-09",
+   "period": "P10",
+   "sort_year": 1896,
+   "date": "1896",
+   "date_display_uk": "1896 y años siguientes",
+   "date_prec": "year",
+   "title_uk": "Aplec de rondaies mallorquines",
+   "summary_uk": "Antoni Maria Alcover, con el seudónimo de Jordi des Racó, empieza a publicar la gran colección de cuentos populares mallorquines (rondaies).",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-CULT-02"
+   ],
+   "kids_hook_uk": "Los cuentos populares mallorquines conservaron viva la lengua de la isla.",
+   "chapter": "ch08"
+  },
+  {
+   "id": "E-P11-01",
+   "period": "P11",
+   "sort_year": 1912.0416,
+   "date": "1912-04-16",
+   "date_display_uk": "16 de abril de 1912",
+   "date_prec": "day",
+   "title_uk": "El tren Palma – Sóller",
+   "summary_uk": "Se inaugura el ferrocarril Palma – Sóller, que enlaza el valle de los naranjos con la capital.",
+   "places": [
+    "soller",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-10"
+   ],
+   "kids_hook_uk": "El tren cruzó la montaña a base de túneles y sigue circulando todavía hoy.",
+   "chapter": "ch09"
+  },
+  {
+   "id": "E-P03-09",
+   "period": "P03",
+   "sort_year": 1923,
+   "date": "1923",
+   "date_display_uk": "1923",
+   "date_prec": "year",
+   "title_uk": "Comienzan las excavaciones de Pollentia",
+   "summary_uk": "Gabriel Llabrés inicia las excavaciones oficiales de Pollentia. Un siglo de trabajos ha sacado a la luz el foro, el teatro y el barrio residencial de Sa Portella.",
+   "places": [
+    "pollentia",
+    "alcudia"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P03-06",
+    "S-P03-04"
+   ],
+   "kids_hook_uk": "Las excavaciones de Pollentia llevan ya más de cien años en marcha.",
+   "chapter": "ch03"
+  },
+  {
+   "id": "E-P11-02",
+   "period": "P11",
+   "sort_year": 1929,
+   "date": "1929",
+   "date_display_uk": "1929",
+   "date_prec": "year",
+   "title_uk": "Hotel Formentor",
+   "summary_uk": "Junto a Pollença, en la península de Formentor, abre sus puertas un hotel de lujo que se convierte en símbolo del primer turismo de élite.",
+   "places": [
+    "pollenca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-06",
+    "S-P11-12"
+   ],
+   "kids_hook_uk": "El hotel fue impulsado por el mecenas argentino Adán Diehl.",
+   "chapter": "ch09"
+  },
+  {
+   "id": "E-P11-03",
+   "period": "P11",
+   "sort_year": 1936.0719,
+   "date": "1936-07-19",
+   "date_display_uk": "19 de julio de 1936",
+   "date_prec": "day",
+   "title_uk": "Golpe militar en Palma",
+   "summary_uk": "El general Manuel Goded encabeza la sublevación en Palma y toma el control de la isla.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-02",
+    "S-P11-03"
+   ],
+   "kids_hook_uk": "Mallorca se vio inmersa en la guerra casi desde el primer día.",
+   "chapter": "ch09"
+  },
+  {
+   "id": "E-P11-04",
+   "period": "P11",
+   "sort_year": 1936.0816,
+   "date": "1936-08-16",
+   "date_display_uk": "16 de agosto – 4 de septiembre de 1936",
+   "date_prec": "range",
+   "title_uk": "Desembarco de Bayo en Porto Cristo",
+   "summary_uk": "La expedición republicana del capitán Alberto Bayo desembarca en el este de Mallorca, pero no logra consolidar la cabeza de playa y se retira al cabo de unas semanas.",
+   "places": [
+    "porto-cristo",
+    "manacor"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-01",
+    "S-P11-03"
+   ],
+   "kids_hook_uk": "Las tropas republicanas desembarcaron en el este de la isla, pero tuvieron que retirarse.",
+   "chapter": "ch09"
+  },
+  {
+   "id": "E-P11-05",
+   "period": "P11",
+   "sort_year": 1936.09,
+   "date": "1936-08",
+   "date_display_uk": "1936–1939",
+   "date_prec": "range",
+   "title_uk": "La represión: ¿cuántas víctimas hubo?",
+   "summary_uk": "En las primeras semanas de la guerra se producen ejecuciones masivas de civiles en la isla. El número exacto de víctimas sigue siendo objeto de estudio y debate.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "E",
+   "sources": [
+    "S-P11-02",
+    "S-P11-03"
+   ],
+   "kids_hook_uk": "Los historiadores trabajan con listas de archivo para recuperar todos los nombres.",
+   "dispute_uk": "Postura 1: listas verificadas documentalmente (nombres y fechas). Postura 2: estimaciones más altas que incluyen asesinatos no registrados (el cónsul italiano informó de al menos unos 1.750 ejecutados en agosto–septiembre de 1936).",
+   "chapter": "ch09"
+  },
+  {
+   "id": "E-P11-06",
+   "period": "P11",
+   "sort_year": 1939,
+   "date": "1939",
+   "date_display_uk": "1939–1975",
+   "date_prec": "range",
+   "title_uk": "El franquismo y la lengua catalana",
+   "summary_uk": "Durante la dictadura se restringe el uso público y escolar de la lengua catalana.",
+   "places": [
+    "mallorca",
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-04",
+    "S-P11-09"
+   ],
+   "kids_hook_uk": "La lengua que se hablaba en casa dejó de escucharse en la escuela durante décadas.",
+   "chapter": "ch09"
+  },
+  {
+   "id": "E-P11-07",
+   "period": "P11",
+   "sort_year": 1960.0707,
+   "date": "1960-07-07",
+   "date_display_uk": "7 de julio de 1960",
+   "date_prec": "day",
+   "title_uk": "Aeropuerto de Son Sant Joan",
+   "summary_uk": "Se inaugura el aeropuerto comercial de Palma: comienza la era del turismo de masas y los vuelos chárter.",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-05",
+    "S-P11-06",
+    "S-P11-11"
+   ],
+   "kids_hook_uk": "Entre 1960 y 1965 el número de pasajeros pasó de unos 0,6 a 2 millones.",
+   "chapter": "ch10"
+  },
+  {
+   "id": "E-P11-08",
+   "period": "P11",
+   "sort_year": 1965,
+   "date": "1965",
+   "date_display_uk": "años sesenta",
+   "date_prec": "decade",
+   "title_uk": "El auge hotelero en Calvià",
+   "summary_uk": "La costa de Calvià, incluida Santa Ponça, se llena de hoteles y complejos turísticos.",
+   "places": [
+    "calvia",
+    "santa-ponca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-07",
+    "S-P11-05"
+   ],
+   "kids_hook_uk": "La misma bahía donde desembarcó Jaume I en 1229 se convirtió en zona turística.",
+   "chapter": "ch10"
+  },
+  {
+   "id": "E-P11-09",
+   "period": "P11",
+   "sort_year": 1975.112,
+   "date": "1975-11-20",
+   "date_display_uk": "20 de noviembre de 1975",
+   "date_prec": "day",
+   "title_uk": "Muerte de Franco y transición a la democracia",
+   "summary_uk": "La muerte de Franco abre el periodo de transición democrática.",
+   "places": [
+    "mallorca"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P11-13"
+   ],
+   "kids_hook_uk": "Comienza una nueva etapa para toda España.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-01",
+   "period": "P12",
+   "sort_year": 1983.0225,
+   "date": "1983-02-25",
+   "date_display_uk": "25 de febrero de 1983",
+   "date_prec": "day",
+   "title_uk": "Primer Estatuto de Autonomía de las Baleares",
+   "summary_uk": "La Ley Orgánica 2/1983, de 25 de febrero, otorga la autonomía a las Islas Baleares.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-01"
+   ],
+   "kids_hook_uk": "Las islas pasaron a contar con su propio gobierno autonómico.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-02",
+   "period": "P12",
+   "sort_year": 1986.0419,
+   "date": "1986-04-19",
+   "date_display_uk": "19 de abril de 1986",
+   "date_prec": "day",
+   "title_uk": "Ley de Normalización Lingüística",
+   "summary_uk": "La Ley 3/1986 reconoce el catalán como lengua propia de las islas y garantiza su uso.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-03"
+   ],
+   "kids_hook_uk": "El catalán (en su variedad mallorquina) regresó a las escuelas y a las instituciones públicas.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-03",
+   "period": "P12",
+   "sort_year": 1991.0429,
+   "date": "1991-04-29",
+   "date_display_uk": "29 de abril de 1991",
+   "date_prec": "day",
+   "title_uk": "Cabrera, parque nacional",
+   "summary_uk": "El archipiélago de Cabrera es declarado parque nacional marítimo-terrestre.",
+   "places": [
+    "cabrera"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-09"
+   ],
+   "kids_hook_uk": "La antigua isla-prisión se convirtió en un espacio natural protegido.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-04",
+   "period": "P12",
+   "sort_year": 2007.0228,
+   "date": "2007-02-28",
+   "date_display_uk": "28 de febrero de 2007",
+   "date_prec": "day",
+   "title_uk": "Reforma del Estatuto de Autonomía",
+   "summary_uk": "La Ley Orgánica 1/2007 actualiza el Estatuto de Autonomía de las Islas Baleares.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-02"
+   ],
+   "kids_hook_uk": "El Estatuto renovó las normas de autogobierno de las instituciones insulares.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-05",
+   "period": "P12",
+   "sort_year": 2011.0627,
+   "date": "2011-06-27",
+   "date_display_uk": "27 de junio de 2011",
+   "date_prec": "day",
+   "title_uk": "La Serra de Tramuntana, Patrimonio de la UNESCO",
+   "summary_uk": "El paisaje cultural de la Serra de Tramuntana entra en la Lista del Patrimonio Mundial.",
+   "places": [
+    "serra-de-tramuntana",
+    "soller",
+    "valldemossa"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-10"
+   ],
+   "kids_hook_uk": "Los bancales de piedra y las redes de agua hicieron habitables estas montañas desde época árabe.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-06",
+   "period": "P12",
+   "sort_year": 2016.033,
+   "date": "2016-03-30",
+   "date_display_uk": "30 de marzo de 2016",
+   "date_prec": "day",
+   "title_uk": "Ecotasa turística",
+   "summary_uk": "La Ley 2/2016 implanta el impuesto sobre estancias turísticas, cuyos fondos se destinan a proyectos de turismo sostenible.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-11"
+   ],
+   "kids_hook_uk": "Una parte del dinero del turismo se destina a proteger la naturaleza de la isla.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-07",
+   "period": "P12",
+   "sort_year": 2023.0124,
+   "date": "2023-01-24",
+   "date_display_uk": "24 de enero de 2023",
+   "date_prec": "day",
+   "title_uk": "Plan Hidrológico 2022–2027",
+   "summary_uk": "El Real Decreto 49/2023 aprueba el plan hidrológico de las Islas Baleares para el periodo 2022–2027.",
+   "places": [
+    "mallorca",
+    "balears"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-07",
+    "S-P12-12",
+    "S-P12-13",
+    "S-P12-14"
+   ],
+   "kids_hook_uk": "El agua en la isla es un recurso limitado.",
+   "chapter": "ch11"
+  },
+  {
+   "id": "E-P12-08",
+   "period": "P12",
+   "sort_year": 2024.0721,
+   "date": "2024-07-21",
+   "date_display_uk": "21 de julio de 2024",
+   "date_prec": "day",
+   "title_uk": "Manifestación «Menys turisme, més vida»",
+   "summary_uk": "Tiene lugar en Palma una gran manifestación contra la masificación turística, el precio de la vivienda y la presión sobre los recursos; la policía y los organizadores ofrecen cifras distintas de asistencia (20.000–50.000 personas).",
+   "places": [
+    "palma"
+   ],
+   "grade": "A",
+   "sources": [
+    "S-P12-05"
+   ],
+   "kids_hook_uk": "El lema era: «Cambiemos el rumbo, pongamos límites al turismo».",
+   "src_gap": true,
+   "chapter": "ch11"
+  }
+ ]
+}

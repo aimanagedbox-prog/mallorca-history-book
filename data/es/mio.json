@@ -1,0 +1,136 @@
+{
+ "lang": "es",
+ "book": "mio",
+ "title": "Rita, la cabrita, y la soleada Mallorca",
+ "subtitle": "Un cuento para leer en voz alta · 3–6 años",
+ "author": "A.I.uthor",
+ "cover": {
+  "image": "assets/mio/cover.jpg",
+  "alt": "La cabrita Rita, con su pañuelo azul del color del mar, sobre un muro de piedra entre olivos, con las montañas de la Serra de Tramuntana al fondo"
+ },
+ "spreads": [
+  {
+   "num": 1,
+   "title": "Mañana en la montaña",
+   "image": "assets/mio/spread-01.jpg",
+   "alt": "Una mañana soleada en la Serra de Tramuntana: la cabrita Rita, de pelo crema y pañuelo azul del color del mar, estira las pezuñas delanteras sobre una piedra plana y cálida, junto a un sendero de montaña. A su alrededor crecen matas de romero, abajo a la izquierda brilla el mar y a lo lejos se alzan picos rocosos.",
+   "text": "Despierta, isla soleada. La cabrita Rita se estira sobre una piedra calentita. Está en las montañas de la Serra de Tramuntana. Le espera todo un día de aventuras maravillosas.",
+   "prompt": ""
+  },
+  {
+   "num": 2,
+   "title": "Los escalones de piedra",
+   "image": "assets/mio/spread-02.jpg",
+   "alt": "Rita, con su pañuelo azul, salta contenta sobre los antiguos bancales de piedra de Banyalbufar, que descienden escalonados por la ladera hasta el mar. A la izquierda crecen viejos olivos, y en uno de los bancales una pequeña lagartija amarilla toma el sol.",
+   "text": "Tin, tan, tin, tan. Rita corre por los bancales de Banyalbufar. Bajan como una escalera de gigantes. «Buenos días, Rita», susurran las hojas de los viejos olivos.",
+   "prompt": "Busca en el dibujo la lagartija amarilla que toma el sol sobre un bancal de piedra. Ahora baja con tus deditos por los bancales hasta el mar, junto con Rita: tin, tan, tin, tan."
+  },
+  {
+   "num": 3,
+   "title": "La gran torre de piedra",
+   "image": "assets/mio/spread-03.jpg",
+   "alt": "Rita se ha puesto de pie sobre las patas traseras y apoya las pezuñas delanteras en un alto talayot redondo, construido con grandes bloques de piedra de color miel. Alrededor hay un prado de flores silvestres y cerca revolotean mariposas.",
+   "text": "¡Qué torre tan redonda y tan grande! La hicieron con piedras enormes, sin nada de pegamento. Parece un juego de construcción gigante. Rita acerca el hocico a la piedra caliente. Huele a sol y a hierbas.",
+   "prompt": ""
+  },
+  {
+   "num": 4,
+   "title": "El huerto de naranjos",
+   "image": "assets/mio/spread-04.jpg",
+   "alt": "En un huerto de naranjos del valle de Sóller, Rita está bajo una rama cargada de naranjas grandes y maduras y estira la pezuña para alcanzarlas. A la izquierda, bajo el árbol, hay una cesta de mimbre; delante florecen unas flores y a lo lejos se ven las montañas.",
+   "text": "Aquí está el soleado valle de Sóller. En las ramas verdes brillan farolillos redondos y naranjas. Son naranjas dulces y maduras. Huelen tan bien que hacen cosquillas en la nariz.",
+   "prompt": "Busca y cuenta todas las naranjas grandes y brillantes de la rama que está encima de Rita. ¿De qué color son?"
+  },
+  {
+   "num": 5,
+   "title": "Chucu-chucu. El tren de madera",
+   "image": "assets/mio/spread-05.jpg",
+   "alt": "El antiguo tren de madera, con vagones marrones y ventanillas brillantes, recorre un viaducto de piedra entre montañas verdes. A la derecha, Rita está en el sendero y saluda amablemente al tren con la pezuña.",
+   "text": "Chucu-chucu, chucu-chucu. El tren de madera de Sóller cruza alegre las montañas. Sus ventanitas brillan mucho. Rita lo saluda con la pezuña. El tren le responde: «Chuuu, chuuu».",
+   "prompt": ""
+  },
+  {
+   "num": 6,
+   "title": "Callejas con contraventanas de colores",
+   "image": "assets/mio/spread-06.jpg",
+   "alt": "En una calleja empedrada de Valldemossa, Rita pasa junto a casitas de piedra con contraventanas verdes. A la izquierda, sobre unos escalones de piedra, duerme un gatito pelirrojo entre macetas de barro con flores rojas y rosas.",
+   "text": "En la acogedora Valldemossa, cada casita sonríe con sus contraventanas verdes. En todos los escalones de piedra hay macetas con flores. Rojas y rosas, parecen pequeñas fiestas.",
+   "prompt": "Busca en la calleja al gatito que duerme al sol y señala las flores rojas de las macetas."
+  },
+  {
+   "num": 7,
+   "title": "La cala secreta",
+   "image": "assets/mio/spread-07.jpg",
+   "alt": "Rita está sobre la arena dorada de una cala tranquila, y una pequeña ola transparente y turquesa llega hasta su pezuña. Alrededor hay rocas claras cubiertas de pinos y un mar azul en calma bajo un cielo despejado.",
+   "text": "Shhh, shhh… ¿oyes cómo canta el mar? Rita sale corriendo a la arena dorada y blandita. Está en una cala tranquila. Una cálida ola turquesa le hace cosquillas en las pezuñas.",
+   "prompt": ""
+  },
+  {
+   "num": 8,
+   "title": "La hierba que cubre el fondo del mar",
+   "image": "assets/mio/spread-08.jpg",
+   "alt": "Rita está tumbada sobre una roca plana de la costa y mira dentro del agua transparente. Bajo el agua, entre las cintas verdes de posidonia, nadan pececillos plateados, y en el fondo arenoso hay una estrella de mar naranja.",
+   "text": "Rita mira dentro del agua transparente. Abajo se mecen las hojas verdes de la posidonia. Esta planta mantiene el mar limpio como el cristal. Entre sus hojas, los pececillos plateados juegan al escondite.",
+   "prompt": "Cuenta los pececillos plateados del agua transparente. ¿Ves la estrellita de mar sobre la arena?"
+  },
+  {
+   "num": 9,
+   "title": "La cueva de cuento",
+   "image": "assets/mio/spread-09.jpg",
+   "alt": "En una cueva dorada, Rita está de pie a la orilla rocosa de un lago subterráneo y mira hacia arriba asombrada. Del techo cuelgan brillantes estalactitas de piedra por las que gotea agua, y el lago resplandece en color turquesa.",
+   "text": "Dentro de la cálida cueva hay algo maravilloso. Del techo cuelgan puntas doradas de piedra. Brillan con una luz suave. Ploc… ploc… cantan las gotitas como campanitas de cristal.",
+   "prompt": ""
+  },
+  {
+   "num": 10,
+   "title": "El alto faro blanco",
+   "image": "assets/mio/spread-10.jpg",
+   "alt": "En el rocoso cabo de Formentor, Rita está junto a un muro de piedra y saluda con la pezuña. Detrás, en lo alto de la roca, se alza un faro blanco; una gaviota vuela por el cielo y unos veleros blancos navegan por el mar azul.",
+   "text": "Muy arriba, sobre las rocas, hay un faro blanco. Es el faro del cabo de Formentor. Desde aquí se ve todo el mar. Pequeños veleros blancos navegan hacia las nubecitas.",
+   "prompt": "Cuenta todos los veleros blancos que hay en el mar. Ahora salúdalos con la manita, como Rita."
+  },
+  {
+   "num": 11,
+   "title": "La puesta de sol dorada",
+   "image": "assets/mio/spread-11.jpg",
+   "alt": "Rita está sentada en una ladera rocosa y mira cómo el sol se pone en el mar. El cielo está teñido de tonos albaricoque y rosa, un camino de luz brilla sobre el agua y a lo lejos oscurecen las montañas y la costa.",
+   "text": "El sol baja despacio hacia el mar. Pinta el cielo de albaricoque y rosa. Las montañas se vuelven suaves y cálidas. La brisa canta bajito una nana.",
+   "prompt": ""
+  },
+  {
+   "num": 12,
+   "title": "Buenas noches, Mallorca",
+   "image": "assets/mio/spread-12.jpg",
+   "alt": "Es de noche y hay estrellas: Rita duerme hecha un ovillo bajo un viejo olivo frondoso. En el cielo brillan las estrellas y una fina luna creciente, y a lo lejos, sobre el mar oscuro, se ve la luz de un pequeño faro.",
+   "text": "Sobre la isla se encienden las primeras estrellitas doradas. Rita se hace una bolita calentita bajo un viejo olivo. Bosteza muy bajito. Buenas noches, montañas; buenas noches, mar; buenas noches, Mallorca.",
+   "prompt": "Dale las buenas noches a la cabrita Rita, a la luna y a las estrellitas: es hora de cerrar los ojitos."
+  }
+ ],
+ "parents_note": {
+  "title": "Una pequeña guía para padres",
+  "intro": "Una breve página final para los adultos que quieran convertir el cuento en un verdadero paseo familiar por Mallorca.",
+  "items": [
+   {
+    "title": "¿Quién es Rita?",
+    "text": "Su nombre recuerda al Myotragus balearicus, una diminuta cabra montesa de la Antigüedad que solo vivió en las Islas Baleares y se convirtió en un símbolo de la naturaleza salvaje de Mallorca."
+   },
+   {
+    "title": "Escalones y torres de piedra:",
+    "text": "los antiguos bancales de Banyalbufar y las torres prehistóricas de piedra, los talayotes (por ejemplo, Capocorb Vell o Ses Païsses), son lugares fáciles de enseñar incluso a los más pequeños."
+   },
+   {
+    "title": "Naranjas y tren de madera:",
+    "text": "el antiguo tren de Palma a Sóller y un paseo por las callejas floridas de Valldemossa forman la aventura tranquila ideal para medio día."
+   },
+   {
+    "title": "El mar y la posidonia:",
+    "text": "las praderas submarinas de Posidonia oceanica, un filtro natural del Mediterráneo, protegen el color turquesa de las bahías de Mallorca."
+   },
+   {
+    "title": "El faro y las cuevas:",
+    "text": "el faro blanco del cabo de Formentor y las cuevas iluminadas de la costa este (por ejemplo, las Coves del Drac o las Coves d’Artà) transmiten la sensación de estar en un cuento."
+   }
+  ]
+ },
+ "copyright": "© 2026 A.I.uthor. Todos los derechos reservados."
+}

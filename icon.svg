@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Історія Майорки">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c8aa6"/><stop offset="1" stop-color="#0a4a62"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0e6a86"/>
+  <circle cx="352" cy="170" r="58" fill="#f4a64a"/>
+  <path d="M150 360 l24 -118 h164 l24 118z" fill="#f1e6cf"/>
+  <path d="M168 242 h176 v-30 h-176z" fill="#d9c49c"/>
+  <path d="M232 360 v-52 a24 24 0 0 1 48 0 v52z" fill="#6b5330"/>
+  <path d="M0 360 C80 340 160 380 256 360 C352 340 432 380 512 358 L512 512 L0 512Z" fill="url(#g1)"/>
+  <path d="M0 420 C90 400 170 440 270 420 C370 400 440 436 512 418 L512 512 L0 512Z" fill="#083a4d" opacity=".8"/>
+</svg>
